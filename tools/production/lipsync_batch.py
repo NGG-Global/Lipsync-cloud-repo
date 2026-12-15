@@ -56,11 +56,17 @@ def load_faces_cfg() -> dict:
     return {"defaults": {}, "images": {}}
 
 
+# Texture restoration: the still's fine detail is put back where the generated low frequencies are within
+# DETAIL_LO levels of the still, fading out over DETAIL_RANGE more. Close-up faces (well above 256 px) need a
+# wider tolerance, set per image as detail_lo / detail_range, or the mouth area looks soft next to sharp skin.
+DETAIL_LO, DETAIL_RANGE = 4.0, 10.0
+
+
 def image_cfg(cfg: dict, image: str) -> dict:
     c = {"method": DEFAULT_METHOD.get(char_key(image)), "bbox": None, "face_hint": None,
          "extra_margin": 10, "mask": "parse", "upper_boundary_ratio": 0.5, "cheek_width": 90,
          "ellipse": None, "feather": 0.10, "color_match": True, "detail": 1.0, "chroma_lock": 0.0,
-         "approved": True, "notes": ""}
+         "detail_lo": DETAIL_LO, "detail_range": DETAIL_RANGE, "approved": True, "notes": ""}
     c.update(cfg.get("defaults", {}))
     c.update(cfg.get("characters", {}).get(char_key(image), {}))
     c.update(cfg.get("images", {}).get(image, {}))
@@ -71,6 +77,9 @@ def cfg_hash(c: dict) -> str:
     keys = ("method", "bbox", "face_hint", "extra_margin", "mask", "upper_boundary_ratio", "cheek_width",
             "ellipse", "feather", "color_match", "detail", "chroma_lock")
     blob = json.dumps({k: c.get(k) for k in keys}, sort_keys=True) + PIPELINE_VERSION
+    extra = {k: c[k] for k, d in (("detail_lo", DETAIL_LO), ("detail_range", DETAIL_RANGE)) if c.get(k, d) != d}
+    if extra:  # options added later only change the hash when they are actually used
+        blob += json.dumps(extra, sort_keys=True)
     return hashlib.sha1(blob.encode()).hexdigest()[:12]
 
 
@@ -277,7 +286,8 @@ class Engine:
         return mat
 
     def composite(self, mat: dict, face_bgr, weight: float = 1.0, color_match: bool = True,
-                  detail: float = 1.0, chroma_lock: float = 0.0):
+                  detail: float = 1.0, chroma_lock: float = 0.0,
+                  detail_lo: float = DETAIL_LO, detail_range: float = DETAIL_RANGE):
         """Paste one generated 256x256 face into the source image through the cached mouth mask."""
         import cv2
         np = self.np
@@ -300,7 +310,7 @@ class Engine:
             # not move), put back the still's fine detail (scars, stubble, fur, cracked makeup)
             gb = cv2.GaussianBlur(large, (0, 0), mat["sigma"])
             low = cv2.GaussianBlur(np.abs(gb - mat["orig_blur"]).mean(2), (0, 0), mat["sigma"] * 1.5)
-            keep = np.clip(1.0 - (low - 4.0) / 10.0, 0, 1)[..., None] * detail
+            keep = np.clip(1.0 - (low - detail_lo) / max(detail_range, 1e-3), 0, 1)[..., None] * detail
             large = large + keep * (mat["orig_hf"] - (large - gb))
         m = mat["mask"] * weight
         out = mat["orig_large"] * (1 - m) + large * m
@@ -340,7 +350,8 @@ class Engine:
         for face in self.faces_for_audio(wav_path(line["id"]), mat["latents"], n, batch, max_frames):
             wgt = min(1.0, (k + 1) / (EASE + 1), (n - k) / (EASE + 1))
             frame = self.composite(mat, face, wgt, c.get("color_match", True), float(c.get("detail", 1.0)),
-                                   float(c.get("chroma_lock", 0.0)))
+                                   float(c.get("chroma_lock", 0.0)), float(c.get("detail_lo", DETAIL_LO)),
+                                   float(c.get("detail_range", DETAIL_RANGE)))
             writer.write(frame)
             region = frame[my1:my2, mx1:mx2].astype(np.int16)
             dev.append(float(np.abs(region - mat["orig_large"]).mean()))

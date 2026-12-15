@@ -16,6 +16,9 @@
 //   --chunk N           frames per chunk (default 250 = 10 s)
 //   --force             re-render chunks even if they are up to date
 //   --no-mux            stop after the chunks
+//   --ready-only        render only the chunks whose dialogue lines all have a lip-sync result in the
+//                       manifest (generated, failed or static by design), and do not join. Lets the
+//                       render follow lip-sync generation without rendering anything twice.
 import fs from 'node:fs';
 import path from 'node:path';
 import {
@@ -28,6 +31,7 @@ import {
 	formatDuration,
 	intArg,
 	loadTimeline,
+	nnn,
 	parseArgs,
 	probeVideo,
 	rel,
@@ -78,7 +82,25 @@ const {chunks} = plan;
 const isUpToDate = (c) => !args.force && chunkIsUpToDate(c);
 
 fs.mkdirSync(CHUNKS, {recursive: true});
-const todo = chunks.filter((c) => !isUpToDate(c));
+let todo = chunks.filter((c) => !isUpToDate(c));
+const readyOnly = Boolean(args['ready-only']);
+if (readyOnly) {
+	// a line is pending while the manifest has no result for it yet
+	const pending = (c) => {
+		const startMs = (c.from * 1000) / FPS;
+		const endMs = (c.to * 1000) / FPS;
+		return timeline.lines.some((l) => {
+			if (!(l.inMs < endMs && l.outMs > startMs)) {
+				return false;
+			}
+			const rec = snap.manifest.lines[nnn(l.id)];
+			return !rec || rec.status === 'missing';
+		});
+	};
+	const waiting = todo.filter(pending).length;
+	todo = todo.filter((c) => !pending(c));
+	console.log(`--ready-only: ${waiting} chunk${waiting === 1 ? '' : 's'} still wait${waiting === 1 ? 's' : ''} for lip-sync`);
+}
 console.log(
 	`frames ${from}–${to - 1} (${to - from} frames) in ${chunks.length} chunk${chunks.length === 1 ? '' : 's'}: ` +
 		`${chunks.length - todo.length} up to date, ${todo.length} to render (concurrency ${concurrency})`,
@@ -118,8 +140,8 @@ if (todo.length > 0) {
 	}
 }
 
-if (args['no-mux']) {
-	console.log('chunks are ready (--no-mux: not joined)');
+if (args['no-mux'] || readyOnly) {
+	console.log(readyOnly ? 'ready chunks are rendered (--ready-only: not joined)' : 'chunks are ready (--no-mux: not joined)');
 	process.exit(0);
 }
 

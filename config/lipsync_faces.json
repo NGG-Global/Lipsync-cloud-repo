@@ -1,5 +1,5 @@
 {
-  "_doc": "Per-image face settings for tools/production/lipsync_batch.py. Precedence: images > characters > defaults. bbox = [x1,y1,x2,y2] in source pixels overrides automatic detection; face_hint = [x,y] picks the face containing/nearest that point when several faces are detected; mask = parse | ellipse | parse+ellipse; approved=false keeps the still in the edit.",
+  "_doc": "Per-image face settings for tools/production/lipsync_batch.py. Precedence: images > characters > defaults. bbox = [x1,y1,x2,y2] in source pixels overrides automatic detection; face_hint = [x,y] picks the face containing/nearest that point when several faces are detected; mask = parse | ellipse | parse+ellipse; approved=false keeps the still in the edit. detail_lo / detail_range widen the texture restoration for close-up faces (defaults 4 / 10).",
   "defaults": {
     "mask": "parse",
     "upper_boundary_ratio": 0.5,
@@ -42,5 +42,25 @@
       "notes": "chroma locked to the still so lips and skin keep Bigfoot's colours"
     }
   },
-  "images": {}
+  "images": {
+    "09_Bigfoot/BIG-02_Closeup.jpg": {
+      "ellipse": {
+        "wx": 0.65,
+        "hy": 0.95
+      },
+      "detail_lo": 18,
+      "detail_range": 40,
+      "notes": "close-up (face 1.6x the generator's 256 px): narrower mouth mask avoids a dark patch on the cheek fur; wider texture restoration keeps the beard around the lips"
+    },
+    "03_Freddy_Krueger/KRU-03_Smirk.jpg": {
+      "detail_lo": 22,
+      "detail_range": 45,
+      "notes": "close-up (1.5x): wider texture restoration keeps the burn texture on the chin"
+    },
+    "01_SCP_Instructor/SCP-04_Deadpan.jpg": {
+      "detail_lo": 18,
+      "detail_range": 40,
+      "notes": "close-up (1.5x): wider texture restoration keeps stubble and skin detail"
+    }
+  }
 }

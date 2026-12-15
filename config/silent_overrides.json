@@ -1,0 +1,18 @@
+{
+  "_doc": "Binding edit map from docs/SILENT_CLIPS.md. Frames are absolute at 25 fps, start inclusive, end exclusive. srcIn/srcOut are seconds in the source clip. mode: 'fit' retimes srcIn..srcOut onto the target frames; 'freeze' plays srcIn..srcOut at normal speed and then holds the last frame. Sources live in public/silent-reactions; tools/production/prepare_silent.py renders muted 25 fps segments with the exact frame count into public/silent-cache.",
+  "segments": [
+    { "id": "jason-nod",        "fromFrame": 2020,  "toFrame": 2067,  "file": "SIL-02-A.mp4", "srcIn": 1.60, "srcOut": 3.48,  "mode": "fit",    "stillImage": "12_Jason_Voorhees/SIL-02_Seated.jpg",  "note": "Jason nods during the roll call." },
+    { "id": "slender-tilt",     "fromFrame": 2067,  "toFrame": 2148,  "file": "SIL-01-C.mp4", "srcIn": 0.00, "srcOut": 0.88,  "mode": "freeze", "stillImage": "11_Slender_Man/SIL-01_Seated.jpg",     "note": "Slender Man starts to tilt his head: 22 frames at normal speed, then hold the last frame for 59 frames. Not the full bow." },
+    { "id": "art-wave",         "fromFrame": 2614,  "toFrame": 2761,  "file": "SIL-03-A.mp4", "srcIn": 0.00, "srcOut": 5.88,  "mode": "fit",    "stillImage": "13_Art_the_Clown/SIL-03_Waving.jpg",   "note": "Art waves and points at himself. Keep the hand in frame." },
+    { "id": "huggy-clap",       "fromFrame": 4517,  "toFrame": 4660,  "file": "SIL-05-A.mp4", "srcIn": 0.00, "srcOut": 5.067, "mode": "fit",    "stillImage": "14_Huggy_Wuggy/SIL-05_Hand_Raised.jpg", "note": "Huggy puts a hand on his chest and claps. Whole clip spread over 143 frames (slight slow-down)." },
+    { "id": "huggy-reaction",   "fromFrame": 4807,  "toFrame": 4857,  "file": "SIL-05-B.mp4", "srcIn": 2.80, "srcOut": 4.80,  "mode": "fit",    "stillImage": "14_Huggy_Wuggy/SIL-05_Hand_Raised.jpg", "replacesTailOf": "02_Pennywise/PEN-02_Outrage.jpg", "noLipsync": true, "note": "Huggy's silent reaction at the end of Pennywise's insult (line 048). Replaces only the last 50 frames of PEN-02; Pennywise's voice continues; no lip-sync over the reaction." },
+    { "id": "art-note",         "fromFrame": 8928,  "toFrame": 9023,  "file": "SIL-04-A.mp4", "srcIn": 1.20, "srcOut": 5.00,  "mode": "fit",    "stillImage": "13_Art_the_Clown/SIL-04_Note.jpg",     "note": "Art signals silence and hands over the note. Keep the caption 'שניכם חופרים' above the video while it is read." },
+    { "id": "slender-bow",      "fromFrame": 15294, "toFrame": 15416, "file": "SIL-01-C.mp4", "srcIn": 0.00, "srcOut": 4.88,  "mode": "fit",    "stillImage": "11_Slender_Man/SIL-01_Seated.jpg",     "note": "Slender Man bows and straightens: the only time the full action is seen." },
+    { "id": "jason-wave",       "fromFrame": 15416, "toFrame": 15503, "file": "SIL-02-B.mp4", "srcIn": 0.40, "srcOut": 3.88,  "mode": "fit",    "stillImage": "12_Jason_Voorhees/SIL-02_Seated.jpg",  "note": "Jason raises a hand and waves. Cut before the gesture drags." },
+    { "id": "art-hand",         "fromFrame": 15503, "toFrame": 15553, "file": "SIL-03-B.mp4", "srcIn": 1.90, "srcOut": 3.90,  "mode": "fit",    "stillImage": "13_Art_the_Clown/SIL-03_Waving.jpg",   "note": "Art examines his hand. Let the look finish the joke." }
+  ],
+  "keepStill": [
+    { "fromFrame": 6550, "toFrame": 6627, "image": "15_Tails_Doll/SIL-06_Pastries.jpg", "note": "Tails Doll stays a still." },
+    { "fromFrame": 9138, "toFrame": 9333, "image": "11_Slender_Man/SIL-01_Seated.jpg", "note": "Slender Man still with the existing signal interference. The silence is the joke." }
+  ]
+}

@@ -20,3 +20,4 @@ public/audio/
 public/lipsync/
 src/generated/
 *.part.mp4
+public/silent-cache/

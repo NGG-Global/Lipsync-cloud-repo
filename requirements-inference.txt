@@ -1,0 +1,16 @@
+# MuseTalk v1.5 inference dependencies (pinned to the versions upstream tests with).
+# PyTorch and the OpenMMLab packages (mmcv / mmdet / mmpose) are installed by setup.sh,
+# because the right wheels depend on whether a CUDA GPU is present.
+# Training-only packages from upstream (tensorflow, tensorboard, accelerate, gradio, moviepy) are left out.
+diffusers==0.30.2
+transformers==4.39.2
+huggingface_hub==0.30.2
+numpy==1.23.5
+opencv-python==4.9.0.80
+soundfile==0.12.1
+librosa==0.11.0
+einops==0.8.1
+omegaconf
+pillow
+tqdm
+requests

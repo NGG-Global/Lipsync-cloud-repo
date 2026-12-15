@@ -1,0 +1,17 @@
+diff --git a/scripts/inference.py b/scripts/inference.py
+index 428afb9..a32f177 100644
+--- a/scripts/inference.py
++++ b/scripts/inference.py
+@@ -239,8 +239,10 @@ def main(args):
+             # Clean up temporary files
+             shutil.rmtree(result_img_save_path)
+             os.remove(temp_vid_path)
+-            
+-            shutil.rmtree(save_dir_full)
++
++            # Frames are only extracted to save_dir_full for video input
++            if get_file_type(video_path) == "video":
++                shutil.rmtree(save_dir_full)
+             if not args.saved_coord:
+                 os.remove(crop_coord_save_path)
+                     

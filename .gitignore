@@ -1,0 +1,12 @@
+# Python environment and caches
+.venv/
+__pycache__/
+*.pyc
+
+# Input media and results are kept out of git on purpose (client material, large files).
+inputs/images/*
+inputs/audio/*
+inputs/*.csv
+!inputs/**/.gitkeep
+outputs/*
+!outputs/.gitkeep

@@ -7,13 +7,14 @@ Each of the ten speaking characters was tested on one representative line before
 Verdicts combine three automatic measures with a visual review of contact sheets (closed / mid / open frames,
 enlarged mouth crops, and the difference against the untouched still).
 
-| Measure | Meaning | Automatic threshold |
+| Measure | Meaning | Automatic gate |
 |---|---|---|
-| `motion` | Mean frame-to-frame change inside the mouth mask (8-bit levels). Too low means a frozen mouth. | review below 0.04 |
-| `syncCorr` | Correlation between mouth-region change and the line's loudness envelope. A rough indicator only; it rewards open-and-close rhythm, not correct phonemes. | review below 0.05 |
-| `deviation` | Mean absolute difference from the still inside the face box. High values mean the face is being repainted. | review above 4 |
+| `motion` | Mean frame-to-frame change inside the composited mouth region (8-bit levels). | `fail` below 0.12 (mouth barely moves) |
+| `syncCorr` | Correlation, per frame, between how far the mouth region departs from the still and the line's loudness envelope. A rough indicator only: it rewards open-and-close rhythm, not correct phonemes. | `review` below 0.10 on lines longer than one second |
+| `deviation` | Mean absolute difference from the still inside the mouth region. Reported for comparison between settings; no gate. | none |
+| `landmarkScore` | Confidence of the face-landmark model for the face that was animated. | `review` below 0.45 |
 
-These thresholds are the project's own working values. They are not an industry standard and were set by inspection.
+These gates are the project's own working values, set by inspection during the tests. They are not an industry standard.
 
 ## 1. MuseTalk v1.5 characters
 
@@ -56,8 +57,9 @@ phoneme-accurate lip-sync, and is reported as `jaw-rig` (not `musetalk`) in the 
 - **Lines 146 and 147** (Fazbear and Jack speaking the same sentence 55 ms apart): the two recordings overlap in the
   master, so each character is driven by the mixed audio. Both are marked `quality: review` and remain approved because
   the two voices say the same words almost in unison.
-- **Hebrew**: MuseTalk's authors report training on English, Chinese and Japanese speech. Hebrew results here were judged
-  by eye and by the measures above; they were not checked against a Hebrew-specific benchmark.
+- **Hebrew**: MuseTalk's own documentation names Chinese, English and Japanese as examples of supported audio languages
+  (`MuseTalk/README.md`). Hebrew is not named. Results here were judged by eye and by the measures above; they were not
+  checked against a Hebrew-specific benchmark.
 - **Playback with sound**: sync was assessed from frame sheets, envelope plots and correlation figures. A listening
   review of the final film by a person is still advisable.
 - **Silent characters** (Slender Man, Jason, Art, Huggy Wuggy, Tails Doll) receive no mouth animation.

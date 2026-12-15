@@ -30,7 +30,13 @@ if ! command -v uv >/dev/null; then
 fi
 
 step "Fetching MuseTalk source (pinned submodule)"
-git submodule update --init MuseTalk
+MUSETALK_COMMIT=c7513c27150a86d8c11222a5058940269fd06196
+if git rev-parse --git-dir >/dev/null 2>&1 && [ -f .gitmodules ]; then
+  git submodule update --init MuseTalk
+elif [ ! -d MuseTalk/.git ]; then   # not a git checkout (e.g. the Kaggle bundle): fetch the same pinned commit
+  git clone -q https://github.com/TMElyralab/MuseTalk.git MuseTalk
+  git -C MuseTalk checkout -q "$MUSETALK_COMMIT"
+fi
 PATCH=patches/0001-inference-image-input-cleanup.patch
 if git -C MuseTalk apply --reverse --check "../$PATCH" 2>/dev/null; then
   echo "Patch already applied: $PATCH"

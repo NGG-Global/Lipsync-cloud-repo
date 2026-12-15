@@ -1,0 +1,3746 @@
+{
+  "audio": "Laila_Lavan_1000.mp3",
+  "sha256": "20670f9ff47bbbe53ed7f64016653010c94cc13c886a5556a6281215dec58e42",
+  "durationMs": 877960,
+  "fps": 25,
+  "durationInFrames": 21949,
+  "scenes": [
+    "1. בדיקת נוכחות",
+    "2. מי הביא את אלף המנויים?",
+    "3. משוב מהמשתתפים",
+    "4. משתתפת מחו״ל",
+    "5. פעילות גיבוש",
+    "6. טייק ראשון",
+    "7. הברכה",
+    "8. אחרי הקרדיטים"
+  ],
+  "lines": [
+    {
+      "id": 1,
+      "scene": 1,
+      "speaker": "old taxi driver v2",
+      "inMs": 240,
+      "outMs": 10640,
+      "image": "01_SCP_Instructor/SCP-01_Base.jpg",
+      "text": "טוב, לפני שמתחילים, השירותים בסוף המסדרון, העישון אסור בכל המבנה, ומי שהגיע עם ילד מתבקש להחזיר אותו למקום שממנו הוא לקח אותו.",
+      "performance": "[tired] טוב, לפני שמתחילים, השירותים בסוף המסדרון, העישון אסור בכל המבנה, ומי שהגיע עם ילד מתבקש להחזיר אותו למקום שממנו הוא לקח אותו."
+    },
+    {
+      "id": 2,
+      "scene": 1,
+      "speaker": "פניווייז",
+      "inMs": 10755,
+      "outMs": 12365,
+      "image": "02_Pennywise/PEN-01_Base.jpg",
+      "text": "מה, עכשיו?",
+      "performance": "[disappointed] מה, עכשיו?"
+    },
+    {
+      "id": 3,
+      "scene": 1,
+      "speaker": "old taxi driver v2",
+      "inMs": 12480,
+      "outMs": 13890,
+      "image": "01_SCP_Instructor/SCP-04_Deadpan.jpg",
+      "text": "כן. עכשיו.",
+      "performance": "כן. עכשיו."
+    },
+    {
+      "id": 4,
+      "scene": 1,
+      "speaker": "פניווייז",
+      "inMs": 14005,
+      "outMs": 17775,
+      "image": "02_Pennywise/PEN-03_SideEye.jpg",
+      "text": "חבל... הוא דווקא התנהג מאוד יפה בדרך.",
+      "performance": "[softly] חבל... הוא דווקא התנהג מאוד יפה בדרך."
+    },
+    {
+      "id": 5,
+      "scene": 1,
+      "speaker": "old taxi driver v2",
+      "inMs": 17890,
+      "outMs": 22490,
+      "image": "01_SCP_Instructor/SCP-01B_Coffee.jpg",
+      "text": "ודרך הדלת, פניווייז.  הרגע שטפו פה.",
+      "performance": "ודרך הדלת, פניווייז. [sighs] הרגע שטפו פה."
+    },
+    {
+      "id": 6,
+      "scene": 1,
+      "speaker": "old taxi driver v2",
+      "inMs": 23140,
+      "outMs": 39070,
+      "image": "01_SCP_Instructor/SCP-08_Interview.jpg",
+      "text": "התקשרו אליי מלילה לבן. אמרו לי, תשמע, הגענו לאלף רשומים, רוצים לעשות איזה משהו נחמד, להביא את כל החבר'ה, לצלם תודה. שאלתי, כמה זמן אתם צריכים אותי? אמרו לי, עשר שניות.  אני פה מיום שלישי.",
+      "performance": "[matter of fact] התקשרו אליי מלילה לבן. אמרו לי, תשמע, הגענו לאלף רשומים, רוצים לעשות איזה משהו נחמד, להביא את כל החבר'ה, לצלם תודה. שאלתי, כמה זמן אתם צריכים אותי? אמרו לי, עשר שניות. [pause] אני פה מיום שלישי."
+    },
+    {
+      "id": 7,
+      "scene": 1,
+      "speaker": "old taxi driver v2",
+      "inMs": 39540,
+      "outMs": 41920,
+      "image": "01_SCP_Instructor/SCP-06_Report.jpg",
+      "text": "טוב, נוכחות. פרדי?",
+      "performance": "טוב, נוכחות. פרדי?"
+    },
+    {
+      "id": 8,
+      "scene": 1,
+      "speaker": "פרדי קרוגר",
+      "inMs": 42035,
+      "outMs": 42975,
+      "image": "03_Freddy_Krueger/KRU-01_Base.jpg",
+      "text": "כן.",
+      "performance": "[raspy] כן."
+    },
+    {
+      "id": 9,
+      "scene": 1,
+      "speaker": "פרדי פזבר",
+      "inMs": 43090,
+      "outMs": 45450,
+      "image": "04_Freddy_Fazbear/FAZ-01_Base.jpg",
+      "text": "כאן ומוכן לעשות שמח!",
+      "performance": "[excited] כאן ומוכן לעשות שמח!"
+    },
+    {
+      "id": 10,
+      "scene": 1,
+      "speaker": "old taxi driver v2",
+      "inMs": 45565,
+      "outMs": 47785,
+      "image": "01_SCP_Instructor/SCP-04_Deadpan.jpg",
+      "text": "אה, נכון. יש לנו שניים.",
+      "performance": "אה, נכון. יש לנו שניים."
+    },
+    {
+      "id": 11,
+      "scene": 1,
+      "speaker": "פרדי קרוגר",
+      "inMs": 47900,
+      "outMs": 52300,
+      "image": "03_Freddy_Krueger/KRU-02_Leaning.jpg",
+      "text": "יש פרדי אחד ויש פה בובת פרווה עם תקלה בחשמל.",
+      "performance": "[sarcastic] יש פרדי אחד ויש פה בובת פרווה עם תקלה בחשמל."
+    },
+    {
+      "id": 12,
+      "scene": 1,
+      "speaker": "פרדי פזבר",
+      "inMs": 52415,
+      "outMs": 55005,
+      "image": "04_Freddy_Fazbear/FAZ-01_Base.jpg",
+      "text": "אני מעדיף את המונח אנימטרוניק.",
+      "performance": "[cheerfully] אני מעדיף את המונח אנימטרוניק."
+    },
+    {
+      "id": 13,
+      "scene": 1,
+      "speaker": "פרדי קרוגר",
+      "inMs": 55120,
+      "outMs": 58390,
+      "image": "03_Freddy_Krueger/KRU-03_Smirk.jpg",
+      "text": "אני מעדיף את המונח פסולת אלקטרונית.",
+      "performance": "אני מעדיף את המונח פסולת אלקטרונית."
+    },
+    {
+      "id": 14,
+      "scene": 1,
+      "speaker": "old taxi driver v2",
+      "inMs": 58505,
+      "outMs": 63025,
+      "image": "01_SCP_Instructor/SCP-01_Base.jpg",
+      "text": "מהיום, כשאני אומר פרדי, אני מתכוון לזה שעובד בלילות.",
+      "performance": "מהיום, כשאני אומר פרדי, אני מתכוון לזה שעובד בלילות."
+    },
+    {
+      "id": 15,
+      "scene": 1,
+      "speaker": "פרדי קרוגר",
+      "inMs": 63140,
+      "outMs": 64020,
+      "image": "03_Freddy_Krueger/KRU-02_Leaning.jpg",
+      "text": "נו?",
+      "performance": "[amused] נו?"
+    },
+    {
+      "id": 16,
+      "scene": 1,
+      "speaker": "פרדי פזבר",
+      "inMs": 64135,
+      "outMs": 64815,
+      "image": "04_Freddy_Fazbear/FAZ-03_Confused.jpg",
+      "text": "כן?",
+      "performance": "[brightly] כן?"
+    },
+    {
+      "id": 17,
+      "scene": 1,
+      "speaker": "old taxi driver v2",
+      "inMs": 64930,
+      "outMs": 67820,
+      "image": "01_SCP_Instructor/SCP-05_Frustrated.jpg",
+      "text": "אני אקרא לכם בשמות משפחה.",
+      "performance": "[exhales] אני אקרא לכם בשמות משפחה."
+    },
+    {
+      "id": 18,
+      "scene": 1,
+      "speaker": "פרדי קרוגר",
+      "inMs": 68470,
+      "outMs": 79980,
+      "image": "03_Freddy_Krueger/KRU-04_Interview.jpg",
+      "text": "ארבעים שנה אני עובד בלילות. ארבעים שנה! פתאום מגיע דוב עם כובע ומתחיל להשתמש בשם שלי.  אתה יודע כמה פעמים שלחו אותי בטעות לעשות יום הולדת?",
+      "performance": "[annoyed] ארבעים שנה אני עובד בלילות. ארבעים שנה! פתאום מגיע דוב עם כובע ומתחיל להשתמש בשם שלי. [chuckles] אתה יודע כמה פעמים שלחו אותי בטעות לעשות יום הולדת?"
+    },
+    {
+      "id": 19,
+      "scene": 1,
+      "speaker": "old taxi driver v2",
+      "inMs": 80480,
+      "outMs": 85810,
+      "image": "01_SCP_Instructor/SCP-06_Report.jpg",
+      "text": "ג'ייסון? יופי. סלנדרמן?  אני ארשום שכן. ג'ף?",
+      "performance": "ג'ייסון? יופי. סלנדרמן? [pause] אני ארשום שכן. ג'ף?"
+    },
+    {
+      "id": 20,
+      "scene": 1,
+      "speaker": "ג'ף הרוצח",
+      "inMs": 85925,
+      "outMs": 86885,
+      "image": "05_Jeff_the_Killer/JEF-01_Base.jpg",
+      "text": "איזה מהם?",
+      "performance": "[irritated] איזה מהם?"
+    },
+    {
+      "id": 21,
+      "scene": 1,
+      "speaker": "old taxi driver v2",
+      "inMs": 87000,
+      "outMs": 88940,
+      "image": "01_SCP_Instructor/SCP-04_Deadpan.jpg",
+      "text": "מה זאת אומרת איזה מהם?",
+      "performance": "מה זאת אומרת איזה מהם?"
+    },
+    {
+      "id": 22,
+      "scene": 1,
+      "speaker": "ג'ף הרוצח",
+      "inMs": 89055,
+      "outMs": 96505,
+      "image": "05_Jeff_the_Killer/JEF-02_Outburst.jpg",
+      "text": "המקורי? המחודש? הגרסה מ־2015? ההמשך? כי אני בעצמי כבר לא יודע.",
+      "performance": "המקורי? המחודש? הגרסה מ־2015? ההמשך? כי אני בעצמי כבר לא יודע."
+    },
+    {
+      "id": 23,
+      "scene": 1,
+      "speaker": "old taxi driver v2",
+      "inMs": 96620,
+      "outMs": 98390,
+      "image": "01_SCP_Instructor/SCP-01_Base.jpg",
+      "text": "זה עם הקפוצ'ון הלבן.",
+      "performance": "זה עם הקפוצ'ון הלבן."
+    },
+    {
+      "id": 24,
+      "scene": 1,
+      "speaker": "ג'ף הרוצח",
+      "inMs": 98505,
+      "outMs": 102645,
+      "image": "05_Jeff_the_Killer/JEF-03_Bored.jpg",
+      "text": "וואו, תודה. צמצמת משמעותית את האפשרויות.",
+      "performance": "[sarcastic] וואו, תודה. צמצמת משמעותית את האפשרויות."
+    },
+    {
+      "id": 25,
+      "scene": 1,
+      "speaker": "old taxi driver v2",
+      "inMs": 102760,
+      "outMs": 110320,
+      "image": "01_SCP_Instructor/SCP-01_Base.jpg",
+      "text": "ארט הליצן? כן, ראיתי שאתה מנופף. אתה יכול להוריד את היד.  של מי היד הזאת?",
+      "performance": "ארט הליצן? כן, ראיתי שאתה מנופף. אתה יכול להוריד את היד. [pause] של מי היד הזאת?"
+    },
+    {
+      "id": 26,
+      "scene": 1,
+      "speaker": "פניווייז",
+      "inMs": 110435,
+      "outMs": 113605,
+      "image": "02_Pennywise/PEN-03_SideEye.jpg",
+      "text": "למה הזמנתם אותו? כבר יש ליצן.",
+      "performance": "[whispers] למה הזמנתם אותו? כבר יש ליצן."
+    },
+    {
+      "id": 27,
+      "scene": 1,
+      "speaker": "ג'ק הצוחק",
+      "inMs": 113720,
+      "outMs": 115490,
+      "image": "08_Laughing_Jack/JACK-02_Hand_Raised.jpg",
+      "text": "שלושה ליצנים!",
+      "performance": "[excited] שלושה ליצנים!"
+    },
+    {
+      "id": 28,
+      "scene": 1,
+      "speaker": "פניווייז",
+      "inMs": 115605,
+      "outMs": 117635,
+      "image": "02_Pennywise/PEN-03_SideEye.jpg",
+      "text": "אלוהים, תעזור לי.",
+      "performance": "[deep voice] אלוהים, תעזור לי."
+    },
+    {
+      "id": 29,
+      "scene": 1,
+      "speaker": "old taxi driver v2",
+      "inMs": 117750,
+      "outMs": 119750,
+      "image": "01_SCP_Instructor/SCP-06_Report.jpg",
+      "text": "ביגפוט? ביגפוט פה?",
+      "performance": "ביגפוט? ביגפוט פה?"
+    },
+    {
+      "id": 30,
+      "scene": 1,
+      "speaker": "ביגפוט",
+      "inMs": 119865,
+      "outMs": 120925,
+      "image": "09_Bigfoot/BIG-01_Base.jpg",
+      "text": "אני לידך.",
+      "performance": "[softly] אני לידך."
+    },
+    {
+      "id": 31,
+      "scene": 1,
+      "speaker": "old taxi driver v2",
+      "inMs": 121040,
+      "outMs": 122620,
+      "image": "01_SCP_Instructor/SCP-04_Deadpan.jpg",
+      "text": "אוי, כוס אמק!",
+      "performance": "[startled] אוי, כוס אמק!"
+    },
+    {
+      "id": 32,
+      "scene": 1,
+      "speaker": "ביגפוט",
+      "inMs": 122735,
+      "outMs": 123695,
+      "image": "09_Bigfoot/BIG-02_Closeup.jpg",
+      "text": "סליחה.",
+      "performance": "[apologetic] סליחה."
+    },
+    {
+      "id": 33,
+      "scene": 2,
+      "speaker": "old taxi driver v2",
+      "inMs": 124695,
+      "outMs": 129945,
+      "image": "01_SCP_Instructor/SCP-03_Presentation.jpg",
+      "text": "הנהלת ערוץ לילה לבן ביקשה להודות לכם על תרומתכם להגעה לאלף רשומים.",
+      "performance": "[formal] הנהלת ערוץ לילה לבן ביקשה להודות לכם על תרומתכם להגעה לאלף רשומים."
+    },
+    {
+      "id": 34,
+      "scene": 2,
+      "speaker": "פניווייז",
+      "inMs": 130060,
+      "outMs": 131190,
+      "image": "02_Pennywise/PEN-01_Base.jpg",
+      "text": "אין בעד מה.",
+      "performance": "[warmly] אין בעד מה."
+    },
+    {
+      "id": 35,
+      "scene": 2,
+      "speaker": "old taxi driver v2",
+      "inMs": 131305,
+      "outMs": 132215,
+      "image": "01_SCP_Instructor/SCP-04_Deadpan.jpg",
+      "text": "לכולכם.",
+      "performance": "לכולכם."
+    },
+    {
+      "id": 36,
+      "scene": 2,
+      "speaker": "פניווייז",
+      "inMs": 132330,
+      "outMs": 133050,
+      "image": "02_Pennywise/PEN-03_SideEye.jpg",
+      "text": "אה.",
+      "performance": "[flatly] אה."
+    },
+    {
+      "id": 37,
+      "scene": 2,
+      "speaker": "old taxi driver v2",
+      "inMs": 133165,
+      "outMs": 140565,
+      "image": "01_SCP_Instructor/SCP-03B_Screen.jpg",
+      "text": "בסוף הישיבה נצלם ברכה. עד אז נעבור על המספרים, נשמע אם יש למישהו הערות, ונחתוך עוגה.",
+      "performance": "בסוף הישיבה נצלם ברכה. עד אז נעבור על המספרים, נשמע אם יש למישהו הערות, ונחתוך עוגה."
+    },
+    {
+      "id": 38,
+      "scene": 2,
+      "speaker": "ג'ון קריימר",
+      "inMs": 140680,
+      "outMs": 145270,
+      "image": "06_John_Kramer/JIG-02_Speech.jpg",
+      "text": "לפני שנתחיל... הייתי רוצה לשחק משחק.",
+      "performance": "[slowly] לפני שנתחיל... הייתי רוצה לשחק משחק."
+    },
+    {
+      "id": 39,
+      "scene": 2,
+      "speaker": "old taxi driver v2",
+      "inMs": 145385,
+      "outMs": 145875,
+      "image": "01_SCP_Instructor/SCP-04_Deadpan.jpg",
+      "text": "לא.",
+      "performance": "[firmly] לא."
+    },
+    {
+      "id": 40,
+      "scene": 2,
+      "speaker": "ג'ון קריימר",
+      "inMs": 145990,
+      "outMs": 147670,
+      "image": "06_John_Kramer/JIG-01_Base.jpg",
+      "text": "עוד לא שמעת מה החוקים.",
+      "performance": "[offended] עוד לא שמעת מה החוקים."
+    },
+    {
+      "id": 41,
+      "scene": 2,
+      "speaker": "old taxi driver v2",
+      "inMs": 147785,
+      "outMs": 154015,
+      "image": "01_SCP_Instructor/SCP-01_Base.jpg",
+      "text": "ג'ון, קיבלתי הנחיה מפורשת מהמחלקה המשפטית שאתה לא מארגן יותר פעילויות גיבוש.",
+      "performance": "ג'ון, קיבלתי הנחיה מפורשת מהמחלקה המשפטית שאתה לא מארגן יותר פעילויות גיבוש."
+    },
+    {
+      "id": 42,
+      "scene": 2,
+      "speaker": "ג'ון קריימר",
+      "inMs": 154130,
+      "outMs": 157220,
+      "image": "06_John_Kramer/JIG-02_Speech.jpg",
+      "text": "חבל. כבר חילקתי אתכם לזוגות.",
+      "performance": "[softly] חבל. כבר חילקתי אתכם לזוגות."
+    },
+    {
+      "id": 43,
+      "scene": 2,
+      "speaker": "old taxi driver v2",
+      "inMs": 157335,
+      "outMs": 168055,
+      "image": "01_SCP_Instructor/SCP-03_Presentation.jpg",
+      "text": "טוב. לפי הנתונים שהדפיסו לי פה, שני הסרטונים הכי נצפים בערוץ הם על Poppy Playtime. יחד עם הסיפור על המפעל, זה כמעט שמונת אלפים צפיות.",
+      "performance": "טוב. לפי הנתונים שהדפיסו לי פה, שני הסרטונים הכי נצפים בערוץ הם על Poppy Playtime. יחד עם הסיפור על המפעל, זה כמעט שמונת אלפים צפיות."
+    },
+    {
+      "id": 44,
+      "scene": 2,
+      "speaker": "פניווייז",
+      "inMs": 168170,
+      "outMs": 169270,
+      "image": "02_Pennywise/PEN-02_Outrage.jpg",
+      "text": "סליחה?!",
+      "performance": "[high voice] סליחה?!"
+    },
+    {
+      "id": 45,
+      "scene": 2,
+      "speaker": "old taxi driver v2",
+      "inMs": 169385,
+      "outMs": 171975,
+      "image": "01_SCP_Instructor/SCP-03B_Screen.jpg",
+      "text": "אני אומר, כמעט שמונת אלפים.",
+      "performance": "אני אומר, כמעט שמונת אלפים."
+    },
+    {
+      "id": 46,
+      "scene": 2,
+      "speaker": "פניווייז",
+      "inMs": 172090,
+      "outMs": 178770,
+      "image": "02_Pennywise/PEN-02_Outrage.jpg",
+      "text": "לא, לא, שמעתי אותך מצוין. אתה סופר לו שלושה סרטונים ולי רק אחד?",
+      "performance": "[laughs nervously] לא, לא, שמעתי אותך מצוין. אתה סופר לו שלושה סרטונים ולי רק אחד?"
+    },
+    {
+      "id": 47,
+      "scene": 2,
+      "speaker": "old taxi driver v2",
+      "inMs": 178885,
+      "outMs": 186295,
+      "image": "01_SCP_Instructor/SCP-03_Presentation.jpg",
+      "text": "רגע, האגי וואגי, תוריד את היד. הסרטון השני נקרא ״כל הצעצועים״. גם אתה לא עשית את זה לבד.",
+      "performance": "רגע, האגי וואגי, תוריד את היד. הסרטון השני נקרא ״כל הצעצועים״. גם אתה לא עשית את זה לבד."
+    },
+    {
+      "id": 48,
+      "scene": 2,
+      "speaker": "פניווייז",
+      "inMs": 186410,
+      "outMs": 194150,
+      "image": "02_Pennywise/PEN-02_Outrage.jpg",
+      "text": "יש עליי ספר, מיני סדרה, שני סרטים וסדרת טלוויזיה! הדבר הכחול הזה נראה כמו מגב שיצא משליטה!",
+      "performance": "[outraged] יש עליי ספר, מיני סדרה, שני סרטים וסדרת טלוויזיה! הדבר הכחול הזה נראה כמו מגב שיצא משליטה!"
+    },
+    {
+      "id": 49,
+      "scene": 2,
+      "speaker": "פרדי קרוגר",
+      "inMs": 194265,
+      "outMs": 197735,
+      "image": "03_Freddy_Krueger/KRU-03_Smirk.jpg",
+      "text": "תיזהר, הוא עוד יעשה לך אנבוקסינג.",
+      "performance": "[chuckles] תיזהר, הוא עוד יעשה לך אנבוקסינג."
+    },
+    {
+      "id": 50,
+      "scene": 2,
+      "speaker": "פרדי פזבר",
+      "inMs": 197850,
+      "outMs": 204110,
+      "image": "04_Freddy_Fazbear/FAZ-01_Base.jpg",
+      "text": "אצלנו ב־Fazbear Entertainment אנחנו מעדיפים למדוד הצלחה לפי כמות הלקוחות שחוזרים אלינו.",
+      "performance": "[proudly] אצלנו ב־Fazbear Entertainment אנחנו מעדיפים למדוד הצלחה לפי כמות הלקוחות שחוזרים אלינו."
+    },
+    {
+      "id": 51,
+      "scene": 2,
+      "speaker": "פרדי קרוגר",
+      "inMs": 204225,
+      "outMs": 205535,
+      "image": "03_Freddy_Krueger/KRU-02_Leaning.jpg",
+      "text": "בתור מה?",
+      "performance": "[mischievously] בתור מה?"
+    },
+    {
+      "id": 52,
+      "scene": 2,
+      "speaker": "פרדי פזבר",
+      "inMs": 205650,
+      "outMs": 210700,
+      "image": "04_Freddy_Fazbear/FAZ-03_Confused.jpg",
+      "text": "אני...  אינני מוסמך להגיב בנוגע להליכים משפטיים מתמשכים!",
+      "performance": "[hesitant] אני... [brightly] אינני מוסמך להגיב בנוגע להליכים משפטיים מתמשכים!"
+    },
+    {
+      "id": 53,
+      "scene": 2,
+      "speaker": "פניווייז",
+      "inMs": 211320,
+      "outMs": 220160,
+      "image": "02_Pennywise/PEN-04_Interview.jpg",
+      "text": "אני לא מקנא. באמת שלא. אני שמח לראות אמנים צעירים מצליחים.   אני רק מקווה שהוא עשוי מחומר מתכלה.",
+      "performance": "[delicately] אני לא מקנא. באמת שלא. אני שמח לראות אמנים צעירים מצליחים. [pause] [whispers] אני רק מקווה שהוא עשוי מחומר מתכלה."
+    },
+    {
+      "id": 54,
+      "scene": 2,
+      "speaker": "ג'ף הרוצח",
+      "inMs": 220640,
+      "outMs": 222960,
+      "image": "05_Jeff_the_Killer/JEF-01_Base.jpg",
+      "text": "אפשר לדעת כמה אנשים נרשמו דרכי?",
+      "performance": "[impatient] אפשר לדעת כמה אנשים נרשמו דרכי?"
+    },
+    {
+      "id": 55,
+      "scene": 2,
+      "speaker": "old taxi driver v2",
+      "inMs": 223075,
+      "outMs": 224135,
+      "image": "01_SCP_Instructor/SCP-06_Report.jpg",
+      "text": "איפה זה כתוב?",
+      "performance": "איפה זה כתוב?"
+    },
+    {
+      "id": 56,
+      "scene": 2,
+      "speaker": "פרדי פזבר",
+      "inMs": 224250,
+      "outMs": 227400,
+      "image": "04_Freddy_Fazbear/FAZ-01_Base.jpg",
+      "text": "אמורה להיות לך עמודה עם הכותרת ״מנויים״.",
+      "performance": "[helpfully] אמורה להיות לך עמודה עם הכותרת ״מנויים״."
+    },
+    {
+      "id": 57,
+      "scene": 2,
+      "speaker": "old taxi driver v2",
+      "inMs": 227515,
+      "outMs": 233105,
+      "image": "01_SCP_Instructor/SCP-06_Report.jpg",
+      "text": "יש לי ״צפיות״, ״משך הסרטון״...  זהו. פה נגמר הדף.",
+      "performance": "יש לי ״צפיות״, ״משך הסרטון״... [pause] זהו. פה נגמר הדף."
+    },
+    {
+      "id": 58,
+      "scene": 2,
+      "speaker": "סקווידוויד",
+      "inMs": 233220,
+      "outMs": 235050,
+      "image": "07_Squidward/SQUID-01_Base.jpg",
+      "text": "ניסית להפוך אותו?",
+      "performance": "[weary] ניסית להפוך אותו?"
+    },
+    {
+      "id": 59,
+      "scene": 2,
+      "speaker": "old taxi driver v2",
+      "inMs": 235165,
+      "outMs": 235875,
+      "image": "01_SCP_Instructor/SCP-04_Deadpan.jpg",
+      "text": "...אה.",
+      "performance": "[quietly] ...אה."
+    },
+    {
+      "id": 60,
+      "scene": 2,
+      "speaker": "ג'ף הרוצח",
+      "inMs": 235990,
+      "outMs": 236710,
+      "image": "05_Jeff_the_Killer/JEF-02_Outburst.jpg",
+      "text": "נו?!",
+      "performance": "נו?!"
+    },
+    {
+      "id": 61,
+      "scene": 2,
+      "speaker": "old taxi driver v2",
+      "inMs": 236825,
+      "outMs": 240125,
+      "image": "01_SCP_Instructor/SCP-06_Report.jpg",
+      "text": "מאחורה יש הוראות הפעלה למכונת למינציה.",
+      "performance": "מאחורה יש הוראות הפעלה למכונת למינציה."
+    },
+    {
+      "id": 62,
+      "scene": 2,
+      "speaker": "old taxi driver v2",
+      "inMs": 240825,
+      "outMs": 251785,
+      "image": "01_SCP_Instructor/SCP-08_Interview.jpg",
+      "text": "אצלנו בקרן מדפיסים על שני הצדדים. זה נוהל שנכנס אחרי שמישהו מצא בפח את התיק הרפואי של מלך הארגמן.  עכשיו זה על הצד השני של התלוש שלי.",
+      "performance": "[dryly] אצלנו בקרן מדפיסים על שני הצדדים. זה נוהל שנכנס אחרי שמישהו מצא בפח את התיק הרפואי של מלך הארגמן. [pause] עכשיו זה על הצד השני של התלוש שלי."
+    },
+    {
+      "id": 63,
+      "scene": 3,
+      "speaker": "ג'ף הרוצח",
+      "inMs": 252635,
+      "outMs": 264955,
+      "image": "05_Jeff_the_Killer/JEF-02_Outburst.jpg",
+      "text": "שעה וחמש דקות. שעה וחמש דקות של סיפור מקור, ילדות קשה, טראומה, היחסים שלי עם המשפחה...  ואז אתם מעלים עשר דקות על בובת שועל, והיא מקבלת יותר צפיות ממני?!",
+      "performance": "[building frustration] שעה וחמש דקות. שעה וחמש דקות של סיפור מקור, ילדות קשה, טראומה, היחסים שלי עם המשפחה... [shouting] ואז אתם מעלים עשר דקות על בובת שועל, והיא מקבלת יותר צפיות ממני?!"
+    },
+    {
+      "id": 64,
+      "scene": 3,
+      "speaker": "פרדי קרוגר",
+      "inMs": 265070,
+      "outMs": 267620,
+      "image": "03_Freddy_Krueger/KRU-03_Smirk.jpg",
+      "text": "אולי היא יודעת מתי לסיים סיפור.",
+      "performance": "[dryly] אולי היא יודעת מתי לסיים סיפור."
+    },
+    {
+      "id": 65,
+      "scene": 3,
+      "speaker": "ג'ף הרוצח",
+      "inMs": 267735,
+      "outMs": 269545,
+      "image": "05_Jeff_the_Killer/JEF-01_Base.jpg",
+      "text": "אני דורש עוד סרטון.",
+      "performance": "אני דורש עוד סרטון."
+    },
+    {
+      "id": 66,
+      "scene": 3,
+      "speaker": "old taxi driver v2",
+      "inMs": 269660,
+      "outMs": 271190,
+      "image": "01_SCP_Instructor/SCP-01B_Coffee.jpg",
+      "text": "כבר עשו לך עוד סרטון.",
+      "performance": "כבר עשו לך עוד סרטון."
+    },
+    {
+      "id": 67,
+      "scene": 3,
+      "speaker": "ג'ף הרוצח",
+      "inMs": 271305,
+      "outMs": 273135,
+      "image": "05_Jeff_the_Killer/JEF-02_Outburst.jpg",
+      "text": "אחד טוב.",
+      "performance": "[through clenched teeth] אחד טוב."
+    },
+    {
+      "id": 68,
+      "scene": 3,
+      "speaker": "old taxi driver v2",
+      "inMs": 273250,
+      "outMs": 274700,
+      "image": "01_SCP_Instructor/SCP-04_Deadpan.jpg",
+      "text": "אני אעביר את המשוב.",
+      "performance": "אני אעביר את המשוב."
+    },
+    {
+      "id": 69,
+      "scene": 3,
+      "speaker": "ג'ף הרוצח",
+      "inMs": 275220,
+      "outMs": 293450,
+      "image": "05_Jeff_the_Killer/JEF-04_Interview.jpg",
+      "text": "אתה יודע איך זה לקום בבוקר ולגלות שמישהו שִׁכְתֵּב לך את הילדות? באחת הגרסאות אח שלי מת. באחת הוא חי. באחת הוא מנסה להרוג אותי.  אתמול הוא מתקשר אליי. אני נותן לזה לצלצל. מה אני אגיד לו?  ״היי, מה קורה, עד איזה פרק אתה?״",
+      "performance": "[defensive] אתה יודע איך זה לקום בבוקר ולגלות שמישהו שִׁכְתֵּב לך את הילדות? באחת הגרסאות אח שלי מת. באחת הוא חי. באחת הוא מנסה להרוג אותי. [quietly] אתמול הוא מתקשר אליי. אני נותן לזה לצלצל. מה אני אגיד לו? [nervous laugh] ״היי, מה קורה, עד איזה פרק אתה?״"
+    },
+    {
+      "id": 70,
+      "scene": 3,
+      "speaker": "סקווידוויד",
+      "inMs": 294000,
+      "outMs": 297010,
+      "image": "07_Squidward/SQUID-01_Base.jpg",
+      "text": "הייתי רוצה להגיש תלונה רשמית.",
+      "performance": "[clears throat] הייתי רוצה להגיש תלונה רשמית."
+    },
+    {
+      "id": 71,
+      "scene": 3,
+      "speaker": "old taxi driver v2",
+      "inMs": 297125,
+      "outMs": 298715,
+      "image": "01_SCP_Instructor/SCP-01_Base.jpg",
+      "text": "בבקשה, סקווידוויד.",
+      "performance": "בבקשה, סקווידוויד."
+    },
+    {
+      "id": 72,
+      "scene": 3,
+      "speaker": "סקווידוויד",
+      "inMs": 298830,
+      "outMs": 312020,
+      "image": "07_Squidward/SQUID-01_Base.jpg",
+      "text": "אני מוזיקאי. אני אמן. אני מקדיש את חיי לתרבות. ופעם אחת... פעם אחת בחיים שלי מישהו מתקשר אליי ואומר לי, ״שמענו את ההקלטה שלך. אנחנו רוצים לעשות עליך סרט״.",
+      "performance": "[dramatically] אני מוזיקאי. אני אמן. אני מקדיש את חיי לתרבות. ופעם אחת... פעם אחת בחיים שלי מישהו מתקשר אליי ואומר לי, ״שמענו את ההקלטה שלך. אנחנו רוצים לעשות עליך סרט״."
+    },
+    {
+      "id": 73,
+      "scene": 3,
+      "speaker": "old taxi driver v2",
+      "inMs": 312135,
+      "outMs": 312625,
+      "image": "01_SCP_Instructor/SCP-04_Deadpan.jpg",
+      "text": "נו?",
+      "performance": "נו?"
+    },
+    {
+      "id": 74,
+      "scene": 3,
+      "speaker": "סקווידוויד",
+      "inMs": 312740,
+      "outMs": 314150,
+      "image": "07_Squidward/SQUID-02_Outrage.jpg",
+      "text": "רֶד מִיסְט?!",
+      "performance": "[furious] רֶד מִיסְט?!"
+    },
+    {
+      "id": 75,
+      "scene": 3,
+      "speaker": "פרדי קרוגר",
+      "inMs": 314265,
+      "outMs": 320055,
+      "image": "03_Freddy_Krueger/KRU-02_Leaning.jpg",
+      "text": "תראה את הצד החיובי. ישבת רבע שעה על במה, ואף אחד לא יצא באמצע.",
+      "performance": "[amused] תראה את הצד החיובי. ישבת רבע שעה על במה, ואף אחד לא יצא באמצע."
+    },
+    {
+      "id": 76,
+      "scene": 3,
+      "speaker": "סקווידוויד",
+      "inMs": 320170,
+      "outMs": 326600,
+      "image": "07_Squidward/SQUID-03_Phone.jpg",
+      "text": "אתה יודע מה הכי פגע בי? בנאדם בתגובות כתב, ״את הקטע עם הקלרינט היה אפשר לחסוך״.",
+      "performance": "[quietly] אתה יודע מה הכי פגע בי? בנאדם בתגובות כתב, ״את הקטע עם הקלרינט היה אפשר לחסוך״."
+    },
+    {
+      "id": 77,
+      "scene": 3,
+      "speaker": "old taxi driver v2",
+      "inMs": 326715,
+      "outMs": 328825,
+      "image": "01_SCP_Instructor/SCP-01B_Coffee.jpg",
+      "text": "טוב, תמיד יש אחד כזה.",
+      "performance": "טוב, תמיד יש אחד כזה."
+    },
+    {
+      "id": 78,
+      "scene": 3,
+      "speaker": "סקווידוויד",
+      "inMs": 328940,
+      "outMs": 330510,
+      "image": "07_Squidward/SQUID-03_Phone.jpg",
+      "text": "עשיתם לו לב.",
+      "performance": "[voice cracking] עשיתם לו לב."
+    },
+    {
+      "id": 79,
+      "scene": 3,
+      "speaker": "סקווידוויד",
+      "inMs": 331210,
+      "outMs": 338230,
+      "image": "07_Squidward/SQUID-04_Interview.jpg",
+      "text": "כן, שמרתי צילום מסך.  לא, אני לא מסתכל על זה כל יום.  עכשיו הסתכלתי כי שאלת.",
+      "performance": "[bitterly] כן, שמרתי צילום מסך. [pause] לא, אני לא מסתכל על זה כל יום. [annoyed] עכשיו הסתכלתי כי שאלת."
+    },
+    {
+      "id": 80,
+      "scene": 3,
+      "speaker": "ג'ק הצוחק",
+      "inMs": 338870,
+      "outMs": 345080,
+      "image": "08_Laughing_Jack/JACK-02_Hand_Raised.jpg",
+      "text": "יש לי, יש לי, יש לי! תעשו פרק של ״מאחורי הסיוט״, מי הליצן הכי מפחיד באינטרנט!",
+      "performance": "[breathless] יש לי, יש לי, יש לי! תעשו פרק של ״מאחורי הסיוט״, מי הליצן הכי מפחיד באינטרנט!"
+    },
+    {
+      "id": 81,
+      "scene": 3,
+      "speaker": "פניווייז",
+      "inMs": 345195,
+      "outMs": 348315,
+      "image": "02_Pennywise/PEN-03_SideEye.jpg",
+      "text": "אוי, נו. שנינו יודעים איך זה ייגמר.",
+      "performance": "[smugly] אוי, נו. שנינו יודעים איך זה ייגמר."
+    },
+    {
+      "id": 82,
+      "scene": 3,
+      "speaker": "ג'ק הצוחק",
+      "inMs": 348430,
+      "outMs": 349460,
+      "image": "08_Laughing_Jack/JACK-01_Base.jpg",
+      "text": "נכון?!",
+      "performance": "[delighted] נכון?!"
+    },
+    {
+      "id": 83,
+      "scene": 3,
+      "speaker": "פניווייז",
+      "inMs": 349575,
+      "outMs": 351345,
+      "image": "02_Pennywise/PEN-01_Base.jpg",
+      "text": "לא התכוונתי אליך.",
+      "performance": "[deep voice] לא התכוונתי אליך."
+    },
+    {
+      "id": 84,
+      "scene": 3,
+      "speaker": "ג'ק הצוחק",
+      "inMs": 351460,
+      "outMs": 355840,
+      "image": "08_Laughing_Jack/JACK-03_Laughing.jpg",
+      "text": "אוי, איזו השפלה!  עוד פעם.",
+      "performance": "[cackles] אוי, איזו השפלה! [whispers] עוד פעם."
+    },
+    {
+      "id": 85,
+      "scene": 3,
+      "speaker": "old taxi driver v2",
+      "inMs": 355955,
+      "outMs": 360795,
+      "image": "01_SCP_Instructor/SCP-01_Base.jpg",
+      "text": "רגע. ארט העביר לי פתק.  ״שניכם חופרים״.",
+      "performance": "רגע. ארט העביר לי פתק. [clears throat] ״שניכם חופרים״."
+    },
+    {
+      "id": 86,
+      "scene": 3,
+      "speaker": "פרדי קרוגר",
+      "inMs": 360910,
+      "outMs": 363710,
+      "image": "03_Freddy_Krueger/KRU-03_Smirk.jpg",
+      "text": "אני מחבב את הבחור הזה.",
+      "performance": "[laughs] אני מחבב את הבחור הזה."
+    },
+    {
+      "id": 87,
+      "scene": 3,
+      "speaker": "old taxi driver v2",
+      "inMs": 363825,
+      "outMs": 370855,
+      "image": "01_SCP_Instructor/SCP-01_Base.jpg",
+      "text": "סלנדרמן, אני רואה שאתה מצביע. אני רק מזכיר שהקלטת את התגובה שלך מראש. תכף נשמיע.",
+      "performance": "סלנדרמן, אני רואה שאתה מצביע. אני רק מזכיר שהקלטת את התגובה שלך מראש. תכף נשמיע."
+    },
+    {
+      "id": 88,
+      "scene": 3,
+      "speaker": "old taxi driver v2",
+      "inMs": 373330,
+      "outMs": 373880,
+      "image": "01_SCP_Instructor/SCP-04_Deadpan.jpg",
+      "text": "זהו?",
+      "performance": "זהו?"
+    },
+    {
+      "id": 89,
+      "scene": 3,
+      "speaker": "ביגפוט",
+      "inMs": 373995,
+      "outMs": 376625,
+      "image": "09_Bigfoot/BIG-02_Closeup.jpg",
+      "text": "לא. הוא שאל אם שומעים.",
+      "performance": "[softly] לא. הוא שאל אם שומעים."
+    },
+    {
+      "id": 90,
+      "scene": 3,
+      "speaker": "old taxi driver v2",
+      "inMs": 377245,
+      "outMs": 390455,
+      "image": "01_SCP_Instructor/SCP-08_Interview.jpg",
+      "text": "דווקא סלנדרמן, אני מאוד מרוצה ממנו. מגיע בזמן, לא מתווכח, אף פעם לא שמעתי ממנו תלונה.  עכשיו אני מתחיל לחשוב שאולי גם בישיבות הקודמות הוא עוד היה בבדיקת סאונד.",
+      "performance": "[thoughtful] דווקא סלנדרמן, אני מאוד מרוצה ממנו. מגיע בזמן, לא מתווכח, אף פעם לא שמעתי ממנו תלונה. [pause] עכשיו אני מתחיל לחשוב שאולי גם בישיבות הקודמות הוא עוד היה בבדיקת סאונד."
+    },
+    {
+      "id": 91,
+      "scene": 4,
+      "speaker": "ביגפוט",
+      "inMs": 391195,
+      "outMs": 395635,
+      "image": "09_Bigfoot/BIG-01_Base.jpg",
+      "text": "אה... סליחה. אתם חייבים לצלם את כל הישיבה?",
+      "performance": "[nervous] אה... סליחה. אתם חייבים לצלם את כל הישיבה?"
+    },
+    {
+      "id": 92,
+      "scene": 4,
+      "speaker": "old taxi driver v2",
+      "inMs": 395750,
+      "outMs": 396960,
+      "image": "01_SCP_Instructor/SCP-01_Base.jpg",
+      "text": "כן. למה?",
+      "performance": "כן. למה?"
+    },
+    {
+      "id": 93,
+      "scene": 4,
+      "speaker": "ביגפוט",
+      "inMs": 397075,
+      "outMs": 399165,
+      "image": "09_Bigfoot/BIG-02_Closeup.jpg",
+      "text": "אפשר לפחות לא בפוקוס?",
+      "performance": "אפשר לפחות לא בפוקוס?"
+    },
+    {
+      "id": 94,
+      "scene": 4,
+      "speaker": "old taxi driver v2",
+      "inMs": 399280,
+      "outMs": 404500,
+      "image": "01_SCP_Instructor/SCP-04_Deadpan.jpg",
+      "text": "ביגפוט, מאחוריך יש קיר לבן. מה אני אגיד לצלם? תתמקד בקיר?",
+      "performance": "ביגפוט, מאחוריך יש קיר לבן. מה אני אגיד לצלם? תתמקד בקיר?"
+    },
+    {
+      "id": 95,
+      "scene": 4,
+      "speaker": "ביגפוט",
+      "inMs": 404615,
+      "outMs": 406265,
+      "image": "09_Bigfoot/BIG-01_Base.jpg",
+      "text": "כן, תודה רבה.",
+      "performance": "[relieved] כן, תודה רבה."
+    },
+    {
+      "id": 96,
+      "scene": 4,
+      "speaker": "ביגפוט",
+      "inMs": 406885,
+      "outMs": 420505,
+      "image": "09_Bigfoot/BIG-03_Interview.jpg",
+      "text": "שישים שנה מצלמים אותי מרחוק, ביער, עם מצלמות איומות. ואז דווקא פה, כשאני אוכל בורקס ונופל לי על החולצה, פתאום יש ארבע קֵיי.  רואים את הגבינה?",
+      "performance": "[softly] שישים שנה מצלמים אותי מרחוק, ביער, עם מצלמות איומות. ואז דווקא פה, כשאני אוכל בורקס ונופל לי על החולצה, פתאום יש ארבע קֵיי. [hesitates] רואים את הגבינה?"
+    },
+    {
+      "id": 97,
+      "scene": 4,
+      "speaker": "נסי",
+      "inMs": 421315,
+      "outMs": 423905,
+      "image": "10_Nessie/NES-02_Closeup.jpg",
+      "text": "הלו?! שומעים אותי בסקוטלנד?",
+      "performance": "[shouting] הלו?! שומעים אותי בסקוטלנד?"
+    },
+    {
+      "id": 98,
+      "scene": 4,
+      "speaker": "old taxi driver v2",
+      "inMs": 424020,
+      "outMs": 427160,
+      "image": "01_SCP_Instructor/SCP-01_Base.jpg",
+      "text": "אנחנו בארץ, נסי. את בסקוטלנד.",
+      "performance": "אנחנו בארץ, נסי. את בסקוטלנד."
+    },
+    {
+      "id": 99,
+      "scene": 4,
+      "speaker": "נסי",
+      "inMs": 427275,
+      "outMs": 430205,
+      "image": "10_Nessie/NES-01_Base.jpg",
+      "text": "אז למה כתוב לי פה שאני המארחת?",
+      "performance": "אז למה כתוב לי פה שאני המארחת?"
+    },
+    {
+      "id": 100,
+      "scene": 4,
+      "speaker": "old taxi driver v2",
+      "inMs": 430320,
+      "outMs": 434860,
+      "image": "01_SCP_Instructor/SCP-01B_Coffee.jpg",
+      "text": "כי את פתחת את הקישור ביום שני. מאז אנחנו נכנסים דרכך.",
+      "performance": "כי את פתחת את הקישור ביום שני. מאז אנחנו נכנסים דרכך."
+    },
+    {
+      "id": 101,
+      "scene": 4,
+      "speaker": "נסי",
+      "inMs": 434975,
+      "outMs": 440055,
+      "image": "10_Nessie/NES-02_Closeup.jpg",
+      "text": "אז אתם רוצים להגיד לי שכבר שלושה ימים אתם שומעים כל מה שקורה אצלי באגם?",
+      "performance": "[outraged] אז אתם רוצים להגיד לי שכבר שלושה ימים אתם שומעים כל מה שקורה אצלי באגם?"
+    },
+    {
+      "id": 102,
+      "scene": 4,
+      "speaker": "old taxi driver v2",
+      "inMs": 440170,
+      "outMs": 441850,
+      "image": "01_SCP_Instructor/SCP-04_Deadpan.jpg",
+      "text": "לא הכול.",
+      "performance": "[carefully] לא הכול."
+    },
+    {
+      "id": 103,
+      "scene": 4,
+      "speaker": "נסי",
+      "inMs": 441965,
+      "outMs": 443155,
+      "image": "10_Nessie/NES-01_Base.jpg",
+      "text": "מה שמעתם?",
+      "performance": "[quietly] מה שמעתם?"
+    },
+    {
+      "id": 104,
+      "scene": 4,
+      "speaker": "old taxi driver v2",
+      "inMs": 443270,
+      "outMs": 446200,
+      "image": "01_SCP_Instructor/SCP-01_Base.jpg",
+      "text": "אתמול היה ריב עם מישהו בשם אלן.",
+      "performance": "אתמול היה ריב עם מישהו בשם אלן."
+    },
+    {
+      "id": 105,
+      "scene": 4,
+      "speaker": "נסי",
+      "inMs": 446315,
+      "outMs": 451615,
+      "image": "10_Nessie/NES-03_Boat.jpg",
+      "text": "כי הוא מתקרב עם הסירה! יש לו את כל האגם! הוא חייב לעבור לי ליד הראש?!",
+      "performance": "[furious] כי הוא מתקרב עם הסירה! יש לו את כל האגם! הוא חייב לעבור לי ליד הראש?!"
+    },
+    {
+      "id": 106,
+      "scene": 4,
+      "speaker": "ביגפוט",
+      "inMs": 451730,
+      "outMs": 453530,
+      "image": "09_Bigfoot/BIG-01_Base.jpg",
+      "text": "גם אצלך הם עושים את זה?",
+      "performance": "[sympathetic] גם אצלך הם עושים את זה?"
+    },
+    {
+      "id": 107,
+      "scene": 4,
+      "speaker": "נסי",
+      "inMs": 453645,
+      "outMs": 455585,
+      "image": "10_Nessie/NES-02_Closeup.jpg",
+      "text": "רגע... מי דיבר?",
+      "performance": "רגע... מי דיבר?"
+    },
+    {
+      "id": 108,
+      "scene": 4,
+      "speaker": "ביגפוט",
+      "inMs": 455700,
+      "outMs": 456660,
+      "image": "09_Bigfoot/BIG-02_Closeup.jpg",
+      "text": "ביגפוט.",
+      "performance": "ביגפוט."
+    },
+    {
+      "id": 109,
+      "scene": 4,
+      "speaker": "נסי",
+      "inMs": 456775,
+      "outMs": 462855,
+      "image": "10_Nessie/NES-01_Base.jpg",
+      "text": "אוי, מותק! שנים אני מנסה להשיג אותך! שלחתי לך בקשת חברות.",
+      "performance": "[warmly] אוי, מותק! שנים אני מנסה להשיג אותך! שלחתי לך בקשת חברות."
+    },
+    {
+      "id": 110,
+      "scene": 4,
+      "speaker": "ביגפוט",
+      "inMs": 462970,
+      "outMs": 468250,
+      "image": "09_Bigfoot/BIG-01_Base.jpg",
+      "text": "אה... כן, אני פשוט לא מאשר אנשים שאין להם תמונת פרופיל.",
+      "performance": "[embarrassed] אה... כן, אני פשוט לא מאשר אנשים שאין להם תמונת פרופיל."
+    },
+    {
+      "id": 111,
+      "scene": 4,
+      "speaker": "נסי",
+      "inMs": 468365,
+      "outMs": 470565,
+      "image": "10_Nessie/NES-02_Closeup.jpg",
+      "text": "תסלח לי, ראית את שלך?",
+      "performance": "[flatly] תסלח לי, ראית את שלך?"
+    },
+    {
+      "id": 112,
+      "scene": 4,
+      "speaker": "old taxi driver v2",
+      "inMs": 471405,
+      "outMs": 483725,
+      "image": "01_SCP_Instructor/SCP-06_Report.jpg",
+      "text": "ביקשו ממני להקריא משהו.  אם אתם נהנים מהסרטון ועדיין לא נרשמתם ללילה לבן, נשמח אם תירשמו לערוץ.  ובשם מי שאחראי על האירוע הבא, קחו את הזמן.",
+      "performance": "[clears throat] ביקשו ממני להקריא משהו. [warmly] אם אתם נהנים מהסרטון ועדיין לא נרשמתם ללילה לבן, נשמח אם תירשמו לערוץ. [dryly] ובשם מי שאחראי על האירוע הבא, קחו את הזמן."
+    },
+    {
+      "id": 113,
+      "scene": 5,
+      "speaker": "old taxi driver v2",
+      "inMs": 484525,
+      "outMs": 488685,
+      "image": "01_SCP_Instructor/SCP-01_Base.jpg",
+      "text": "טוב, הצעות לשיפור הערוץ. ג'ון, בלי משחקים.",
+      "performance": "טוב, הצעות לשיפור הערוץ. ג'ון, בלי משחקים."
+    },
+    {
+      "id": 114,
+      "scene": 5,
+      "speaker": "ג'ון קריימר",
+      "inMs": 488800,
+      "outMs": 489980,
+      "image": "06_John_Kramer/JIG-01_Base.jpg",
+      "text": "אז אין לי.",
+      "performance": "[disappointed] אז אין לי."
+    },
+    {
+      "id": 115,
+      "scene": 5,
+      "speaker": "פרדי פזבר",
+      "inMs": 490095,
+      "outMs": 493045,
+      "image": "04_Freddy_Fazbear/FAZ-02_Presentation.jpg",
+      "text": "הכנתי מצגת קצרצרה על שימור לקוחות!",
+      "performance": "[excited] הכנתי מצגת קצרצרה על שימור לקוחות!"
+    },
+    {
+      "id": 116,
+      "scene": 5,
+      "speaker": "old taxi driver v2",
+      "inMs": 493160,
+      "outMs": 494390,
+      "image": "01_SCP_Instructor/SCP-04_Deadpan.jpg",
+      "text": "כמה שקופיות?",
+      "performance": "כמה שקופיות?"
+    },
+    {
+      "id": 117,
+      "scene": 5,
+      "speaker": "פרדי פזבר",
+      "inMs": 494505,
+      "outMs": 495975,
+      "image": "04_Freddy_Fazbear/FAZ-02_Presentation.jpg",
+      "text": "שבעים ושתיים!",
+      "performance": "שבעים ושתיים!"
+    },
+    {
+      "id": 118,
+      "scene": 5,
+      "speaker": "old taxi driver v2",
+      "inMs": 496090,
+      "outMs": 496990,
+      "image": "01_SCP_Instructor/SCP-05_Frustrated.jpg",
+      "text": "הבא בתור.",
+      "performance": "הבא בתור."
+    },
+    {
+      "id": 119,
+      "scene": 5,
+      "speaker": "ג'ף הרוצח",
+      "inMs": 497105,
+      "outMs": 502025,
+      "image": "05_Jeff_the_Killer/JEF-02_Outburst.jpg",
+      "text": "תעשו סרטון שבו כל המפלצות נלחמות אחת בשנייה, והכי חזק מנצח.",
+      "performance": "[excited] תעשו סרטון שבו כל המפלצות נלחמות אחת בשנייה, והכי חזק מנצח."
+    },
+    {
+      "id": 120,
+      "scene": 5,
+      "speaker": "פניווייז",
+      "inMs": 502140,
+      "outMs": 505050,
+      "image": "02_Pennywise/PEN-01_Base.jpg",
+      "text": "אני לא משתתף בהפקות דלות תקציב.",
+      "performance": "[condescending] אני לא משתתף בהפקות דלות תקציב."
+    },
+    {
+      "id": 121,
+      "scene": 5,
+      "speaker": "פרדי קרוגר",
+      "inMs": 505165,
+      "outMs": 510425,
+      "image": "03_Freddy_Krueger/KRU-02_Leaning.jpg",
+      "text": "אתה השתתפת בסרט שבו חבורת אנשים ניצחה אותך כי הם קראו לך בשמות.",
+      "performance": "[amused] אתה השתתפת בסרט שבו חבורת אנשים ניצחה אותך כי הם קראו לך בשמות."
+    },
+    {
+      "id": 122,
+      "scene": 5,
+      "speaker": "פניווייז",
+      "inMs": 510540,
+      "outMs": 513990,
+      "image": "02_Pennywise/PEN-03_SideEye.jpg",
+      "text": "פרדי...  מתי יצא הסרט האחרון שלך?",
+      "performance": "[softly] פרדי... [sweetly] מתי יצא הסרט האחרון שלך?"
+    },
+    {
+      "id": 123,
+      "scene": 5,
+      "speaker": "פרדי קרוגר",
+      "inMs": 514105,
+      "outMs": 515865,
+      "image": "03_Freddy_Krueger/KRU-03_Smirk.jpg",
+      "text": "תמשיך, ליצן.",
+      "performance": "[low voice] תמשיך, ליצן."
+    },
+    {
+      "id": 124,
+      "scene": 5,
+      "speaker": "פניווייז",
+      "inMs": 515980,
+      "outMs": 519010,
+      "image": "02_Pennywise/PEN-01_Base.jpg",
+      "text": "מתי יצא הסרט האחרון שלך?",
+      "performance": "[singing] מתי יצא הסרט האחרון שלך?"
+    },
+    {
+      "id": 125,
+      "scene": 5,
+      "speaker": "old taxi driver v2",
+      "inMs": 519125,
+      "outMs": 525635,
+      "image": "01_SCP_Instructor/SCP-05_Frustrated.jpg",
+      "text": "מספיק. אתם אנשים בני ארבעים פלוס. חלקכם בני מיליוני שנים. תתנהגו בהתאם.",
+      "performance": "מספיק. אתם אנשים בני ארבעים פלוס. חלקכם בני מיליוני שנים. תתנהגו בהתאם."
+    },
+    {
+      "id": 126,
+      "scene": 5,
+      "speaker": "ג'ון קריימר",
+      "inMs": 525750,
+      "outMs": 537790,
+      "image": "06_John_Kramer/JIG-02_Speech.jpg",
+      "text": "אם יורשה לי... כל אחד כאן קיבל הזדמנות להודות לאנשים שהקדישו לו מזמנם. ובכל זאת, כבר שעתיים לא שמעתי מכם אלא תלונות.",
+      "performance": "[slowly] אם יורשה לי... כל אחד כאן קיבל הזדמנות להודות לאנשים שהקדישו לו מזמנם. ובכל זאת, כבר שעתיים לא שמעתי מכם אלא תלונות."
+    },
+    {
+      "id": 127,
+      "scene": 5,
+      "speaker": "סקווידוויד",
+      "inMs": 537905,
+      "outMs": 540235,
+      "image": "07_Squidward/SQUID-01_Base.jpg",
+      "text": "סליחה, אני גם ביקשתי חניה.",
+      "performance": "[dryly] סליחה, אני גם ביקשתי חניה."
+    },
+    {
+      "id": 128,
+      "scene": 5,
+      "speaker": "ג'ון קריימר",
+      "inMs": 540350,
+      "outMs": 543290,
+      "image": "06_John_Kramer/JIG-01_Base.jpg",
+      "text": "כל חייכם ביקשתם שיראו אתכם.",
+      "performance": "כל חייכם ביקשתם שיראו אתכם."
+    },
+    {
+      "id": 129,
+      "scene": 5,
+      "speaker": "ביגפוט",
+      "inMs": 543405,
+      "outMs": 545675,
+      "image": "09_Bigfoot/BIG-02_Closeup.jpg",
+      "text": "אני דווקא בפירוש ביקשתי...",
+      "performance": "[quietly] אני דווקא בפירוש ביקשתי..."
+    },
+    {
+      "id": 130,
+      "scene": 5,
+      "speaker": "ג'ון קריימר",
+      "inMs": 545790,
+      "outMs": 554410,
+      "image": "06_John_Kramer/JIG-02_Speech.jpg",
+      "text": "רובכם.  ועכשיו, כשאלף איש בחרו להישאר איתכם, מה שמטריד אתכם זה מי יעמוד באמצע התמונה?",
+      "performance": "[sternly] רובכם. [pause] ועכשיו, כשאלף איש בחרו להישאר איתכם, מה שמטריד אתכם זה מי יעמוד באמצע התמונה?"
+    },
+    {
+      "id": 131,
+      "scene": 5,
+      "speaker": "פניווייז",
+      "inMs": 554525,
+      "outMs": 555955,
+      "image": "02_Pennywise/PEN-03_SideEye.jpg",
+      "text": "כבר החליטו?",
+      "performance": "[hesitant] כבר החליטו?"
+    },
+    {
+      "id": 132,
+      "scene": 5,
+      "speaker": "old taxi driver v2",
+      "inMs": 556070,
+      "outMs": 563010,
+      "image": "01_SCP_Instructor/SCP-07_Cake.jpg",
+      "text": "ג'ון, יש לך נקודה. חברים, בואו נחתוך את העוגה ונצלם את הברכה. מי רוצה שוקולד?",
+      "performance": "ג'ון, יש לך נקודה. חברים, בואו נחתוך את העוגה ונצלם את הברכה. מי רוצה שוקולד?"
+    },
+    {
+      "id": 133,
+      "scene": 5,
+      "speaker": "ג'ון קריימר",
+      "inMs": 563125,
+      "outMs": 571105,
+      "image": "06_John_Kramer/JIG-02_Speech.jpg",
+      "text": "השאלה שעליך לשאול את עצמך היא לא מה אתה רוצה... אלא מה אתה מוכן להקריב כדי...",
+      "performance": "[ominously] השאלה שעליך לשאול את עצמך היא לא מה אתה רוצה... אלא מה אתה מוכן להקריב כדי..."
+    },
+    {
+      "id": 134,
+      "scene": 5,
+      "speaker": "old taxi driver v2",
+      "inMs": 571220,
+      "outMs": 573190,
+      "image": "01_SCP_Instructor/SCP-07_Cake.jpg",
+      "text": "שוקולד או וניל, ג'ון?!",
+      "performance": "[shouting] שוקולד או וניל, ג'ון?!"
+    },
+    {
+      "id": 135,
+      "scene": 5,
+      "speaker": "ג'ון קריימר",
+      "inMs": 573305,
+      "outMs": 575835,
+      "image": "06_John_Kramer/JIG-03_Cake.jpg",
+      "text": "וניל. אם יש עם הפרח.",
+      "performance": "[quietly] וניל. אם יש עם הפרח."
+    },
+    {
+      "id": 136,
+      "scene": 5,
+      "speaker": "ג'ון קריימר",
+      "inMs": 576575,
+      "outMs": 592625,
+      "image": "06_John_Kramer/JIG-04_Interview.jpg",
+      "text": "אנשים חושבים שאני לא יודע ליהנות במסיבות. זאת טעות. אני אוהב מסיבות. אני אוהב עוגות. אני נהנה מאוד מפעילות קבוצתית.  בדרך כלל אני גם האחרון שעוזב.",
+      "performance": "[grave] אנשים חושבים שאני לא יודע ליהנות במסיבות. זאת טעות. אני אוהב מסיבות. אני אוהב עוגות. אני נהנה מאוד מפעילות קבוצתית. [long pause] בדרך כלל אני גם האחרון שעוזב."
+    },
+    {
+      "id": 137,
+      "scene": 6,
+      "speaker": "old taxi driver v2",
+      "inMs": 593325,
+      "outMs": 601465,
+      "image": "01_SCP_Instructor/SCP-01_Base.jpg",
+      "text": "טוב, עשר שניות. כולם ביחד, ״תודה לאלף המנויים של לילה לבן״. זה הכול. פניווייז, איפה אתה?",
+      "performance": "טוב, עשר שניות. כולם ביחד, ״תודה לאלף המנויים של לילה לבן״. זה הכול. פניווייז, איפה אתה?"
+    },
+    {
+      "id": 138,
+      "scene": 6,
+      "speaker": "פניווייז",
+      "inMs": 601580,
+      "outMs": 603010,
+      "image": "02_Pennywise/PEN-05_Behind_Freddy_Fazbear.jpg",
+      "text": "מאחורי הדוב.",
+      "performance": "[irritated] מאחורי הדוב."
+    },
+    {
+      "id": 139,
+      "scene": 6,
+      "speaker": "old taxi driver v2",
+      "inMs": 603125,
+      "outMs": 603725,
+      "image": "01_SCP_Instructor/SCP-04_Deadpan.jpg",
+      "text": "יופי.",
+      "performance": "יופי."
+    },
+    {
+      "id": 140,
+      "scene": 6,
+      "speaker": "פניווייז",
+      "inMs": 603840,
+      "outMs": 606390,
+      "image": "02_Pennywise/PEN-05_Behind_Freddy_Fazbear.jpg",
+      "text": "מה יופי?! אני מאחורי הדוב!",
+      "performance": "[outraged] מה יופי?! אני מאחורי הדוב!"
+    },
+    {
+      "id": 141,
+      "scene": 6,
+      "speaker": "פרדי פזבר",
+      "inMs": 606505,
+      "outMs": 608485,
+      "image": "04_Freddy_Fazbear/FAZ-01_Base.jpg",
+      "text": "אשמח להתכופף בשבילך!",
+      "performance": "[cheerfully] אשמח להתכופף בשבילך!"
+    },
+    {
+      "id": 142,
+      "scene": 6,
+      "speaker": "פניווייז",
+      "inMs": 608600,
+      "outMs": 609970,
+      "image": "02_Pennywise/PEN-03_SideEye.jpg",
+      "text": "אל תיגע בי.",
+      "performance": "[deep voice] אל תיגע בי."
+    },
+    {
+      "id": 143,
+      "scene": 6,
+      "speaker": "old taxi driver v2",
+      "inMs": 610085,
+      "outMs": 622015,
+      "image": "01_SCP_Instructor/SCP-01_Base.jpg",
+      "text": "סלנדרמן, תתכופף גם אתה. לא רואים אותך.  סליחה, לא רואים את האחרים. ג'ייסון, תן איזה נפנוף עם היד.  עם שלך! ארט, תפסיק להעביר אותה!",
+      "performance": "סלנדרמן, תתכופף גם אתה. לא רואים אותך. [pause] סליחה, לא רואים את האחרים. ג'ייסון, תן איזה נפנוף עם היד. [alarmed] עם שלך! ארט, תפסיק להעביר אותה!"
+    },
+    {
+      "id": 144,
+      "scene": 6,
+      "speaker": "סקווידוויד",
+      "inMs": 622130,
+      "outMs": 624430,
+      "image": "07_Squidward/SQUID-01_Base.jpg",
+      "text": "יש לי אוטובוס בעוד שמונה דקות.",
+      "performance": "[weary] יש לי אוטובוס בעוד שמונה דקות."
+    },
+    {
+      "id": 145,
+      "scene": 6,
+      "speaker": "old taxi driver v2",
+      "inMs": 624545,
+      "outMs": 627175,
+      "image": "01_SCP_Instructor/SCP-01_Base.jpg",
+      "text": "שלוש, שתיים, אחת...",
+      "performance": "שלוש, שתיים, אחת..."
+    },
+    {
+      "id": 146,
+      "scene": 6,
+      "speaker": "פרדי פזבר",
+      "inMs": 627455,
+      "outMs": 630505,
+      "image": "04_Freddy_Fazbear/FAZ-01_Base.jpg",
+      "text": "תודה לאלף המנויים של לילה לבן!",
+      "performance": "[excited] תודה לאלף המנויים של לילה לבן!"
+    },
+    {
+      "id": 147,
+      "scene": 6,
+      "speaker": "ג'ק הצוחק",
+      "inMs": 627510,
+      "outMs": 630470,
+      "image": "08_Laughing_Jack/JACK-02_Hand_Raised.jpg",
+      "text": "תודה לאלף המנויים של לילה לבן!",
+      "performance": "[excited] תודה לאלף המנויים של לילה לבן!"
+    },
+    {
+      "id": 148,
+      "scene": 6,
+      "speaker": "פניווייז",
+      "inMs": 630620,
+      "outMs": 634520,
+      "image": "02_Pennywise/PEN-02_Outrage.jpg",
+      "text": "ועכשיו...  כולכם תצופו!",
+      "performance": "[delighted] ועכשיו... [growling] כולכם תצופו!"
+    },
+    {
+      "id": 149,
+      "scene": 6,
+      "speaker": "old taxi driver v2",
+      "inMs": 634635,
+      "outMs": 637955,
+      "image": "01_SCP_Instructor/SCP-04_Deadpan.jpg",
+      "text": "קאט. אנחנו מודים להם, לא מאיימים עליהם.",
+      "performance": "קאט. אנחנו מודים להם, לא מאיימים עליהם."
+    },
+    {
+      "id": 150,
+      "scene": 6,
+      "speaker": "פניווייז",
+      "inMs": 638070,
+      "outMs": 639570,
+      "image": "02_Pennywise/PEN-01_Base.jpg",
+      "text": "זאת החתימה שלי!",
+      "performance": "[offended] זאת החתימה שלי!"
+    },
+    {
+      "id": 151,
+      "scene": 6,
+      "speaker": "old taxi driver v2",
+      "inMs": 639685,
+      "outMs": 642235,
+      "image": "01_SCP_Instructor/SCP-05_Frustrated.jpg",
+      "text": "טייק שני. שלוש, שתיים...",
+      "performance": "טייק שני. שלוש, שתיים..."
+    },
+    {
+      "id": 152,
+      "scene": 6,
+      "speaker": "ג'ון קריימר",
+      "inMs": 642350,
+      "outMs": 649190,
+      "image": "06_John_Kramer/JIG-02_Speech.jpg",
+      "text": "הבחירה להירשם לערוץ היא שלכם.  ההשלכות של הבחירה שלא להירשם...",
+      "performance": "[ominously] הבחירה להירשם לערוץ היא שלכם. [pause] ההשלכות של הבחירה שלא להירשם..."
+    },
+    {
+      "id": 153,
+      "scene": 6,
+      "speaker": "old taxi driver v2",
+      "inMs": 649305,
+      "outMs": 652225,
+      "image": "01_SCP_Instructor/SCP-05_Frustrated.jpg",
+      "text": "ג'ון, בחייאת, אפילו לא הגעתי לאחת!",
+      "performance": "[frustrated] ג'ון, בחייאת, אפילו לא הגעתי לאחת!"
+    },
+    {
+      "id": 154,
+      "scene": 6,
+      "speaker": "ג'ף הרוצח",
+      "inMs": 652340,
+      "outMs": 655300,
+      "image": "05_Jeff_the_Killer/JEF-03_Bored.jpg",
+      "text": "אפשר כבר לסיים? אני מת לישון.",
+      "performance": "[exhausted] אפשר כבר לסיים? אני מת לישון."
+    },
+    {
+      "id": 155,
+      "scene": 6,
+      "speaker": "פרדי קרוגר",
+      "inMs": 655415,
+      "outMs": 656465,
+      "image": "03_Freddy_Krueger/KRU-02_Leaning.jpg",
+      "text": "לך לישון.",
+      "performance": "[whispers] לך לישון."
+    },
+    {
+      "id": 156,
+      "scene": 6,
+      "speaker": "ג'ף הרוצח",
+      "inMs": 656580,
+      "outMs": 658420,
+      "image": "05_Jeff_the_Killer/JEF-02_Outburst.jpg",
+      "text": "היי! זה המשפט שלי!",
+      "performance": "[furious] היי! זה המשפט שלי!"
+    },
+    {
+      "id": 157,
+      "scene": 6,
+      "speaker": "פרדי קרוגר",
+      "inMs": 658535,
+      "outMs": 662735,
+      "image": "03_Freddy_Krueger/KRU-03_Smirk.jpg",
+      "text": "אז תגיש תלונה. שמעתי שעושים להן לב.",
+      "performance": "[chuckles] אז תגיש תלונה. שמעתי שעושים להן לב."
+    },
+    {
+      "id": 158,
+      "scene": 6,
+      "speaker": "סקווידוויד",
+      "inMs": 662850,
+      "outMs": 664360,
+      "image": "07_Squidward/SQUID-02_Outrage.jpg",
+      "text": "אני שמעתי את זה!",
+      "performance": "[shouting] אני שמעתי את זה!"
+    },
+    {
+      "id": 159,
+      "scene": 6,
+      "speaker": "old taxi driver v2",
+      "inMs": 664475,
+      "outMs": 667875,
+      "image": "01_SCP_Instructor/SCP-05_Frustrated.jpg",
+      "text": "די. פרדי, תפסיק להקליט.",
+      "performance": "[exhausted] די. פרדי, תפסיק להקליט."
+    },
+    {
+      "id": 160,
+      "scene": 6,
+      "speaker": "פרדי פזבר",
+      "inMs": 667990,
+      "outMs": 670220,
+      "image": "04_Freddy_Fazbear/FAZ-01_Base.jpg",
+      "text": "ההקלטה נעצרה בהצלחה!",
+      "performance": "[cheerfully] ההקלטה נעצרה בהצלחה!"
+    },
+    {
+      "id": 161,
+      "scene": 6,
+      "speaker": "פרדי קרוגר",
+      "inMs": 670335,
+      "outMs": 672785,
+      "image": "03_Freddy_Krueger/KRU-02_Leaning.jpg",
+      "text": "איזה להפסיק? הרגע התחלתי.",
+      "performance": "[confused] איזה להפסיק? הרגע התחלתי."
+    },
+    {
+      "id": 162,
+      "scene": 6,
+      "speaker": "old taxi driver v2",
+      "inMs": 672900,
+      "outMs": 676740,
+      "image": "01_SCP_Instructor/SCP-04_Deadpan.jpg",
+      "text": "רגע. מי מכם היה אחראי על הסאונד?",
+      "performance": "[slowly] רגע. מי מכם היה אחראי על הסאונד?"
+    },
+    {
+      "id": 163,
+      "scene": 6,
+      "speaker": "פרדי פזבר",
+      "inMs": 676855,
+      "outMs": 679065,
+      "image": "04_Freddy_Fazbear/FAZ-03_Confused.jpg",
+      "text": "אני הייתי בטוח ש...",
+      "performance": "[hesitant] אני הייתי בטוח ש..."
+    },
+    {
+      "id": 164,
+      "scene": 6,
+      "speaker": "פרדי קרוגר",
+      "inMs": 679180,
+      "outMs": 681080,
+      "image": "03_Freddy_Krueger/KRU-01_Base.jpg",
+      "text": "אני הייתי בטוח שהוא.",
+      "performance": "[quietly] אני הייתי בטוח שהוא."
+    },
+    {
+      "id": 165,
+      "scene": 6,
+      "speaker": "old taxi driver v2",
+      "inMs": 681195,
+      "outMs": 682225,
+      "image": "01_SCP_Instructor/SCP-04_Deadpan.jpg",
+      "text": "כמה יש לנו?",
+      "performance": "[very quietly] כמה יש לנו?"
+    },
+    {
+      "id": 166,
+      "scene": 6,
+      "speaker": "פרדי קרוגר",
+      "inMs": 682340,
+      "outMs": 684000,
+      "image": "03_Freddy_Krueger/KRU-03_Smirk.jpg",
+      "text": "מהמילה ״די״.",
+      "performance": "מהמילה ״די״."
+    },
+    {
+      "id": 167,
+      "scene": 6,
+      "speaker": "נסי",
+      "inMs": 685650,
+      "outMs": 688220,
+      "image": "10_Nessie/NES-02_Closeup.jpg",
+      "text": "נו, תבקשו ממני. יש לי הכול.",
+      "performance": "[impatiently] נו, תבקשו ממני. יש לי הכול."
+    },
+    {
+      "id": 168,
+      "scene": 6,
+      "speaker": "old taxi driver v2",
+      "inMs": 688335,
+      "outMs": 690415,
+      "image": "01_SCP_Instructor/SCP-01_Base.jpg",
+      "text": "מה זאת אומרת יש לך הכול?",
+      "performance": "מה זאת אומרת יש לך הכול?"
+    },
+    {
+      "id": 169,
+      "scene": 6,
+      "speaker": "נסי",
+      "inMs": 690530,
+      "outMs": 693940,
+      "image": "10_Nessie/NES-01_Base.jpg",
+      "text": "אני המארחת, נשמה. אני מקליטה מיום שני.",
+      "performance": "אני המארחת, נשמה. אני מקליטה מיום שני."
+    },
+    {
+      "id": 170,
+      "scene": 6,
+      "speaker": "old taxi driver v2",
+      "inMs": 694055,
+      "outMs": 695975,
+      "image": "01_SCP_Instructor/SCP-04_Deadpan.jpg",
+      "text": "נסי, אני אוהב אותך.",
+      "performance": "[relieved] נסי, אני אוהב אותך."
+    },
+    {
+      "id": 171,
+      "scene": 6,
+      "speaker": "נסי",
+      "inMs": 696090,
+      "outMs": 700330,
+      "image": "10_Nessie/NES-03_Boat.jpg",
+      "text": "יופי. אז מה שאתה שומע ביני לבין אלן נשאר בינינו.",
+      "performance": "[firmly] יופי. אז מה שאתה שומע ביני לבין אלן נשאר בינינו."
+    },
+    {
+      "id": 172,
+      "scene": 7,
+      "speaker": "ביגפוט",
+      "inMs": 701110,
+      "outMs": 704480,
+      "image": "09_Bigfoot/BIG-01_Base.jpg",
+      "text": "אפשר רק להגיד משהו לפני שמתחילים עוד פעם?",
+      "performance": "[hesitant] אפשר רק להגיד משהו לפני שמתחילים עוד פעם?"
+    },
+    {
+      "id": 173,
+      "scene": 7,
+      "speaker": "old taxi driver v2",
+      "inMs": 704710,
+      "outMs": 706190,
+      "image": "01_SCP_Instructor/SCP-01B_Coffee.jpg",
+      "text": "כן, ביגפוט.",
+      "performance": "כן, ביגפוט."
+    },
+    {
+      "id": 174,
+      "scene": 7,
+      "speaker": "ביגפוט",
+      "inMs": 706420,
+      "outMs": 719270,
+      "image": "09_Bigfoot/BIG-04_Thank_You.jpg",
+      "text": "כשיצא הסרטון עליי... ראיתי שמישהו כתב שהוא מקשיב ללילה לבן במשמרת לילה, כי הוא לבד שם.  אז בלילה שאחרי זה נכנסתי שוב. רציתי לראות אם הוא כתב עוד משהו.",
+      "performance": "[softly] כשיצא הסרטון עליי... ראיתי שמישהו כתב שהוא מקשיב ללילה לבן במשמרת לילה, כי הוא לבד שם. [pause] אז בלילה שאחרי זה נכנסתי שוב. רציתי לראות אם הוא כתב עוד משהו."
+    },
+    {
+      "id": 175,
+      "scene": 7,
+      "speaker": "ג'ף הרוצח",
+      "inMs": 719500,
+      "outMs": 721520,
+      "image": "05_Jeff_the_Killer/JEF-01_Base.jpg",
+      "text": "נו, והוא כתב?",
+      "performance": "[curious] נו, והוא כתב?"
+    },
+    {
+      "id": 176,
+      "scene": 7,
+      "speaker": "ביגפוט",
+      "inMs": 721750,
+      "outMs": 729590,
+      "image": "09_Bigfoot/BIG-04_Thank_You.jpg",
+      "text": "כן. הוא כתב, ״גם הלילה אני פה״.  אז פתחתי חשבון. כתבתי לו, ״גם אני״.",
+      "performance": "כן. הוא כתב, ״גם הלילה אני פה״. [chuckles softly] אז פתחתי חשבון. כתבתי לו, ״גם אני״."
+    },
+    {
+      "id": 177,
+      "scene": 7,
+      "speaker": "נסי",
+      "inMs": 729820,
+      "outMs": 731550,
+      "image": "10_Nessie/NES-01_Base.jpg",
+      "text": "אוי, מותק.",
+      "performance": "[tenderly] אוי, מותק."
+    },
+    {
+      "id": 178,
+      "scene": 7,
+      "speaker": "ביגפוט",
+      "inMs": 731780,
+      "outMs": 738520,
+      "image": "09_Bigfoot/BIG-02_Closeup.jpg",
+      "text": "רק אחרי ששלחתי הבנתי שזה קצת מפחיד לקבל הודעה כזאת מביגפוט בשתיים בלילה.",
+      "performance": "[embarrassed] רק אחרי ששלחתי הבנתי שזה קצת מפחיד לקבל הודעה כזאת מביגפוט בשתיים בלילה."
+    },
+    {
+      "id": 179,
+      "scene": 7,
+      "speaker": "פרדי קרוגר",
+      "inMs": 738750,
+      "outMs": 740630,
+      "image": "03_Freddy_Krueger/KRU-01_Base.jpg",
+      "text": "נו, ומה הוא ענה?",
+      "performance": "[softly amused] נו, ומה הוא ענה?"
+    },
+    {
+      "id": 180,
+      "scene": 7,
+      "speaker": "ביגפוט",
+      "inMs": 740860,
+      "outMs": 744810,
+      "image": "09_Bigfoot/BIG-04_Thank_You.jpg",
+      "text": "״אז תחליף אותי רגע, אני מת להשתין״.",
+      "performance": "[smiling voice] ״אז תחליף אותי רגע, אני מת להשתין״."
+    },
+    {
+      "id": 181,
+      "scene": 7,
+      "speaker": "ג'ף הרוצח",
+      "inMs": 745810,
+      "outMs": 749830,
+      "image": "05_Jeff_the_Killer/JEF-01_Base.jpg",
+      "text": "אתה יודע מה? גם אני נכנס לבדוק מה כותבים אחרי כל פרק.",
+      "performance": "[quietly] אתה יודע מה? גם אני נכנס לבדוק מה כותבים אחרי כל פרק."
+    },
+    {
+      "id": 182,
+      "scene": 7,
+      "speaker": "סקווידוויד",
+      "inMs": 750060,
+      "outMs": 752110,
+      "image": "07_Squidward/SQUID-01_Base.jpg",
+      "text": "באמת? איך זה מרגיש?",
+      "performance": "[dryly] באמת? איך זה מרגיש?"
+    },
+    {
+      "id": 183,
+      "scene": 7,
+      "speaker": "ג'ף הרוצח",
+      "inMs": 752340,
+      "outMs": 760950,
+      "image": "05_Jeff_the_Killer/JEF-04_Interview.jpg",
+      "text": "כשמישהו כותב שהוא שמע שעה שלמה ואז הלך לחפש את הגרסה השנייה... זה די מטורף.  תודה למי שעשה את זה.",
+      "performance": "[sincerely] כשמישהו כותב שהוא שמע שעה שלמה ואז הלך לחפש את הגרסה השנייה... זה די מטורף. [pause] תודה למי שעשה את זה."
+    },
+    {
+      "id": 184,
+      "scene": 7,
+      "speaker": "ג'ק הצוחק",
+      "inMs": 761180,
+      "outMs": 765980,
+      "image": "08_Laughing_Jack/JACK-01_Base.jpg",
+      "text": "ולמי שביקש עוד סיפור עליי...  ראיתי! ראיתי! ראיתי!",
+      "performance": "[softly] ולמי שביקש עוד סיפור עליי... [delighted] ראיתי! ראיתי! ראיתי!"
+    },
+    {
+      "id": 185,
+      "scene": 7,
+      "speaker": "פניווייז",
+      "inMs": 766210,
+      "outMs": 772470,
+      "image": "02_Pennywise/PEN-04_Interview.jpg",
+      "text": "ולאלה שעדיין מפחדים ממני גם בפעם השלישית...  אתם יודעים מי אתם.",
+      "performance": "[warmly] ולאלה שעדיין מפחדים ממני גם בפעם השלישית... [giggles] אתם יודעים מי אתם."
+    },
+    {
+      "id": 186,
+      "scene": 7,
+      "speaker": "פרדי פזבר",
+      "inMs": 772700,
+      "outMs": 775950,
+      "image": "04_Freddy_Fazbear/FAZ-01_Base.jpg",
+      "text": "תודה לכל מי שנשאר איתנו גם ללילה השישי.",
+      "performance": "[earnestly] תודה לכל מי שנשאר איתנו גם ללילה השישי."
+    },
+    {
+      "id": 187,
+      "scene": 7,
+      "speaker": "פרדי קרוגר",
+      "inMs": 776180,
+      "outMs": 782940,
+      "image": "03_Freddy_Krueger/KRU-01_Base.jpg",
+      "text": "ולכל אלה שמפעילים את הסרטונים כדי להירדם...  יפה מצדכם לחשוב גם עליי.",
+      "performance": "[raspy] ולכל אלה שמפעילים את הסרטונים כדי להירדם... [chuckles] יפה מצדכם לחשוב גם עליי."
+    },
+    {
+      "id": 188,
+      "scene": 7,
+      "speaker": "סקווידוויד",
+      "inMs": 783170,
+      "outMs": 788640,
+      "image": "07_Squidward/SQUID-04_Interview.jpg",
+      "text": "ומי שכתב אחר כך שדווקא אהב את הקלרינט...  גם את זה שמרתי.",
+      "performance": "[reluctantly] ומי שכתב אחר כך שדווקא אהב את הקלרינט... [softly] גם את זה שמרתי."
+    },
+    {
+      "id": 189,
+      "scene": 7,
+      "speaker": "ג'ון קריימר",
+      "inMs": 788870,
+      "outMs": 794890,
+      "image": "06_John_Kramer/JIG-01_Base.jpg",
+      "text": "מכל הדברים שיכולתם לתת לנו, בחרתם לתת לנו את הזמן שלכם. תודה.",
+      "performance": "[gentle] מכל הדברים שיכולתם לתת לנו, בחרתם לתת לנו את הזמן שלכם. תודה."
+    },
+    {
+      "id": 190,
+      "scene": 7,
+      "speaker": "נסי",
+      "inMs": 795120,
+      "outMs": 802000,
+      "image": "10_Nessie/NES-01_Base.jpg",
+      "text": "ואם גם הלילה אתם לבד במשמרת, תכתבו לנו. אני ממילא ערה.  אלן יוצא לדוג בארבע.",
+      "performance": "[warmly] ואם גם הלילה אתם לבד במשמרת, תכתבו לנו. אני ממילא ערה. [annoyed] אלן יוצא לדוג בארבע."
+    },
+    {
+      "id": 191,
+      "scene": 7,
+      "speaker": "old taxi driver v2",
+      "inMs": 802230,
+      "outMs": 822120,
+      "image": "01_SCP_Instructor/SCP-08_Interview.jpg",
+      "text": "אתם יודעים, בתדריכים שלי, כשאני מסיים לדבר, אני תמיד שואל אם יש שאלות. ואז אני מחכה שנייה וממשיך הלאה. כי מה, אני יושב פה לבד מול מיקרופון.  ואחר כך אני נכנס לתגובות... ויש שאלות.  אתם באמת מקשיבים לכל השטויות שאני אומר שם.",
+      "performance": "[softly] אתם יודעים, בתדריכים שלי, כשאני מסיים לדבר, אני תמיד שואל אם יש שאלות. ואז אני מחכה שנייה וממשיך הלאה. כי מה, אני יושב פה לבד מול מיקרופון. [pause] ואחר כך אני נכנס לתגובות... ויש שאלות. [chuckles softly] אתם באמת מקשיבים לכל השטויות שאני אומר שם."
+    },
+    {
+      "id": 192,
+      "scene": 7,
+      "speaker": "old taxi driver v2",
+      "inMs": 822350,
+      "outMs": 833210,
+      "image": "01_SCP_Instructor/SCP-08_Interview.jpg",
+      "text": "אז מכל החבר'ה פה, ומכל מי שעובד על לילה לבן, תודה שאתם באים, תודה שאתם כותבים לנו, ותודה שאתם חוזרים. אלף איש...  וואלה.",
+      "performance": "[warmly] אז מכל החבר'ה פה, ומכל מי שעובד על לילה לבן, תודה שאתם באים, תודה שאתם כותבים לנו, ותודה שאתם חוזרים. אלף איש... [exhales] וואלה."
+    },
+    {
+      "id": 193,
+      "scene": 7,
+      "speaker": "old taxi driver v2",
+      "inMs": 833440,
+      "outMs": 835730,
+      "image": "01_SCP_Instructor/SCP-01_Base.jpg",
+      "text": "נסי, תגידי לי שהקלטת את זה.",
+      "performance": "[quietly] נסי, תגידי לי שהקלטת את זה."
+    },
+    {
+      "id": 194,
+      "scene": 7,
+      "speaker": "נסי",
+      "inMs": 835960,
+      "outMs": 837740,
+      "image": "10_Nessie/NES-01_Base.jpg",
+      "text": "הקלטתי, נשמה.",
+      "performance": "[softly] הקלטתי, נשמה."
+    },
+    {
+      "id": 195,
+      "scene": 7,
+      "speaker": "old taxi driver v2",
+      "inMs": 837970,
+      "outMs": 840960,
+      "image": "01_SCP_Instructor/SCP-01B_Coffee.jpg",
+      "text": "יופי. מי רוצה לקחת בורקסים הביתה?",
+      "performance": "[relieved] יופי. מי רוצה לקחת בורקסים הביתה?"
+    },
+    {
+      "id": 196,
+      "scene": 8,
+      "speaker": "old taxi driver v2",
+      "inMs": 843160,
+      "outMs": 854830,
+      "image": "01_SCP_Instructor/SCP-08_Interview.jpg",
+      "text": "איך אני מסכם את הישיבה? דווקא יותר טוב משציפיתי. עשיתי ספירת נוכחות בכניסה וביציאה.  אותו מספר.  אצלנו בקרן זה נחשב אירוע מוצלח.",
+      "performance": "[tired] איך אני מסכם את הישיבה? דווקא יותר טוב משציפיתי. עשיתי ספירת נוכחות בכניסה וביציאה. [pause] אותו מספר. [quietly impressed] אצלנו בקרן זה נחשב אירוע מוצלח."
+    },
+    {
+      "id": 197,
+      "scene": 8,
+      "speaker": "נסי",
+      "inMs": 855060,
+      "outMs": 859430,
+      "image": "10_Nessie/NES-04_Dusk.jpg",
+      "text": "הלו?! יש פה עוד מישהו? איך אני יוצאת מהשיחה הזאת?",
+      "performance": "[calling out] הלו?! יש פה עוד מישהו? איך אני יוצאת מהשיחה הזאת?"
+    },
+    {
+      "id": 198,
+      "scene": 8,
+      "speaker": "old taxi driver v2",
+      "inMs": 859660,
+      "outMs": 862350,
+      "image": "01_SCP_Instructor/SCP-08_Interview.jpg",
+      "text": "תלחצי למטה, על ״סיום לכולם״.",
+      "performance": "תלחצי למטה, על ״סיום לכולם״."
+    },
+    {
+      "id": 199,
+      "scene": 8,
+      "speaker": "נסי",
+      "inMs": 862580,
+      "outMs": 867080,
+      "image": "10_Nessie/NES-04_Dusk.jpg",
+      "text": "אתה בטוח? כתוב לי ״לא ניתן לבטל פעולה זו״.",
+      "performance": "[hesitant] אתה בטוח? כתוב לי ״לא ניתן לבטל פעולה זו״."
+    },
+    {
+      "id": 200,
+      "scene": 8,
+      "speaker": "ג'ון קריימר",
+      "inMs": 867310,
+      "outMs": 870600,
+      "image": "06_John_Kramer/JIG-02_Speech.jpg",
+      "text": "נסי... לפנייך עומדת בחירה.",
+      "performance": "[deep voice] נסי... לפנייך עומדת בחירה."
+    },
+    {
+      "id": 201,
+      "scene": 8,
+      "speaker": "נסי",
+      "inMs": 870830,
+      "outMs": 872860,
+      "image": "10_Nessie/NES-04_Dusk.jpg",
+      "text": "ג'ון, לך הביתה!",
+      "performance": "[shouting] ג'ון, לך הביתה!"
+    },
+    {
+      "id": 202,
+      "scene": 8,
+      "speaker": "old taxi driver v2",
+      "inMs": 873960,
+      "outMs": 877160,
+      "image": "01_SCP_Instructor/SCP-08_Interview.jpg",
+      "text": "תודה שצפיתם, ושיהיה לכם לילה לבן.",
+      "performance": "[warmly] תודה שצפיתם, ושיהיה לכם לילה לבן."
+    }
+  ],
+  "shots": [
+    {
+      "at": 0,
+      "image": "01_SCP_Instructor/SCP-01_Base.jpg",
+      "action": "push",
+      "end": 10755,
+      "fromFrame": 0,
+      "toFrame": 269
+    },
+    {
+      "at": 10755,
+      "image": "02_Pennywise/PEN-01_Base.jpg",
+      "action": "hold",
+      "end": 12480,
+      "fromFrame": 269,
+      "toFrame": 312
+    },
+    {
+      "at": 12480,
+      "image": "01_SCP_Instructor/SCP-04_Deadpan.jpg",
+      "action": "hold",
+      "end": 14005,
+      "fromFrame": 312,
+      "toFrame": 350
+    },
+    {
+      "at": 14005,
+      "image": "02_Pennywise/PEN-03_SideEye.jpg",
+      "action": "push",
+      "end": 17890,
+      "fromFrame": 350,
+      "toFrame": 447
+    },
+    {
+      "at": 17890,
+      "image": "01_SCP_Instructor/SCP-01B_Coffee.jpg",
+      "action": "push",
+      "end": 23140,
+      "fromFrame": 447,
+      "toFrame": 578
+    },
+    {
+      "at": 23140,
+      "image": "01_SCP_Instructor/SCP-08_Interview.jpg",
+      "action": "push",
+      "end": 39540,
+      "fromFrame": 578,
+      "toFrame": 988
+    },
+    {
+      "at": 39540,
+      "image": "01_SCP_Instructor/SCP-06_Report.jpg",
+      "action": "hold",
+      "end": 42035,
+      "fromFrame": 988,
+      "toFrame": 1051
+    },
+    {
+      "at": 42035,
+      "image": "03_Freddy_Krueger/KRU-01_Base.jpg",
+      "action": "hold",
+      "end": 43090,
+      "fromFrame": 1051,
+      "toFrame": 1077
+    },
+    {
+      "at": 43090,
+      "image": "04_Freddy_Fazbear/FAZ-01_Base.jpg",
+      "action": "hold",
+      "end": 45565,
+      "fromFrame": 1077,
+      "toFrame": 1139
+    },
+    {
+      "at": 45565,
+      "image": "01_SCP_Instructor/SCP-04_Deadpan.jpg",
+      "action": "hold",
+      "end": 47900,
+      "fromFrame": 1139,
+      "toFrame": 1198
+    },
+    {
+      "at": 47900,
+      "image": "03_Freddy_Krueger/KRU-02_Leaning.jpg",
+      "action": "push",
+      "end": 52415,
+      "fromFrame": 1198,
+      "toFrame": 1310
+    },
+    {
+      "at": 52415,
+      "image": "04_Freddy_Fazbear/FAZ-01_Base.jpg",
+      "action": "push",
+      "end": 55120,
+      "fromFrame": 1310,
+      "toFrame": 1378
+    },
+    {
+      "at": 55120,
+      "image": "03_Freddy_Krueger/KRU-03_Smirk.jpg",
+      "action": "push",
+      "end": 58505,
+      "fromFrame": 1378,
+      "toFrame": 1463
+    },
+    {
+      "at": 58505,
+      "image": "01_SCP_Instructor/SCP-01_Base.jpg",
+      "action": "push",
+      "end": 63140,
+      "fromFrame": 1463,
+      "toFrame": 1578
+    },
+    {
+      "at": 63140,
+      "image": "03_Freddy_Krueger/KRU-02_Leaning.jpg",
+      "action": "hold",
+      "end": 64135,
+      "fromFrame": 1578,
+      "toFrame": 1603
+    },
+    {
+      "at": 64135,
+      "image": "04_Freddy_Fazbear/FAZ-03_Confused.jpg",
+      "action": "hold",
+      "end": 64930,
+      "fromFrame": 1603,
+      "toFrame": 1623
+    },
+    {
+      "at": 64930,
+      "image": "01_SCP_Instructor/SCP-05_Frustrated.jpg",
+      "action": "push",
+      "end": 68470,
+      "fromFrame": 1623,
+      "toFrame": 1712
+    },
+    {
+      "at": 68470,
+      "image": "03_Freddy_Krueger/KRU-04_Interview.jpg",
+      "action": "push",
+      "end": 80480,
+      "fromFrame": 1712,
+      "toFrame": 2012
+    },
+    {
+      "at": 80480,
+      "image": "01_SCP_Instructor/SCP-06_Report.jpg",
+      "action": "push",
+      "end": 80780,
+      "fromFrame": 2012,
+      "toFrame": 2020
+    },
+    {
+      "at": 80780,
+      "image": "12_Jason_Voorhees/SIL-02_Seated.jpg",
+      "action": "hold",
+      "end": 82665,
+      "fromFrame": 2020,
+      "toFrame": 2067
+    },
+    {
+      "at": 82665,
+      "image": "11_Slender_Man/SIL-01_Seated.jpg",
+      "action": "hold",
+      "end": 85925,
+      "fromFrame": 2067,
+      "toFrame": 2148
+    },
+    {
+      "at": 85925,
+      "image": "05_Jeff_the_Killer/JEF-01_Base.jpg",
+      "action": "hold",
+      "end": 87000,
+      "fromFrame": 2148,
+      "toFrame": 2175
+    },
+    {
+      "at": 87000,
+      "image": "01_SCP_Instructor/SCP-04_Deadpan.jpg",
+      "action": "hold",
+      "end": 89055,
+      "fromFrame": 2175,
+      "toFrame": 2226
+    },
+    {
+      "at": 89055,
+      "image": "05_Jeff_the_Killer/JEF-02_Outburst.jpg",
+      "action": "push",
+      "end": 96620,
+      "fromFrame": 2226,
+      "toFrame": 2416
+    },
+    {
+      "at": 96620,
+      "image": "01_SCP_Instructor/SCP-01_Base.jpg",
+      "action": "hold",
+      "end": 98505,
+      "fromFrame": 2416,
+      "toFrame": 2463
+    },
+    {
+      "at": 98505,
+      "image": "05_Jeff_the_Killer/JEF-03_Bored.jpg",
+      "action": "push",
+      "end": 102760,
+      "fromFrame": 2463,
+      "toFrame": 2569
+    },
+    {
+      "at": 102760,
+      "image": "01_SCP_Instructor/SCP-01_Base.jpg",
+      "action": "push",
+      "end": 104574,
+      "fromFrame": 2569,
+      "toFrame": 2614
+    },
+    {
+      "at": 104574,
+      "image": "13_Art_the_Clown/SIL-03_Waving.jpg",
+      "action": "push",
+      "end": 110435,
+      "fromFrame": 2614,
+      "toFrame": 2761
+    },
+    {
+      "at": 110435,
+      "image": "02_Pennywise/PEN-03_SideEye.jpg",
+      "action": "push",
+      "end": 113720,
+      "fromFrame": 2761,
+      "toFrame": 2843
+    },
+    {
+      "at": 113720,
+      "image": "08_Laughing_Jack/JACK-02_Hand_Raised.jpg",
+      "action": "hold",
+      "end": 115605,
+      "fromFrame": 2843,
+      "toFrame": 2890
+    },
+    {
+      "at": 115605,
+      "image": "02_Pennywise/PEN-03_SideEye.jpg",
+      "action": "hold",
+      "end": 117750,
+      "fromFrame": 2890,
+      "toFrame": 2944
+    },
+    {
+      "at": 117750,
+      "image": "01_SCP_Instructor/SCP-06_Report.jpg",
+      "action": "hold",
+      "end": 119865,
+      "fromFrame": 2944,
+      "toFrame": 2997
+    },
+    {
+      "at": 119865,
+      "image": "09_Bigfoot/BIG-01_Base.jpg",
+      "action": "hold",
+      "end": 121040,
+      "fromFrame": 2997,
+      "toFrame": 3026
+    },
+    {
+      "at": 121040,
+      "image": "01_SCP_Instructor/SCP-04_Deadpan.jpg",
+      "action": "hold",
+      "end": 122735,
+      "fromFrame": 3026,
+      "toFrame": 3068
+    },
+    {
+      "at": 122735,
+      "image": "09_Bigfoot/BIG-02_Closeup.jpg",
+      "action": "hold",
+      "end": 124695,
+      "fromFrame": 3068,
+      "toFrame": 3117
+    },
+    {
+      "at": 124695,
+      "image": "01_SCP_Instructor/SCP-03_Presentation.jpg",
+      "action": "push",
+      "end": 130060,
+      "fromFrame": 3117,
+      "toFrame": 3252
+    },
+    {
+      "at": 130060,
+      "image": "02_Pennywise/PEN-01_Base.jpg",
+      "action": "hold",
+      "end": 131305,
+      "fromFrame": 3252,
+      "toFrame": 3283
+    },
+    {
+      "at": 131305,
+      "image": "01_SCP_Instructor/SCP-04_Deadpan.jpg",
+      "action": "hold",
+      "end": 132330,
+      "fromFrame": 3283,
+      "toFrame": 3308
+    },
+    {
+      "at": 132330,
+      "image": "02_Pennywise/PEN-03_SideEye.jpg",
+      "action": "hold",
+      "end": 133165,
+      "fromFrame": 3308,
+      "toFrame": 3329
+    },
+    {
+      "at": 133165,
+      "image": "01_SCP_Instructor/SCP-03B_Screen.jpg",
+      "action": "push",
+      "end": 140680,
+      "fromFrame": 3329,
+      "toFrame": 3517
+    },
+    {
+      "at": 140680,
+      "image": "06_John_Kramer/JIG-02_Speech.jpg",
+      "action": "push",
+      "end": 145385,
+      "fromFrame": 3517,
+      "toFrame": 3635
+    },
+    {
+      "at": 145385,
+      "image": "01_SCP_Instructor/SCP-04_Deadpan.jpg",
+      "action": "hold",
+      "end": 145990,
+      "fromFrame": 3635,
+      "toFrame": 3650
+    },
+    {
+      "at": 145990,
+      "image": "06_John_Kramer/JIG-01_Base.jpg",
+      "action": "hold",
+      "end": 147785,
+      "fromFrame": 3650,
+      "toFrame": 3695
+    },
+    {
+      "at": 147785,
+      "image": "01_SCP_Instructor/SCP-01_Base.jpg",
+      "action": "push",
+      "end": 154130,
+      "fromFrame": 3695,
+      "toFrame": 3853
+    },
+    {
+      "at": 154130,
+      "image": "06_John_Kramer/JIG-02_Speech.jpg",
+      "action": "push",
+      "end": 157335,
+      "fromFrame": 3853,
+      "toFrame": 3933
+    },
+    {
+      "at": 157335,
+      "image": "01_SCP_Instructor/SCP-03_Presentation.jpg",
+      "action": "push",
+      "end": 168170,
+      "fromFrame": 3933,
+      "toFrame": 4204
+    },
+    {
+      "at": 168170,
+      "image": "02_Pennywise/PEN-02_Outrage.jpg",
+      "action": "hold",
+      "end": 169385,
+      "fromFrame": 4204,
+      "toFrame": 4235
+    },
+    {
+      "at": 169385,
+      "image": "01_SCP_Instructor/SCP-03B_Screen.jpg",
+      "action": "push",
+      "end": 172090,
+      "fromFrame": 4235,
+      "toFrame": 4302
+    },
+    {
+      "at": 172090,
+      "image": "02_Pennywise/PEN-02_Outrage.jpg",
+      "action": "push",
+      "end": 178885,
+      "fromFrame": 4302,
+      "toFrame": 4472
+    },
+    {
+      "at": 178885,
+      "image": "01_SCP_Instructor/SCP-03_Presentation.jpg",
+      "action": "push",
+      "end": 180663,
+      "fromFrame": 4472,
+      "toFrame": 4517
+    },
+    {
+      "at": 180663,
+      "image": "14_Huggy_Wuggy/SIL-05_Hand_Raised.jpg",
+      "action": "push",
+      "end": 186410,
+      "fromFrame": 4517,
+      "toFrame": 4660
+    },
+    {
+      "at": 186410,
+      "image": "02_Pennywise/PEN-02_Outrage.jpg",
+      "action": "push",
+      "end": 194265,
+      "fromFrame": 4660,
+      "toFrame": 4857
+    },
+    {
+      "at": 194265,
+      "image": "03_Freddy_Krueger/KRU-03_Smirk.jpg",
+      "action": "push",
+      "end": 197850,
+      "fromFrame": 4857,
+      "toFrame": 4946
+    },
+    {
+      "at": 197850,
+      "image": "04_Freddy_Fazbear/FAZ-01_Base.jpg",
+      "action": "push",
+      "end": 204225,
+      "fromFrame": 4946,
+      "toFrame": 5106
+    },
+    {
+      "at": 204225,
+      "image": "03_Freddy_Krueger/KRU-02_Leaning.jpg",
+      "action": "hold",
+      "end": 205650,
+      "fromFrame": 5106,
+      "toFrame": 5141
+    },
+    {
+      "at": 205650,
+      "image": "04_Freddy_Fazbear/FAZ-03_Confused.jpg",
+      "action": "push",
+      "end": 211320,
+      "fromFrame": 5141,
+      "toFrame": 5283
+    },
+    {
+      "at": 211320,
+      "image": "02_Pennywise/PEN-04_Interview.jpg",
+      "action": "push",
+      "end": 220640,
+      "fromFrame": 5283,
+      "toFrame": 5516
+    },
+    {
+      "at": 220640,
+      "image": "05_Jeff_the_Killer/JEF-01_Base.jpg",
+      "action": "hold",
+      "end": 223075,
+      "fromFrame": 5516,
+      "toFrame": 5577
+    },
+    {
+      "at": 223075,
+      "image": "01_SCP_Instructor/SCP-06_Report.jpg",
+      "action": "hold",
+      "end": 224250,
+      "fromFrame": 5577,
+      "toFrame": 5606
+    },
+    {
+      "at": 224250,
+      "image": "04_Freddy_Fazbear/FAZ-01_Base.jpg",
+      "action": "push",
+      "end": 227515,
+      "fromFrame": 5606,
+      "toFrame": 5688
+    },
+    {
+      "at": 227515,
+      "image": "01_SCP_Instructor/SCP-06_Report.jpg",
+      "action": "push",
+      "end": 233220,
+      "fromFrame": 5688,
+      "toFrame": 5830
+    },
+    {
+      "at": 233220,
+      "image": "07_Squidward/SQUID-01_Base.jpg",
+      "action": "hold",
+      "end": 235165,
+      "fromFrame": 5830,
+      "toFrame": 5879
+    },
+    {
+      "at": 235165,
+      "image": "01_SCP_Instructor/SCP-04_Deadpan.jpg",
+      "action": "hold",
+      "end": 235990,
+      "fromFrame": 5879,
+      "toFrame": 5900
+    },
+    {
+      "at": 235990,
+      "image": "05_Jeff_the_Killer/JEF-02_Outburst.jpg",
+      "action": "hold",
+      "end": 236825,
+      "fromFrame": 5900,
+      "toFrame": 5921
+    },
+    {
+      "at": 236825,
+      "image": "01_SCP_Instructor/SCP-06_Report.jpg",
+      "action": "push",
+      "end": 240825,
+      "fromFrame": 5921,
+      "toFrame": 6021
+    },
+    {
+      "at": 240825,
+      "image": "01_SCP_Instructor/SCP-08_Interview.jpg",
+      "action": "push",
+      "end": 252635,
+      "fromFrame": 6021,
+      "toFrame": 6316
+    },
+    {
+      "at": 252635,
+      "image": "05_Jeff_the_Killer/JEF-02_Outburst.jpg",
+      "action": "push",
+      "end": 261998,
+      "fromFrame": 6316,
+      "toFrame": 6550
+    },
+    {
+      "at": 261998,
+      "image": "15_Tails_Doll/SIL-06_Pastries.jpg",
+      "action": "hold",
+      "end": 265070,
+      "fromFrame": 6550,
+      "toFrame": 6627
+    },
+    {
+      "at": 265070,
+      "image": "03_Freddy_Krueger/KRU-03_Smirk.jpg",
+      "action": "push",
+      "end": 267735,
+      "fromFrame": 6627,
+      "toFrame": 6693
+    },
+    {
+      "at": 267735,
+      "image": "05_Jeff_the_Killer/JEF-01_Base.jpg",
+      "action": "hold",
+      "end": 269660,
+      "fromFrame": 6693,
+      "toFrame": 6742
+    },
+    {
+      "at": 269660,
+      "image": "01_SCP_Instructor/SCP-01B_Coffee.jpg",
+      "action": "hold",
+      "end": 271305,
+      "fromFrame": 6742,
+      "toFrame": 6783
+    },
+    {
+      "at": 271305,
+      "image": "05_Jeff_the_Killer/JEF-02_Outburst.jpg",
+      "action": "hold",
+      "end": 273250,
+      "fromFrame": 6783,
+      "toFrame": 6831
+    },
+    {
+      "at": 273250,
+      "image": "01_SCP_Instructor/SCP-04_Deadpan.jpg",
+      "action": "hold",
+      "end": 275220,
+      "fromFrame": 6831,
+      "toFrame": 6880
+    },
+    {
+      "at": 275220,
+      "image": "05_Jeff_the_Killer/JEF-04_Interview.jpg",
+      "action": "push",
+      "end": 294000,
+      "fromFrame": 6880,
+      "toFrame": 7350
+    },
+    {
+      "at": 294000,
+      "image": "07_Squidward/SQUID-01_Base.jpg",
+      "action": "push",
+      "end": 297125,
+      "fromFrame": 7350,
+      "toFrame": 7428
+    },
+    {
+      "at": 297125,
+      "image": "01_SCP_Instructor/SCP-01_Base.jpg",
+      "action": "hold",
+      "end": 298830,
+      "fromFrame": 7428,
+      "toFrame": 7471
+    },
+    {
+      "at": 298830,
+      "image": "07_Squidward/SQUID-01_Base.jpg",
+      "action": "push",
+      "end": 312135,
+      "fromFrame": 7471,
+      "toFrame": 7803
+    },
+    {
+      "at": 312135,
+      "image": "01_SCP_Instructor/SCP-04_Deadpan.jpg",
+      "action": "hold",
+      "end": 312740,
+      "fromFrame": 7803,
+      "toFrame": 7818
+    },
+    {
+      "at": 312740,
+      "image": "07_Squidward/SQUID-02_Outrage.jpg",
+      "action": "hold",
+      "end": 314265,
+      "fromFrame": 7818,
+      "toFrame": 7857
+    },
+    {
+      "at": 314265,
+      "image": "03_Freddy_Krueger/KRU-02_Leaning.jpg",
+      "action": "push",
+      "end": 320170,
+      "fromFrame": 7857,
+      "toFrame": 8004
+    },
+    {
+      "at": 320170,
+      "image": "07_Squidward/SQUID-03_Phone.jpg",
+      "action": "push",
+      "end": 326715,
+      "fromFrame": 8004,
+      "toFrame": 8168
+    },
+    {
+      "at": 326715,
+      "image": "01_SCP_Instructor/SCP-01B_Coffee.jpg",
+      "action": "hold",
+      "end": 328940,
+      "fromFrame": 8168,
+      "toFrame": 8224
+    },
+    {
+      "at": 328940,
+      "image": "07_Squidward/SQUID-03_Phone.jpg",
+      "action": "hold",
+      "end": 331210,
+      "fromFrame": 8224,
+      "toFrame": 8280
+    },
+    {
+      "at": 331210,
+      "image": "07_Squidward/SQUID-04_Interview.jpg",
+      "action": "push",
+      "end": 338870,
+      "fromFrame": 8280,
+      "toFrame": 8472
+    },
+    {
+      "at": 338870,
+      "image": "08_Laughing_Jack/JACK-02_Hand_Raised.jpg",
+      "action": "push",
+      "end": 345195,
+      "fromFrame": 8472,
+      "toFrame": 8630
+    },
+    {
+      "at": 345195,
+      "image": "02_Pennywise/PEN-03_SideEye.jpg",
+      "action": "push",
+      "end": 348430,
+      "fromFrame": 8630,
+      "toFrame": 8711
+    },
+    {
+      "at": 348430,
+      "image": "08_Laughing_Jack/JACK-01_Base.jpg",
+      "action": "hold",
+      "end": 349575,
+      "fromFrame": 8711,
+      "toFrame": 8739
+    },
+    {
+      "at": 349575,
+      "image": "02_Pennywise/PEN-01_Base.jpg",
+      "action": "hold",
+      "end": 351460,
+      "fromFrame": 8739,
+      "toFrame": 8786
+    },
+    {
+      "at": 351460,
+      "image": "08_Laughing_Jack/JACK-03_Laughing.jpg",
+      "action": "push",
+      "end": 355955,
+      "fromFrame": 8786,
+      "toFrame": 8899
+    },
+    {
+      "at": 355955,
+      "image": "01_SCP_Instructor/SCP-01_Base.jpg",
+      "action": "push",
+      "end": 357116,
+      "fromFrame": 8899,
+      "toFrame": 8928
+    },
+    {
+      "at": 357116,
+      "image": "13_Art_the_Clown/SIL-04_Note.jpg",
+      "action": "push",
+      "end": 360910,
+      "fromFrame": 8928,
+      "toFrame": 9023
+    },
+    {
+      "at": 360910,
+      "image": "03_Freddy_Krueger/KRU-03_Smirk.jpg",
+      "action": "push",
+      "end": 363825,
+      "fromFrame": 9023,
+      "toFrame": 9096
+    },
+    {
+      "at": 363825,
+      "image": "01_SCP_Instructor/SCP-01_Base.jpg",
+      "action": "push",
+      "end": 365512,
+      "fromFrame": 9096,
+      "toFrame": 9138
+    },
+    {
+      "at": 365512,
+      "image": "11_Slender_Man/SIL-01_Seated.jpg",
+      "action": "push",
+      "end": 373330,
+      "fromFrame": 9138,
+      "toFrame": 9333
+    },
+    {
+      "at": 373330,
+      "image": "01_SCP_Instructor/SCP-04_Deadpan.jpg",
+      "action": "hold",
+      "end": 373995,
+      "fromFrame": 9333,
+      "toFrame": 9350
+    },
+    {
+      "at": 373995,
+      "image": "09_Bigfoot/BIG-02_Closeup.jpg",
+      "action": "push",
+      "end": 377245,
+      "fromFrame": 9350,
+      "toFrame": 9431
+    },
+    {
+      "at": 377245,
+      "image": "01_SCP_Instructor/SCP-08_Interview.jpg",
+      "action": "push",
+      "end": 391195,
+      "fromFrame": 9431,
+      "toFrame": 9780
+    },
+    {
+      "at": 391195,
+      "image": "09_Bigfoot/BIG-01_Base.jpg",
+      "action": "push",
+      "end": 395750,
+      "fromFrame": 9780,
+      "toFrame": 9894
+    },
+    {
+      "at": 395750,
+      "image": "01_SCP_Instructor/SCP-01_Base.jpg",
+      "action": "hold",
+      "end": 397075,
+      "fromFrame": 9894,
+      "toFrame": 9927
+    },
+    {
+      "at": 397075,
+      "image": "09_Bigfoot/BIG-02_Closeup.jpg",
+      "action": "hold",
+      "end": 399280,
+      "fromFrame": 9927,
+      "toFrame": 9982
+    },
+    {
+      "at": 399280,
+      "image": "01_SCP_Instructor/SCP-04_Deadpan.jpg",
+      "action": "push",
+      "end": 404615,
+      "fromFrame": 9982,
+      "toFrame": 10115
+    },
+    {
+      "at": 404615,
+      "image": "09_Bigfoot/BIG-01_Base.jpg",
+      "action": "hold",
+      "end": 406885,
+      "fromFrame": 10115,
+      "toFrame": 10172
+    },
+    {
+      "at": 406885,
+      "image": "09_Bigfoot/BIG-03_Interview.jpg",
+      "action": "push",
+      "end": 421315,
+      "fromFrame": 10172,
+      "toFrame": 10533
+    },
+    {
+      "at": 421315,
+      "image": "10_Nessie/NES-02_Closeup.jpg",
+      "action": "push",
+      "end": 424020,
+      "fromFrame": 10533,
+      "toFrame": 10600
+    },
+    {
+      "at": 424020,
+      "image": "01_SCP_Instructor/SCP-01_Base.jpg",
+      "action": "push",
+      "end": 427275,
+      "fromFrame": 10600,
+      "toFrame": 10682
+    },
+    {
+      "at": 427275,
+      "image": "10_Nessie/NES-01_Base.jpg",
+      "action": "push",
+      "end": 430320,
+      "fromFrame": 10682,
+      "toFrame": 10758
+    },
+    {
+      "at": 430320,
+      "image": "01_SCP_Instructor/SCP-01B_Coffee.jpg",
+      "action": "push",
+      "end": 434975,
+      "fromFrame": 10758,
+      "toFrame": 10874
+    },
+    {
+      "at": 434975,
+      "image": "10_Nessie/NES-02_Closeup.jpg",
+      "action": "push",
+      "end": 440170,
+      "fromFrame": 10874,
+      "toFrame": 11004
+    },
+    {
+      "at": 440170,
+      "image": "01_SCP_Instructor/SCP-04_Deadpan.jpg",
+      "action": "hold",
+      "end": 441965,
+      "fromFrame": 11004,
+      "toFrame": 11049
+    },
+    {
+      "at": 441965,
+      "image": "10_Nessie/NES-01_Base.jpg",
+      "action": "hold",
+      "end": 443270,
+      "fromFrame": 11049,
+      "toFrame": 11082
+    },
+    {
+      "at": 443270,
+      "image": "01_SCP_Instructor/SCP-01_Base.jpg",
+      "action": "push",
+      "end": 446315,
+      "fromFrame": 11082,
+      "toFrame": 11158
+    },
+    {
+      "at": 446315,
+      "image": "10_Nessie/NES-03_Boat.jpg",
+      "action": "push",
+      "end": 451730,
+      "fromFrame": 11158,
+      "toFrame": 11293
+    },
+    {
+      "at": 451730,
+      "image": "09_Bigfoot/BIG-01_Base.jpg",
+      "action": "hold",
+      "end": 453645,
+      "fromFrame": 11293,
+      "toFrame": 11341
+    },
+    {
+      "at": 453645,
+      "image": "10_Nessie/NES-02_Closeup.jpg",
+      "action": "hold",
+      "end": 455700,
+      "fromFrame": 11341,
+      "toFrame": 11392
+    },
+    {
+      "at": 455700,
+      "image": "09_Bigfoot/BIG-02_Closeup.jpg",
+      "action": "hold",
+      "end": 456775,
+      "fromFrame": 11392,
+      "toFrame": 11419
+    },
+    {
+      "at": 456775,
+      "image": "10_Nessie/NES-01_Base.jpg",
+      "action": "push",
+      "end": 462970,
+      "fromFrame": 11419,
+      "toFrame": 11574
+    },
+    {
+      "at": 462970,
+      "image": "09_Bigfoot/BIG-01_Base.jpg",
+      "action": "push",
+      "end": 468365,
+      "fromFrame": 11574,
+      "toFrame": 11709
+    },
+    {
+      "at": 468365,
+      "image": "10_Nessie/NES-02_Closeup.jpg",
+      "action": "hold",
+      "end": 471405,
+      "fromFrame": 11709,
+      "toFrame": 11785
+    },
+    {
+      "at": 471405,
+      "image": "01_SCP_Instructor/SCP-06_Report.jpg",
+      "action": "push",
+      "end": 484525,
+      "fromFrame": 11785,
+      "toFrame": 12113
+    },
+    {
+      "at": 484525,
+      "image": "01_SCP_Instructor/SCP-01_Base.jpg",
+      "action": "push",
+      "end": 488800,
+      "fromFrame": 12113,
+      "toFrame": 12220
+    },
+    {
+      "at": 488800,
+      "image": "06_John_Kramer/JIG-01_Base.jpg",
+      "action": "hold",
+      "end": 490095,
+      "fromFrame": 12220,
+      "toFrame": 12252
+    },
+    {
+      "at": 490095,
+      "image": "04_Freddy_Fazbear/FAZ-02_Presentation.jpg",
+      "action": "push",
+      "end": 493160,
+      "fromFrame": 12252,
+      "toFrame": 12329
+    },
+    {
+      "at": 493160,
+      "image": "01_SCP_Instructor/SCP-04_Deadpan.jpg",
+      "action": "hold",
+      "end": 494505,
+      "fromFrame": 12329,
+      "toFrame": 12363
+    },
+    {
+      "at": 494505,
+      "image": "04_Freddy_Fazbear/FAZ-02_Presentation.jpg",
+      "action": "hold",
+      "end": 496090,
+      "fromFrame": 12363,
+      "toFrame": 12402
+    },
+    {
+      "at": 496090,
+      "image": "01_SCP_Instructor/SCP-05_Frustrated.jpg",
+      "action": "hold",
+      "end": 497105,
+      "fromFrame": 12402,
+      "toFrame": 12428
+    },
+    {
+      "at": 497105,
+      "image": "05_Jeff_the_Killer/JEF-02_Outburst.jpg",
+      "action": "push",
+      "end": 502140,
+      "fromFrame": 12428,
+      "toFrame": 12554
+    },
+    {
+      "at": 502140,
+      "image": "02_Pennywise/PEN-01_Base.jpg",
+      "action": "push",
+      "end": 505165,
+      "fromFrame": 12554,
+      "toFrame": 12629
+    },
+    {
+      "at": 505165,
+      "image": "03_Freddy_Krueger/KRU-02_Leaning.jpg",
+      "action": "push",
+      "end": 510540,
+      "fromFrame": 12629,
+      "toFrame": 12764
+    },
+    {
+      "at": 510540,
+      "image": "02_Pennywise/PEN-03_SideEye.jpg",
+      "action": "push",
+      "end": 514105,
+      "fromFrame": 12764,
+      "toFrame": 12853
+    },
+    {
+      "at": 514105,
+      "image": "03_Freddy_Krueger/KRU-03_Smirk.jpg",
+      "action": "hold",
+      "end": 515980,
+      "fromFrame": 12853,
+      "toFrame": 12900
+    },
+    {
+      "at": 515980,
+      "image": "02_Pennywise/PEN-01_Base.jpg",
+      "action": "push",
+      "end": 519125,
+      "fromFrame": 12900,
+      "toFrame": 12978
+    },
+    {
+      "at": 519125,
+      "image": "01_SCP_Instructor/SCP-05_Frustrated.jpg",
+      "action": "push",
+      "end": 525750,
+      "fromFrame": 12978,
+      "toFrame": 13144
+    },
+    {
+      "at": 525750,
+      "image": "06_John_Kramer/JIG-02_Speech.jpg",
+      "action": "push",
+      "end": 537905,
+      "fromFrame": 13144,
+      "toFrame": 13448
+    },
+    {
+      "at": 537905,
+      "image": "07_Squidward/SQUID-01_Base.jpg",
+      "action": "hold",
+      "end": 540350,
+      "fromFrame": 13448,
+      "toFrame": 13509
+    },
+    {
+      "at": 540350,
+      "image": "06_John_Kramer/JIG-01_Base.jpg",
+      "action": "push",
+      "end": 543405,
+      "fromFrame": 13509,
+      "toFrame": 13585
+    },
+    {
+      "at": 543405,
+      "image": "09_Bigfoot/BIG-02_Closeup.jpg",
+      "action": "hold",
+      "end": 545790,
+      "fromFrame": 13585,
+      "toFrame": 13645
+    },
+    {
+      "at": 545790,
+      "image": "06_John_Kramer/JIG-02_Speech.jpg",
+      "action": "push",
+      "end": 554525,
+      "fromFrame": 13645,
+      "toFrame": 13863
+    },
+    {
+      "at": 554525,
+      "image": "02_Pennywise/PEN-03_SideEye.jpg",
+      "action": "hold",
+      "end": 556070,
+      "fromFrame": 13863,
+      "toFrame": 13902
+    },
+    {
+      "at": 556070,
+      "image": "01_SCP_Instructor/SCP-07_Cake.jpg",
+      "action": "push",
+      "end": 563125,
+      "fromFrame": 13902,
+      "toFrame": 14078
+    },
+    {
+      "at": 563125,
+      "image": "06_John_Kramer/JIG-02_Speech.jpg",
+      "action": "push",
+      "end": 571220,
+      "fromFrame": 14078,
+      "toFrame": 14280
+    },
+    {
+      "at": 571220,
+      "image": "01_SCP_Instructor/SCP-07_Cake.jpg",
+      "action": "hold",
+      "end": 573305,
+      "fromFrame": 14280,
+      "toFrame": 14333
+    },
+    {
+      "at": 573305,
+      "image": "06_John_Kramer/JIG-03_Cake.jpg",
+      "action": "push",
+      "end": 576575,
+      "fromFrame": 14333,
+      "toFrame": 14414
+    },
+    {
+      "at": 576575,
+      "image": "06_John_Kramer/JIG-04_Interview.jpg",
+      "action": "push",
+      "end": 593325,
+      "fromFrame": 14414,
+      "toFrame": 14833
+    },
+    {
+      "at": 593325,
+      "image": "01_SCP_Instructor/SCP-01_Base.jpg",
+      "action": "push",
+      "end": 601580,
+      "fromFrame": 14833,
+      "toFrame": 15040
+    },
+    {
+      "at": 601580,
+      "image": "02_Pennywise/PEN-05_Behind_Freddy_Fazbear.jpg",
+      "action": "hold",
+      "end": 603125,
+      "fromFrame": 15040,
+      "toFrame": 15078
+    },
+    {
+      "at": 603125,
+      "image": "01_SCP_Instructor/SCP-04_Deadpan.jpg",
+      "action": "hold",
+      "end": 603840,
+      "fromFrame": 15078,
+      "toFrame": 15096
+    },
+    {
+      "at": 603840,
+      "image": "02_Pennywise/PEN-05_Behind_Freddy_Fazbear.jpg",
+      "action": "push",
+      "end": 606505,
+      "fromFrame": 15096,
+      "toFrame": 15163
+    },
+    {
+      "at": 606505,
+      "image": "04_Freddy_Fazbear/FAZ-01_Base.jpg",
+      "action": "hold",
+      "end": 608600,
+      "fromFrame": 15163,
+      "toFrame": 15215
+    },
+    {
+      "at": 608600,
+      "image": "02_Pennywise/PEN-03_SideEye.jpg",
+      "action": "hold",
+      "end": 610085,
+      "fromFrame": 15215,
+      "toFrame": 15252
+    },
+    {
+      "at": 610085,
+      "image": "01_SCP_Instructor/SCP-01_Base.jpg",
+      "action": "push",
+      "end": 611755,
+      "fromFrame": 15252,
+      "toFrame": 15294
+    },
+    {
+      "at": 611755,
+      "image": "11_Slender_Man/SIL-01_Seated.jpg",
+      "action": "hold",
+      "end": 616646,
+      "fromFrame": 15294,
+      "toFrame": 15416
+    },
+    {
+      "at": 616646,
+      "image": "12_Jason_Voorhees/SIL-02_Seated.jpg",
+      "action": "hold",
+      "end": 620106,
+      "fromFrame": 15416,
+      "toFrame": 15503
+    },
+    {
+      "at": 620106,
+      "image": "13_Art_the_Clown/SIL-03_Waving.jpg",
+      "action": "hold",
+      "end": 622130,
+      "fromFrame": 15503,
+      "toFrame": 15553
+    },
+    {
+      "at": 622130,
+      "image": "07_Squidward/SQUID-01_Base.jpg",
+      "action": "hold",
+      "end": 624545,
+      "fromFrame": 15553,
+      "toFrame": 15614
+    },
+    {
+      "at": 624545,
+      "image": "01_SCP_Instructor/SCP-01_Base.jpg",
+      "action": "push",
+      "end": 627455,
+      "fromFrame": 15614,
+      "toFrame": 15686
+    },
+    {
+      "at": 627455,
+      "image": "04_Freddy_Fazbear/FAZ-01_Base.jpg",
+      "action": "split",
+      "right": "08_Laughing_Jack/JACK-02_Hand_Raised.jpg",
+      "end": 630620,
+      "fromFrame": 15686,
+      "toFrame": 15766
+    },
+    {
+      "at": 630620,
+      "image": "02_Pennywise/PEN-02_Outrage.jpg",
+      "action": "push",
+      "end": 634635,
+      "fromFrame": 15766,
+      "toFrame": 15866
+    },
+    {
+      "at": 634635,
+      "image": "01_SCP_Instructor/SCP-04_Deadpan.jpg",
+      "action": "push",
+      "end": 638070,
+      "fromFrame": 15866,
+      "toFrame": 15952
+    },
+    {
+      "at": 638070,
+      "image": "02_Pennywise/PEN-01_Base.jpg",
+      "action": "hold",
+      "end": 639685,
+      "fromFrame": 15952,
+      "toFrame": 15992
+    },
+    {
+      "at": 639685,
+      "image": "01_SCP_Instructor/SCP-05_Frustrated.jpg",
+      "action": "push",
+      "end": 642350,
+      "fromFrame": 15992,
+      "toFrame": 16059
+    },
+    {
+      "at": 642350,
+      "image": "06_John_Kramer/JIG-02_Speech.jpg",
+      "action": "push",
+      "end": 649305,
+      "fromFrame": 16059,
+      "toFrame": 16233
+    },
+    {
+      "at": 649305,
+      "image": "01_SCP_Instructor/SCP-05_Frustrated.jpg",
+      "action": "push",
+      "end": 652340,
+      "fromFrame": 16233,
+      "toFrame": 16308
+    },
+    {
+      "at": 652340,
+      "image": "05_Jeff_the_Killer/JEF-03_Bored.jpg",
+      "action": "push",
+      "end": 655415,
+      "fromFrame": 16308,
+      "toFrame": 16385
+    },
+    {
+      "at": 655415,
+      "image": "03_Freddy_Krueger/KRU-02_Leaning.jpg",
+      "action": "hold",
+      "end": 656580,
+      "fromFrame": 16385,
+      "toFrame": 16414
+    },
+    {
+      "at": 656580,
+      "image": "05_Jeff_the_Killer/JEF-02_Outburst.jpg",
+      "action": "hold",
+      "end": 658535,
+      "fromFrame": 16414,
+      "toFrame": 16463
+    },
+    {
+      "at": 658535,
+      "image": "03_Freddy_Krueger/KRU-03_Smirk.jpg",
+      "action": "push",
+      "end": 662850,
+      "fromFrame": 16463,
+      "toFrame": 16571
+    },
+    {
+      "at": 662850,
+      "image": "07_Squidward/SQUID-02_Outrage.jpg",
+      "action": "hold",
+      "end": 664475,
+      "fromFrame": 16571,
+      "toFrame": 16612
+    },
+    {
+      "at": 664475,
+      "image": "01_SCP_Instructor/SCP-05_Frustrated.jpg",
+      "action": "push",
+      "end": 667990,
+      "fromFrame": 16612,
+      "toFrame": 16700
+    },
+    {
+      "at": 667990,
+      "image": "04_Freddy_Fazbear/FAZ-01_Base.jpg",
+      "action": "hold",
+      "end": 670335,
+      "fromFrame": 16700,
+      "toFrame": 16758
+    },
+    {
+      "at": 670335,
+      "image": "03_Freddy_Krueger/KRU-02_Leaning.jpg",
+      "action": "push",
+      "end": 672900,
+      "fromFrame": 16758,
+      "toFrame": 16822
+    },
+    {
+      "at": 672900,
+      "image": "01_SCP_Instructor/SCP-04_Deadpan.jpg",
+      "action": "push",
+      "end": 676855,
+      "fromFrame": 16822,
+      "toFrame": 16921
+    },
+    {
+      "at": 676855,
+      "image": "04_Freddy_Fazbear/FAZ-03_Confused.jpg",
+      "action": "hold",
+      "end": 679180,
+      "fromFrame": 16921,
+      "toFrame": 16980
+    },
+    {
+      "at": 679180,
+      "image": "03_Freddy_Krueger/KRU-01_Base.jpg",
+      "action": "hold",
+      "end": 681195,
+      "fromFrame": 16980,
+      "toFrame": 17030
+    },
+    {
+      "at": 681195,
+      "image": "01_SCP_Instructor/SCP-04_Deadpan.jpg",
+      "action": "hold",
+      "end": 682340,
+      "fromFrame": 17030,
+      "toFrame": 17058
+    },
+    {
+      "at": 682340,
+      "image": "03_Freddy_Krueger/KRU-03_Smirk.jpg",
+      "action": "hold",
+      "end": 684000,
+      "fromFrame": 17058,
+      "toFrame": 17100
+    },
+    {
+      "at": 684000,
+      "image": "01_SCP_Instructor/SCP-04_Deadpan.jpg",
+      "action": "hold",
+      "end": 685650,
+      "fromFrame": 17100,
+      "toFrame": 17141
+    },
+    {
+      "at": 685650,
+      "image": "10_Nessie/NES-02_Closeup.jpg",
+      "action": "push",
+      "end": 688335,
+      "fromFrame": 17141,
+      "toFrame": 17208
+    },
+    {
+      "at": 688335,
+      "image": "01_SCP_Instructor/SCP-01_Base.jpg",
+      "action": "hold",
+      "end": 690530,
+      "fromFrame": 17208,
+      "toFrame": 17263
+    },
+    {
+      "at": 690530,
+      "image": "10_Nessie/NES-01_Base.jpg",
+      "action": "push",
+      "end": 694055,
+      "fromFrame": 17263,
+      "toFrame": 17351
+    },
+    {
+      "at": 694055,
+      "image": "01_SCP_Instructor/SCP-04_Deadpan.jpg",
+      "action": "hold",
+      "end": 696090,
+      "fromFrame": 17351,
+      "toFrame": 17402
+    },
+    {
+      "at": 696090,
+      "image": "10_Nessie/NES-03_Boat.jpg",
+      "action": "push",
+      "end": 701110,
+      "fromFrame": 17402,
+      "toFrame": 17528
+    },
+    {
+      "at": 701110,
+      "image": "09_Bigfoot/BIG-01_Base.jpg",
+      "action": "push",
+      "end": 704710,
+      "fromFrame": 17528,
+      "toFrame": 17618
+    },
+    {
+      "at": 704710,
+      "image": "01_SCP_Instructor/SCP-01B_Coffee.jpg",
+      "action": "hold",
+      "end": 706420,
+      "fromFrame": 17618,
+      "toFrame": 17660
+    },
+    {
+      "at": 706420,
+      "image": "09_Bigfoot/BIG-04_Thank_You.jpg",
+      "action": "push",
+      "end": 719500,
+      "fromFrame": 17660,
+      "toFrame": 17988
+    },
+    {
+      "at": 719500,
+      "image": "05_Jeff_the_Killer/JEF-01_Base.jpg",
+      "action": "hold",
+      "end": 721750,
+      "fromFrame": 17988,
+      "toFrame": 18044
+    },
+    {
+      "at": 721750,
+      "image": "09_Bigfoot/BIG-04_Thank_You.jpg",
+      "action": "push",
+      "end": 729820,
+      "fromFrame": 18044,
+      "toFrame": 18246
+    },
+    {
+      "at": 729820,
+      "image": "10_Nessie/NES-01_Base.jpg",
+      "action": "hold",
+      "end": 731780,
+      "fromFrame": 18246,
+      "toFrame": 18294
+    },
+    {
+      "at": 731780,
+      "image": "09_Bigfoot/BIG-02_Closeup.jpg",
+      "action": "push",
+      "end": 738750,
+      "fromFrame": 18294,
+      "toFrame": 18469
+    },
+    {
+      "at": 738750,
+      "image": "03_Freddy_Krueger/KRU-01_Base.jpg",
+      "action": "hold",
+      "end": 740860,
+      "fromFrame": 18469,
+      "toFrame": 18522
+    },
+    {
+      "at": 740860,
+      "image": "09_Bigfoot/BIG-04_Thank_You.jpg",
+      "action": "push",
+      "end": 745810,
+      "fromFrame": 18522,
+      "toFrame": 18645
+    },
+    {
+      "at": 745810,
+      "image": "05_Jeff_the_Killer/JEF-01_Base.jpg",
+      "action": "push",
+      "end": 750060,
+      "fromFrame": 18645,
+      "toFrame": 18752
+    },
+    {
+      "at": 750060,
+      "image": "07_Squidward/SQUID-01_Base.jpg",
+      "action": "hold",
+      "end": 752340,
+      "fromFrame": 18752,
+      "toFrame": 18808
+    },
+    {
+      "at": 752340,
+      "image": "05_Jeff_the_Killer/JEF-04_Interview.jpg",
+      "action": "push",
+      "end": 761180,
+      "fromFrame": 18808,
+      "toFrame": 19030
+    },
+    {
+      "at": 761180,
+      "image": "08_Laughing_Jack/JACK-01_Base.jpg",
+      "action": "push",
+      "end": 766210,
+      "fromFrame": 19030,
+      "toFrame": 19155
+    },
+    {
+      "at": 766210,
+      "image": "02_Pennywise/PEN-04_Interview.jpg",
+      "action": "push",
+      "end": 772700,
+      "fromFrame": 19155,
+      "toFrame": 19318
+    },
+    {
+      "at": 772700,
+      "image": "04_Freddy_Fazbear/FAZ-01_Base.jpg",
+      "action": "push",
+      "end": 776180,
+      "fromFrame": 19318,
+      "toFrame": 19404
+    },
+    {
+      "at": 776180,
+      "image": "03_Freddy_Krueger/KRU-01_Base.jpg",
+      "action": "push",
+      "end": 783170,
+      "fromFrame": 19404,
+      "toFrame": 19579
+    },
+    {
+      "at": 783170,
+      "image": "07_Squidward/SQUID-04_Interview.jpg",
+      "action": "push",
+      "end": 788870,
+      "fromFrame": 19579,
+      "toFrame": 19722
+    },
+    {
+      "at": 788870,
+      "image": "06_John_Kramer/JIG-01_Base.jpg",
+      "action": "push",
+      "end": 795120,
+      "fromFrame": 19722,
+      "toFrame": 19878
+    },
+    {
+      "at": 795120,
+      "image": "10_Nessie/NES-01_Base.jpg",
+      "action": "push",
+      "end": 802230,
+      "fromFrame": 19878,
+      "toFrame": 20056
+    },
+    {
+      "at": 802230,
+      "image": "01_SCP_Instructor/SCP-08_Interview.jpg",
+      "action": "push",
+      "end": 822350,
+      "fromFrame": 20056,
+      "toFrame": 20559
+    },
+    {
+      "at": 822350,
+      "image": "01_SCP_Instructor/SCP-08_Interview.jpg",
+      "action": "push",
+      "end": 833440,
+      "fromFrame": 20559,
+      "toFrame": 20836
+    },
+    {
+      "at": 833440,
+      "image": "01_SCP_Instructor/SCP-01_Base.jpg",
+      "action": "hold",
+      "end": 835960,
+      "fromFrame": 20836,
+      "toFrame": 20899
+    },
+    {
+      "at": 835960,
+      "image": "10_Nessie/NES-01_Base.jpg",
+      "action": "hold",
+      "end": 837970,
+      "fromFrame": 20899,
+      "toFrame": 20949
+    },
+    {
+      "at": 837970,
+      "image": "01_SCP_Instructor/SCP-01B_Coffee.jpg",
+      "action": "push",
+      "end": 840960,
+      "fromFrame": 20949,
+      "toFrame": 21024
+    },
+    {
+      "at": 840960,
+      "image": "01_SCP_Instructor/SCP-01B_Coffee.jpg",
+      "action": "credits",
+      "end": 843160,
+      "fromFrame": 21024,
+      "toFrame": 21079
+    },
+    {
+      "at": 843160,
+      "image": "01_SCP_Instructor/SCP-08_Interview.jpg",
+      "action": "push",
+      "end": 855060,
+      "fromFrame": 21079,
+      "toFrame": 21376
+    },
+    {
+      "at": 855060,
+      "image": "10_Nessie/NES-04_Dusk.jpg",
+      "action": "push",
+      "end": 859660,
+      "fromFrame": 21376,
+      "toFrame": 21492
+    },
+    {
+      "at": 859660,
+      "image": "01_SCP_Instructor/SCP-08_Interview.jpg",
+      "action": "push",
+      "end": 862580,
+      "fromFrame": 21492,
+      "toFrame": 21564
+    },
+    {
+      "at": 862580,
+      "image": "10_Nessie/NES-04_Dusk.jpg",
+      "action": "push",
+      "end": 867310,
+      "fromFrame": 21564,
+      "toFrame": 21683
+    },
+    {
+      "at": 867310,
+      "image": "06_John_Kramer/JIG-02_Speech.jpg",
+      "action": "push",
+      "end": 870830,
+      "fromFrame": 21683,
+      "toFrame": 21771
+    },
+    {
+      "at": 870830,
+      "image": "10_Nessie/NES-04_Dusk.jpg",
+      "action": "hold",
+      "end": 873960,
+      "fromFrame": 21771,
+      "toFrame": 21849
+    },
+    {
+      "at": 873960,
+      "image": "01_SCP_Instructor/SCP-08_Interview.jpg",
+      "action": "push",
+      "end": 877960,
+      "fromFrame": 21849,
+      "toFrame": 21949
+    }
+  ]
+}

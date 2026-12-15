@@ -1,0 +1,46 @@
+{
+  "_doc": "Per-image face settings for tools/production/lipsync_batch.py. Precedence: images > characters > defaults. bbox = [x1,y1,x2,y2] in source pixels overrides automatic detection; face_hint = [x,y] picks the face containing/nearest that point when several faces are detected; mask = parse | ellipse | parse+ellipse; approved=false keeps the still in the edit.",
+  "defaults": {
+    "mask": "parse",
+    "upper_boundary_ratio": 0.5,
+    "cheek_width": 90,
+    "extra_margin": 10,
+    "feather": 0.1,
+    "color_match": true
+  },
+  "characters": {
+    "pennywise": {
+      "mask": "parse+ellipse",
+      "ellipse": {
+        "wx": 0.8,
+        "hy": 0.92
+      },
+      "notes": "mouth-only mask keeps the painted smile lines and white makeup"
+    },
+    "jeff": {
+      "mask": "parse+ellipse",
+      "ellipse": {
+        "wx": 0.85,
+        "hy": 0.95
+      },
+      "notes": "mouth-only mask keeps the carved smile scars"
+    },
+    "krueger": {
+      "mask": "parse+ellipse",
+      "ellipse": {
+        "wx": 1.05,
+        "hy": 1.0
+      }
+    },
+    "bigfoot": {
+      "mask": "parse+ellipse",
+      "ellipse": {
+        "wx": 1.0,
+        "hy": 0.95
+      },
+      "chroma_lock": 0.8,
+      "notes": "chroma locked to the still so lips and skin keep Bigfoot's colours"
+    }
+  },
+  "images": {}
+}

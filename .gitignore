@@ -10,3 +10,13 @@ inputs/*.csv
 !inputs/**/.gitkeep
 outputs/*
 !outputs/.gitkeep
+
+# Laila Lavan 1000 production: generated files (rebuild with the npm scripts)
+node_modules/
+out/
+.cache/
+public/dialogue/
+public/audio/
+public/lipsync/
+src/generated/
+*.part.mp4

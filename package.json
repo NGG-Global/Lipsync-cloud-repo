@@ -1,0 +1,40 @@
+{
+  "name": "laila-lavan-1000",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Laila Lavan - 1000 subscribers special. Remotion edit, lip-sync overlay, render pipeline and QA.",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "prepare": "python3 tools/production/prepare.py",
+    "lipsync:test": ".venv/bin/python tools/production/lipsync_batch.py --test",
+    "lipsync": ".venv/bin/python tools/production/lipsync_batch.py",
+    "studio": "node scripts/studio.mjs",
+    "srt": "node scripts/make-srt.mjs",
+    "preview": "node scripts/preview.mjs",
+    "render": "node scripts/render.mjs",
+    "validate": "node scripts/validate.mjs",
+    "still": "node scripts/still.mjs",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@fontsource/gveret-levin": "5.3.1",
+    "@fontsource/heebo": "5.3.1",
+    "@remotion/bundler": "4.0.550",
+    "@remotion/cli": "4.0.550",
+    "@remotion/renderer": "4.0.550",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "remotion": "4.0.550"
+  },
+  "devDependencies": {
+    "@types/node": "22.20.8",
+    "@types/react": "19.3.4",
+    "@types/react-dom": "19.3.0",
+    "esbuild": "0.28.1",
+    "fontkit": "3.1.1",
+    "typescript": "5.9.3"
+  }
+}

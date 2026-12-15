@@ -25,6 +25,7 @@ import {
 	MASTER_MP3,
 	MASTER_WAV,
 	OUT,
+	PUBLIC,
 	QA_REPORT,
 	ROOT,
 	SILENT_FOLDERS,
@@ -43,6 +44,7 @@ import {
 import {DEFAULT_CHUNK_FRAMES, renderPlan, sidecarOf} from './lib/chunks.mjs';
 import {loadEditReport} from './lib/edit-report.mjs';
 import {lipsyncSnapshot} from './lib/lipsync-snapshot.mjs';
+import {SILENT_CONFIG, SILENT_MANIFEST, SILENT_SOURCES, silentSnapshot} from './lib/silent-snapshot.mjs';
 import {MAX_ROW_CHARS, MERGED_LINES, checkSrt, ensureSrt, visibleLength} from './lib/srt.mjs';
 
 const args = parseArgs();
@@ -224,16 +226,47 @@ const wavInfo = (file) => {
 
 // ── 3. the edit ──────────────────────────────────────────────────────────────────────────────
 section('3. Edit: camera, graphics timing and overlay plan', 'Computed from the modules the film is rendered from (src/qa/edit-report.ts).');
+const silent = silentSnapshot();
 let edit = null;
 try {
-	edit = await loadEditReport();
+	edit = await loadEditReport(silent.snapshot);
 	for (const c of edit.checks) {
 		expect(c.ok, c.name, c.detail);
 	}
 	const still = edit.shots.filter((s) => s.staticFraming);
+	const replacedShots = edit.shots.filter((s) => s.replacedFrames > 0);
+	if (replacedShots.length) {
+		info('Reaction clips', `${replacedShots.length} shots have their picture replaced by a reaction clip (shots ${replacedShots.map((s) => s.index).join(', ')}); the camera move written for them is not visible there`);
+	}
 	info('Camera', `${edit.shots.length - still.length} shots move (push, zoom or punch-in), ${still.length} keep a fixed framing; ${edit.shots.filter((s) => s.directed).length} have a written direction in src/direction/camera.ts`);
 } catch (err) {
 	fail('The edit modules load and agree with the timeline', String(err.message ?? err).split('\n')[0]);
+}
+{
+	// sound: the master is mounted once and nothing else can make a sound
+	const strip = (t) => t.replace(/\/\*[\s\S]*?\*\//g, '').replace(/(^|[^:])\/\/[^\n]*/g, '$1');
+	const film = listFiles(path.join(ROOT, 'src')).filter((f) => /\.tsx?$/.test(f) && !f.includes(`${path.sep}qa${path.sep}`));
+	let audioTags = 0;
+	const audioFiles = [];
+	const unmuted = [];
+	for (const f of film) {
+		const code = strip(fs.readFileSync(f, 'utf8'));
+		const n = (code.match(/<(Audio|Html5Audio)\b/g) ?? []).length;
+		if (n) {
+			audioTags += n;
+			audioFiles.push(rel(f));
+		}
+		for (const m of code.matchAll(/<(OffthreadVideo|Video|Html5Video)\b([^>]*)>/g)) {
+			if (!/\bmuted\b/.test(m[2])) {
+				unmuted.push(`${rel(f)}: <${m[1]}>`);
+			}
+		}
+	}
+	expect(audioTags === 1, 'The master audio is mounted exactly once', `one <Audio> element, in ${audioFiles.join(', ')}`, `${audioTags} audio elements in ${audioFiles.join(', ') || 'no file'}`);
+	expect(unmuted.length === 0, 'Every video element is muted', 'lip-sync clips and reaction clips cannot add sound', unmuted.join('; '));
+	if (edit) {
+		expect(edit.durationInFrames === 21949 && timeline.durationInFrames === 21949, 'The composition is still 21,949 frames long', `${edit.durationInFrames} frames at ${edit.fps} fps`);
+	}
 }
 
 // ── 4. typography ────────────────────────────────────────────────────────────────────────────
@@ -395,9 +428,13 @@ const snap = lipsyncSnapshot(timeline);
 				(masked.length < used.length ? `; shown whole-frame: ${sample(used.filter((r) => !r.region).map((r) => nnn(r.id)))}` : ''),
 		);
 		if (offsets.length) {
+			// Measured in rendered frames on 15 Dec 2026 (line 006, whole-frame overlay against the still):
+			// mean RGB difference −0.65 / −1.31 / −0.98 levels, luma −1.1. Remotion shows the clip as ffmpeg
+			// decodes it and the still as the browser decodes the JPEG, so a rendered frame differs by about
+			// one level more than the ffmpeg-only figure below. With the mask: 0 outside the face region.
 			info(
-				'Level offset of the clips against their stills',
-				`median ${offsets[Math.floor(offsets.length / 2)].toFixed(2)}, range ${offsets[0].toFixed(2)} to ${offsets[offsets.length - 1].toFixed(2)} 8-bit levels (clip minus still, away from the mouth, as decoded by ffmpeg, which is what Remotion uses). The mask keeps this offset out of the rest of the frame.`,
+				'Level difference of the clips against their stills, away from the mouth',
+				`median ${offsets[Math.floor(offsets.length / 2)].toFixed(2)}, range ${offsets[0].toFixed(2)} to ${offsets[offsets.length - 1].toFixed(2)} 8-bit levels when both are decoded by ffmpeg. In a rendered frame the browser decodes the still itself and the difference is about one level larger (line 006, whole-frame overlay: luma −1.1). The mask keeps this out of the rest of the frame: outside the face region the frame is identical to the still.`,
 			);
 		}
 		if (still.length) {
@@ -535,7 +572,74 @@ const audioOffset = (a, b) => {
 	return best;
 };
 
-section('7. Rendered video', 'Container, streams, full decode, black frames and audio offset of the MP4.');
+section('7. Reaction clips of the silent characters', 'Overrides layer from docs/SILENT_CLIPS.md: config/silent_overrides.json, prepared by tools/production/prepare_silent.py into public/silent-cache.');
+{
+	const {rows, manifest, config} = silent;
+	const shots = timeline.shots;
+	if (!config) {
+		fail('Edit map', `${rel(SILENT_CONFIG)} is missing or unreadable`);
+	} else {
+		const sources = [...new Set(config.segments.map((x) => x.file))];
+		const missing = sources.filter((f) => !fs.existsSync(path.join(SILENT_SOURCES, f)));
+		expect(missing.length === 0 && sources.length === 8, 'All 8 source clips are present', `${sources.length} files in public/silent-reactions`, missing.length ? `missing: ${missing.join(', ')}` : `${sources.length} distinct source files in the edit map, expected 8`);
+	}
+	if (!manifest) {
+		fail('Prepared segments', `${rel(SILENT_MANIFEST)} is missing: run "npm run prepare". Every silent shot falls back to its still.`);
+	} else {
+		const fallback = rows.filter((r) => !r.used);
+		expect(rows.length === 9 && fallback.length === 0, 'All 9 segments are prepared: exact frame count, 25 fps, no audio stream', rows.map((r) => `${r.segment.id} ${r.probe?.frames ?? '?'}`).join(', '), fallback.length ? `STILL FALLBACK in use for: ${fallback.map((r) => `${r.segment.id} (${r.reason})`).join('; ')}` : `${rows.length} segments in the manifest, expected 9`);
+		const odd = rows.filter((r) => r.probe && (r.probe.codec !== 'h264' || r.probe.pixFmt !== 'yuv420p' || Math.abs(r.probe.width / r.probe.height - 16 / 9) > 0.002));
+		expect(odd.length === 0, 'Prepared segments are H.264 yuv420p, 16:9', [...new Set(rows.filter((r) => r.probe).map((r) => `${r.probe.width}x${r.probe.height}`))].join(', '), odd.map((r) => `${r.segment.id}: ${r.probe.codec}/${r.probe.pixFmt} ${r.probe.width}x${r.probe.height}`).join('; '));
+		if (config) {
+			const want = new Map(config.segments.map((x) => [x.id, x]));
+			const drift = manifest.segments.filter((m) => {
+				const c = want.get(m.id);
+				return !c || c.fromFrame !== m.fromFrame || c.toFrame !== m.toFrame || c.file !== m.file || c.srcIn !== m.srcIn || c.srcOut !== m.srcOut;
+			});
+			expect(drift.length === 0 && manifest.segments.length === config.segments.length, 'Prepared segments match the edit map', `${config.segments.length} segments`, `out of date: ${drift.map((m) => m.id).join(', ') || 'segment count differs'}; run "python3 tools/production/prepare_silent.py"`);
+		}
+		const segs = [...manifest.segments].sort((x, y) => x.fromFrame - y.fromFrame);
+		const overlapping = segs.filter((x, i) => i > 0 && x.fromFrame < segs[i - 1].toFrame).map((x) => x.id);
+		expect(overlapping.length === 0, 'Segments do not overlap', `${segs.length} segments between frames ${segs[0]?.fromFrame} and ${segs[segs.length - 1]?.toFrame}`, `overlap at ${overlapping.join(', ')}`);
+		const misplaced = [];
+		const placed = [];
+		for (const x of segs) {
+			const whole = shots.find((sh) => sh.fromFrame === x.fromFrame && sh.toFrame === x.toFrame);
+			const tail = shots.find((sh) => sh.toFrame === x.toFrame && sh.fromFrame < x.fromFrame);
+			if (whole && whole.image === x.stillImage) {
+				placed.push(`${x.id} = shot ${shots.indexOf(whole)}`);
+			} else if (x.replacesTailOf && tail && tail.image === x.replacesTailOf) {
+				placed.push(`${x.id} = last ${x.toFrame - x.fromFrame} frames of shot ${shots.indexOf(tail)}`);
+			} else {
+				misplaced.push(`${x.id} (${x.fromFrame}–${x.toFrame})`);
+			}
+		}
+		expect(misplaced.length === 0, 'Each segment replaces exactly one shot of that character, or the documented tail of PEN-02', placed.join('; '), `not on shot boundaries: ${misplaced.join(', ')}`);
+		const kept = (manifest.keepStill ?? []).map((k) => {
+			const sh = shots.find((x) => x.fromFrame === k.fromFrame && x.toFrame === k.toFrame);
+			const touched = segs.some((x) => x.fromFrame < k.toFrame && x.toFrame > k.fromFrame);
+			return {k, ok: Boolean(sh) && sh.image === k.image && !touched};
+		});
+		expect(kept.every((x) => x.ok), 'Shots that must stay stills are untouched', kept.map((x) => `${x.k.fromFrame}–${x.k.toFrame} ${x.k.image.split('/').pop()}`).join(', '), kept.filter((x) => !x.ok).map((x) => `${x.k.fromFrame}–${x.k.toFrame}`).join(', '));
+		current.extra.push(
+			table(
+				['Segment', 'Frames', 'Length', 'Movement', 'Source', 'Source seconds', 'Size', 'In the edit'],
+				rows.map((r) => [
+					r.segment.id,
+					`${r.segment.fromFrame}–${r.segment.toFrame - 1}`,
+					`${r.segment.toFrame - r.segment.fromFrame} fr`,
+					r.segment.motionFrames === r.segment.toFrame - r.segment.fromFrame ? 'whole length' : `${r.segment.motionFrames} fr, then held`,
+					r.segment.file,
+					`${r.segment.srcIn}–${r.segment.srcOut}`,
+					r.probe ? `${r.probe.width}x${r.probe.height}` : '',
+					r.used ? 'video, full frame, no camera move' : `STILL FALLBACK (${r.reason})`,
+				]),
+			),
+		);
+	}
+}
+
+section('8. Rendered video', 'Container, streams, full decode, black frames and audio offset of the MP4.');
 {
 	let video = FINAL_MP4;
 	let from = 0;
@@ -576,11 +680,11 @@ section('7. Rendered video', 'Container, streams, full decode, black frames and 
 			// is the file still what the current edit and lip-sync state would produce?
 			try {
 				const side = JSON.parse(fs.readFileSync(sidecarOf(video), 'utf8'));
-				const plan = renderPlan({timeline, snapshot: snap.snapshot, from, to, chunkSize: side.chunkFrames ?? DEFAULT_CHUNK_FRAMES});
+				const plan = renderPlan({timeline, snapshot: snap.snapshot, silent: silent.snapshot, from, to, chunkSize: side.chunkFrames ?? DEFAULT_CHUNK_FRAMES});
 				if (side.planKey === plan.key) {
-					pass('The MP4 matches the current edit and lip-sync clips', `rendered ${side.renderedAt} with ${side.lipsyncClips.length} lip-sync clip(s)`);
+					pass('The MP4 matches the current edit, lip-sync clips and reaction clips', `rendered ${side.renderedAt} with ${side.lipsyncClips.length} lip-sync clip(s) and ${(side.silentSegments ?? []).length} reaction segment(s)`);
 				} else {
-					(isFilm ? warn : info)('The MP4 is older than the current edit or lip-sync clips', `rendered ${side.renderedAt} with ${side.lipsyncClips.length} clip(s); ${Object.keys(snap.snapshot.clips).length} are approved now. Run "npm run render" again: only the affected chunks are re-rendered.`);
+					(isFilm ? warn : info)('The MP4 is older than the current edit, lip-sync clips or reaction clips', `rendered ${side.renderedAt} with ${side.lipsyncClips.length} clip(s); ${Object.keys(snap.snapshot.clips).length} are approved now. Run "npm run render" again: only the affected chunks are re-rendered.`);
 				}
 			} catch {
 				info('Render record', `${rel(sidecarOf(video))} not found: cannot tell whether the MP4 is current`);
@@ -611,20 +715,20 @@ section('7. Rendered video', 'Container, streams, full decode, black frames and 
 			}
 		}
 	}
-	const previewsFile = path.join(OUT, 'previews', 'previews.json');
-	if (fs.existsSync(previewsFile)) {
+	const previewRecords = [path.join(OUT, 'previews', 'previews.json'), path.join(OUT, 'previews', 'silent', 'previews.json')].filter((f) => fs.existsSync(f));
+	if (previewRecords.length) {
 		try {
-			const pv = JSON.parse(fs.readFileSync(previewsFile, 'utf8'));
+			const pv = {previews: previewRecords.flatMap((f) => JSON.parse(fs.readFileSync(f, 'utf8')).previews)};
 			const rows = pv.previews.map((x) => {
 				const f = path.join(ROOT, x.file);
 				const pr = fs.existsSync(f) ? probeVideo(f) : null;
 				return [x.file, `${x.from}–${x.to - 1}`, pr ? `${pr.frames} / ${x.to - x.from}` : 'missing', pr?.hasAudio ? 'yes' : 'no', x.look];
 			});
 			const bad = rows.filter((r) => r[2] === 'missing' || r[2].split(' / ')[0] !== r[2].split(' / ')[1] || r[3] !== 'yes');
-			expect(bad.length === 0, 'Preview renders are complete and carry sound', `${rows.length} preview(s) in out/previews`, sample(bad.map((r) => r[0]), 5));
+			expect(bad.length === 0, 'Preview renders are complete and carry sound', `${rows.length} preview(s) in out/previews and out/previews/silent`, sample(bad.map((r) => r[0]), 5));
 			current.extra.push('Previews:\n\n' + table(['File', 'Frames of the film', 'Frames in file / expected', 'Audio', 'What to look at'], rows));
 		} catch {
-			warn('Preview record', 'out/previews/previews.json cannot be read');
+			warn('Preview record', 'a previews.json under out/previews cannot be read');
 		}
 	} else {
 		info('Preview renders', 'none yet (npm run preview)');
@@ -637,7 +741,7 @@ if (args.stills && edit) {
 	const {openProject} = await import('./lib/remotion.mjs');
 	const dir = path.join(OUT, 'qa_stills');
 	fs.mkdirSync(dir, {recursive: true});
-	const project = await openProject({inputProps: {lipsync: snap.snapshot}, quiet: true});
+	const project = await openProject({inputProps: {lipsync: snap.snapshot, silent: silent.snapshot}, quiet: true});
 	try {
 		for (const r of edit.review) {
 			await project.renderFrame({frame: r.frame, output: path.join(dir, `f_${String(r.frame).padStart(5, '0')}.jpg`)});
@@ -686,17 +790,18 @@ for (const s of sections) {
 	}
 }
 if (edit) {
-	const still = edit.shots.filter((s) => s.staticFraming);
+	const replacedNote = (s) => (s.replacedFrames >= s.toFrame - s.fromFrame ? 'Replaced by a reaction clip: full frame, no camera move.' : s.replacedFrames > 0 ? `Last ${s.replacedFrames} frames replaced by a reaction clip (no camera move there).` : '');
+	const still = edit.shots.filter((s) => s.staticFraming || s.replacedFrames >= s.toFrame - s.fromFrame);
 	md.push('');
 	md.push('## Shots that keep a fixed framing');
 	md.push('');
 	md.push(`${still.length} of ${edit.shots.length} shots do not zoom or push (a slight handheld drift remains, except on locked-off shots and the video call). These are the timeline's \`hold\` shots and the shots that were deliberately locked off.`);
 	md.push('');
-	md.push(table(['Shot', 'Picture', 'Timeline action', 'Frames', 'From', 'Zoom', 'Direction'], still.map((s) => [s.index, s.image, s.action, `${s.fromFrame}–${s.toFrame - 1}`, tc(s.fromFrame * FRAME_MS), `${s.zoomMax.toFixed(3)}x`, s.note])));
+	md.push(table(['Shot', 'Picture', 'Timeline action', 'Frames', 'From', 'Zoom', 'Direction'], still.map((s) => [s.index, s.image, s.action, `${s.fromFrame}–${s.toFrame - 1}`, tc(s.fromFrame * FRAME_MS), replacedNote(s) ? '1.000x' : `${s.zoomMax.toFixed(3)}x`, replacedNote(s) || s.note])));
 	md.push('');
 	md.push('## Shots with written direction');
 	md.push('');
-	md.push(table(['Shot', 'Picture', 'From', 'Zoom range', 'Softest focus', 'Direction'], edit.shots.filter((s) => s.directed).map((s) => [s.index, s.image, tc(s.fromFrame * FRAME_MS), `${s.zoomMin.toFixed(3)}–${s.zoomMax.toFixed(3)}x`, s.blurMax ? `${s.blurMax} px` : '', s.note])));
+	md.push(table(['Shot', 'Picture', 'From', 'Zoom range', 'Softest focus', 'Direction'], edit.shots.filter((s) => s.directed).map((s) => [s.index, s.image, tc(s.fromFrame * FRAME_MS), `${s.zoomMin.toFixed(3)}–${s.zoomMax.toFixed(3)}x`, s.blurMax ? `${s.blurMax} px` : '', [replacedNote(s), s.note].filter(Boolean).join(' Direction underneath: ')])));
 	md.push('');
 	md.push('## Review frames');
 	md.push('');

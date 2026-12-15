@@ -44,7 +44,14 @@ const lipsyncKey = (timeline, snapshot, a, b) => {
  * Chunks on a fixed grid, so partial and full renders share chunk files.
  * @returns {{chunks: Array<{from: number, to: number, file: string, meta: string, key: string}>, key: string}}
  */
-export const renderPlan = ({timeline, snapshot, from, to, chunkSize = DEFAULT_CHUNK_FRAMES}) => {
+/** Reaction clips that replace the picture inside [a, b): id, range and file stamp. */
+const silentKey = (silent, a, b) =>
+	(silent?.segments ?? [])
+		.filter((s) => s.fromFrame < b && s.toFrame > a)
+		.map((s) => `${s.id}:${s.fromFrame}-${s.toFrame}:${s.motionFrames}@${s.v}`)
+		.join(',');
+
+export const renderPlan = ({timeline, snapshot, silent = null, from, to, chunkSize = DEFAULT_CHUNK_FRAMES}) => {
 	const source = sourceHash();
 	const chunks = [];
 	for (let a = Math.floor(from / chunkSize) * chunkSize; a < to; a += chunkSize) {
@@ -56,7 +63,7 @@ export const renderPlan = ({timeline, snapshot, from, to, chunkSize = DEFAULT_CH
 			to: end,
 			file,
 			meta: file.replace(/\.mp4$/, '.json'),
-			key: sha1([source, start, end, lipsyncKey(timeline, snapshot, start, end)].join('|')),
+			key: sha1([source, start, end, lipsyncKey(timeline, snapshot, start, end), silentKey(silent, start, end)].join('|')),
 		});
 	}
 	return {chunks, key: sha1(chunks.map((c) => c.key).join(','))};

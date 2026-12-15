@@ -22,6 +22,8 @@ import {
 } from '../direction/graphics';
 import {clipSegments} from '../lipsync';
 import type {LipsyncSnapshot} from '../lipsync';
+import {EMPTY_SILENT, normaliseSegments, silentRanges} from '../silent';
+import type {SilentSnapshot} from '../silent';
 import {
 	DURATION_IN_FRAMES,
 	FPS,
@@ -175,8 +177,14 @@ const collectStrings = (value: unknown, out: string[]): string[] => {
 	return out;
 };
 
-export const editReport = () => {
-	const shots = SHOTS.map((_, i) => shotFacts(i));
+export const editReport = (silent: SilentSnapshot = EMPTY_SILENT) => {
+	const reactions = normaliseSegments(silent.segments);
+	const blocked = silentRanges({source: silent.source, segments: reactions});
+	const shots = SHOTS.map((s, i) => ({
+		...shotFacts(i),
+		/** Frames of this shot whose picture is replaced by a reaction clip (no camera move there). */
+		replacedFrames: blocked.reduce((n, [a, b]) => n + Math.max(0, Math.min(b, s.toFrame) - Math.max(a, s.fromFrame)), 0),
+	}));
 	const checks: EditCheck[] = [];
 	const check = (name: string, ok: boolean, detail: string) => checks.push({name, ok, detail});
 
@@ -317,10 +325,14 @@ export const editReport = () => {
 	}
 	const onScreen = new Map<number, number>();
 	let badSegments = 0;
+	let insideReaction = 0;
 	SHOTS.forEach((shot) => {
 		const pictures = shot.action === 'split' && shot.right ? [shot.image, shot.right] : [shot.image];
 		for (const picture of pictures) {
-			for (const seg of clipSegments(shot, picture, full)) {
+			for (const seg of clipSegments(shot, picture, full, blocked)) {
+				if (blocked.some(([a, b]) => seg.from < b && seg.to > a)) {
+					insideReaction++;
+				}
 				const first = seg.from + seg.offset;
 				const last = seg.to - 1 + seg.offset;
 				if (seg.from < shot.fromFrame || seg.to > shot.toFrame || first < 0 || last >= seg.frames) {
@@ -334,6 +346,15 @@ export const editReport = () => {
 		'Lip-sync clips are always read at round(frame − inMs/40), inside the clip and inside the shot',
 		badSegments === 0,
 		badSegments === 0 ? 'all planned overlay segments are in range' : `${badSegments} segments out of range`,
+	);
+	const speaking = reactions.filter((r) => r.noLipsync);
+	check(
+		'No lip-sync is drawn where a reaction clip replaces the picture',
+		insideReaction === 0,
+		reactions.length === 0
+			? 'no reaction clips in use'
+			: `${reactions.length} reaction segment(s) checked` +
+					(speaking.length ? `; speaker off screen in frames ${speaking.map((r) => `${r.fromFrame}–${r.toFrame - 1}`).join(', ')}` : ''),
 	);
 	const lipsync = LINES.map((l) => ({
 		id: l.id,
@@ -361,8 +382,13 @@ export const editReport = () => {
 		{frame: NOTE.from + 20, what: "Art's note (085)"},
 		{frame: SIGNAL.from + 16, what: 'signal interference on Slender Man'},
 		...shots
-			.filter((s) => s.blurMaxFrame >= 0)
+			.filter((s) => s.blurMaxFrame >= 0 && s.replacedFrames === 0)
 			.map((s) => ({frame: s.blurMaxFrame, what: `softest focus of shot ${s.index} (${s.image})`})),
+		...reactions.flatMap((r) => [
+			{frame: r.fromFrame, what: `reaction clip ${r.id}: first frame`},
+			{frame: Math.round((r.fromFrame + r.toFrame) / 2), what: `reaction clip ${r.id}: middle`},
+			{frame: r.toFrame - 1, what: `reaction clip ${r.id}: last frame`},
+		]),
 		...(nessie ? [{frame: nessie.fromFrame + 40, what: 'Nessie video-call frame'}] : []),
 		{frame: Math.round((SUBSCRIBE.from + SUBSCRIBE.to) / 2), what: 'subscribe request (112)'},
 		...(split ? [{frame: Math.round((split.fromFrame + split.toFrame) / 2), what: 'split screen 146/147 with recording indicator'}] : []),
@@ -384,7 +410,8 @@ export const editReport = () => {
 		checks,
 		lipsync,
 		texts,
-		review,
+		review: review.sort((x, y) => x.frame - y.frame),
+		reactions,
 	};
 };
 

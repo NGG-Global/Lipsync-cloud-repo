@@ -648,9 +648,10 @@ def generate_line(line: dict, out_path: Path | str | None = None, force: bool = 
                       approved=False, fallback=fallback, notes=reason, metrics={})
         return write_status(line, **fields) if record else {"id": lid, **fields}
 
+    if ck not in RIG_CHARACTERS:    # never touch the status record of a line that belongs to another method
+        return {"id": lid, "status": "failed", "method": "jaw-rig", "device": "cpu", "file": None, "frames": None,
+                "quality": "fail", "approved": False, "fallback": None, "notes": f"{ck} is not a jaw-rig character", "metrics": {}}
     try:
-        if ck not in RIG_CHARACTERS:
-            return fail(f"{ck} is not a jaw-rig character")
         if image not in cfg.get("rigs", {}):
             return fail(f"no rig configured for {image}")
         h = rig_hash(cfg, image, lid)

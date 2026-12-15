@@ -8,7 +8,7 @@
     "node": ">=20"
   },
   "scripts": {
-    "prepare": "python3 tools/production/prepare.py",
+    "prepare": "python3 tools/production/prepare.py && python3 tools/production/prepare_silent.py",
     "lipsync:test": ".venv/bin/python tools/production/lipsync_batch.py --test",
     "lipsync": ".venv/bin/python tools/production/lipsync_batch.py",
     "studio": "node scripts/studio.mjs",

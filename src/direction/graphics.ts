@@ -93,6 +93,9 @@ export const NOTE = {
 	image: 'SIL-04_Note',
 	/** the instructor reads it out after clearing his throat (pause 2.89–3.47 s) */
 	from: beat(85, 3.3),
+	/** where the pencil line ends: on the note in the photograph, or on the note being handed over in the reaction clip */
+	stillAnchor: {x: 1338, y: 752},
+	videoAnchor: {x: 1440, y: 846},
 };
 
 // ───────────── 087: Slender Man's signal ─────────────

@@ -34,9 +34,11 @@ import {
 	SubscribePrompt,
 } from './graphics/Titles';
 import {VideoCallFrame} from './graphics/VideoCall';
+import {SilentReactions} from './layers/SilentReactions';
 import {Stage} from './layers/Stage';
 import {EMPTY_SNAPSHOT, LipsyncContext} from './lipsync';
 import type {FilmProps} from './lipsync';
+import {EMPTY_SILENT, SilentContext, silentSegmentAt, useSilent} from './silent';
 import {SplitShot} from './shots/SplitShot';
 import {DURATION_IN_FRAMES, SHOTS, imageFolder, imageKey} from './timeline';
 import type {Shot} from './timeline';
@@ -47,13 +49,17 @@ const NESSIE_FOLDER = '10_Nessie';
 const FIRST_NESSIE_SHOT = SHOTS.findIndex((s) => imageFolder(s.image) === NESSIE_FOLDER);
 
 /** Graphics that belong to the photograph on screen (they move with the camera). */
-const InRoomGraphics: React.FC<{image: string; frame: number}> = ({image, frame}) => {
+const InRoomGraphics: React.FC<{image: string; frame: number; overVideo?: boolean}> = ({
+	image,
+	frame,
+	overVideo = false,
+}) => {
 	const key = imageKey(image);
 	return (
 		<>
 			<ProjectorLayer imageKey={key} frame={frame} />
 			{key === COMMENT.image ? <CommentBubble frame={frame} /> : null}
-			{key === NOTE.image ? <ArtNote frame={frame} /> : null}
+			{key === NOTE.image ? <ArtNote frame={frame} overVideo={overVideo} /> : null}
 		</>
 	);
 };
@@ -61,6 +67,9 @@ const InRoomGraphics: React.FC<{image: string; frame: number}> = ({image, frame}
 const ShotView: React.FC<{shot: Shot; index: number}> = ({shot, index}) => {
 	const local = useCurrentFrame();
 	const frame = shot.fromFrame + local; // absolute composition frame
+	// a reaction clip replaces this picture right now (src/layers/SilentReactions.tsx): the shot
+	// stays mounted underneath as it is, but its in-room graphics move up, above the video
+	const replaced = Boolean(silentSegmentAt(useSilent(), frame));
 
 	if (shot.action === 'split') {
 		return <SplitShot shot={shot} shotIndex={index} frame={frame} />;
@@ -68,7 +77,7 @@ const ShotView: React.FC<{shot: Shot; index: number}> = ({shot, index}) => {
 
 	let body = (
 		<Stage shot={shot} shotIndex={index} frame={frame}>
-			<InRoomGraphics image={shot.image} frame={frame} />
+			{replaced ? null : <InRoomGraphics image={shot.image} frame={frame} />}
 		</Stage>
 	);
 
@@ -106,7 +115,8 @@ const Cue: React.FC<{from: number; to: number; name: string; children: React.Rea
 	</Sequence>
 );
 
-export const Film: React.FC<FilmProps> = ({lipsync}) => (
+export const Film: React.FC<FilmProps> = ({lipsync, silent}) => (
+	<SilentContext.Provider value={silent ?? EMPTY_SILENT}>
 	<LipsyncContext.Provider value={lipsync ?? EMPTY_SNAPSHOT}>
 		<AbsoluteFill style={{backgroundColor: '#000'}}>
 			{/* The only sound in the film. */}
@@ -122,6 +132,11 @@ export const Film: React.FC<FilmProps> = ({lipsync}) => (
 					<ShotView shot={shot} index={i} />
 				</Sequence>
 			))}
+
+			{/* Overrides: reaction clips of the silent characters replace the picture, below all graphics. */}
+			<SilentReactions
+				renderGraphics={(image, frame) => <InRoomGraphics image={image} frame={frame} overVideo />}
+			/>
 
 			<Cue from={POST_CREDITS_FROM} to={DURATION_IN_FRAMES} name="post-credits vignette">
 				<PostCreditsVignette />
@@ -150,4 +165,5 @@ export const Film: React.FC<FilmProps> = ({lipsync}) => (
 			<FinalFade />
 		</AbsoluteFill>
 	</LipsyncContext.Provider>
+	</SilentContext.Provider>
 );

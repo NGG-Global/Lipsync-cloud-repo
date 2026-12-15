@@ -8,6 +8,7 @@ import path from 'node:path';
 import {COMPOSITION_ID, OUT, parseArgs, rel} from './lib/common.mjs';
 import {describeSnapshot, forcedSnapshot, lipsyncSnapshot} from './lib/lipsync-snapshot.mjs';
 import {openProject} from './lib/remotion.mjs';
+import {describeSilent, silentSnapshot} from './lib/silent-snapshot.mjs';
 
 const args = parseArgs();
 const frames = args._.map(Number).filter((n) => Number.isInteger(n) && n >= 0);
@@ -36,7 +37,13 @@ if (args['no-lipsync']) {
 	console.log(describeSnapshot(snap));
 }
 const id = args.comp && args.comp !== true ? args.comp : COMPOSITION_ID;
-const inputProps = id === COMPOSITION_ID ? {lipsync: snap.snapshot} : JSON.parse(args.props ?? '{}');
+const silent = silentSnapshot();
+if (args['no-silent']) {
+	silent.snapshot = {source: 'forced off (--no-silent)', segments: []};
+} else {
+	console.log(describeSilent(silent));
+}
+const inputProps = id === COMPOSITION_ID ? {lipsync: snap.snapshot, silent: silent.snapshot} : JSON.parse(args.props ?? '{}');
 const project = await openProject({inputProps, id, quiet: true});
 try {
 	for (const frame of frames) {

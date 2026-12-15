@@ -7,7 +7,7 @@ import {LipsyncCheck} from './qa/LipsyncCheck';
 import type {LipsyncCheckProps} from './qa/LipsyncCheck';
 import {DURATION_IN_FRAMES, FPS, HEIGHT, WIDTH} from './timeline';
 
-const filmDefaults: FilmProps = {lipsync: null};
+const filmDefaults: FilmProps = {lipsync: null, silent: null};
 const checkDefaults: LipsyncCheckProps = {line: 6, mode: 'difference'};
 
 export const Root: React.FC = () => (

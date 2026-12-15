@@ -4,6 +4,7 @@ import React from 'react';
 import {OffthreadVideo, Sequence, useCurrentFrame} from 'remotion';
 import {clipOpacity, clipSegments, regionMask, useLipsync} from '../lipsync';
 import type {ClipSegment} from '../lipsync';
+import {silentRanges, useSilent} from '../silent';
 import type {Shot} from '../timeline';
 
 const Clip: React.FC<{segment: ClipSegment; style: React.CSSProperties}> = ({segment, style}) => {
@@ -27,12 +28,13 @@ export const LipsyncLayer: React.FC<{shot: Shot; image: string; style: React.CSS
 	style,
 }) => {
 	const snapshot = useLipsync();
-	const segments = clipSegments(shot, image, snapshot);
+	// where a reaction clip replaces the picture, the speaker is not on screen: no lip-sync there
+	const segments = clipSegments(shot, image, snapshot, silentRanges(useSilent()));
 	return (
 		<>
 			{segments.map((s) => (
 				<Sequence
-					key={s.line.id}
+					key={`${s.line.id}-${s.from}`}
 					layout="none"
 					from={s.from - shot.fromFrame}
 					durationInFrames={s.to - s.from}

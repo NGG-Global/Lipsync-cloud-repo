@@ -5,7 +5,7 @@ import {pathToFileURL} from 'node:url';
 import {build} from 'esbuild';
 import {OUT, ROOT} from './common.mjs';
 
-export const loadEditReport = async () => {
+export const loadEditReport = async (silentSnapshot) => {
 	const outfile = path.join(OUT, '.cache', 'edit-report.mjs');
 	await build({
 		entryPoints: [path.join(ROOT, 'src', 'qa', 'edit-report.ts')],
@@ -17,5 +17,5 @@ export const loadEditReport = async () => {
 		logLevel: 'silent',
 	});
 	const mod = await import(`${pathToFileURL(outfile).href}?t=${Date.now()}`);
-	return mod.editReport();
+	return mod.editReport(silentSnapshot);
 };

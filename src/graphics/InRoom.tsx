@@ -135,13 +135,15 @@ const bubblePath = (w: number, h: number): string => {
  * 085: "שניכם חופרים" next to the note in Art's hand: a paper card in handwriting, tied to the
  * note with a pencil line, shown when the instructor reads it out.
  */
-export const ArtNote: React.FC<{frame: number}> = ({frame}) => {
+export const ArtNote: React.FC<{frame: number; overVideo?: boolean}> = ({frame, overVideo = false}) => {
 	if (frame < NOTE.from) {
 		return null;
 	}
 	const s = pop(frame, NOTE.from, 8);
 	const draw = interpolate(frame, [NOTE.from + 2, NOTE.from + 10], [0, 1], clamp);
-	const lineLength = 330;
+	// over the reaction clip the note is being handed across the table: the line ends on it there
+	const end = overVideo ? NOTE.videoAnchor : NOTE.stillAnchor;
+	const lineLength = 520;
 	return (
 		<>
 			<svg
@@ -152,7 +154,7 @@ export const ArtNote: React.FC<{frame: number}> = ({frame}) => {
 			>
 				{/* from the card down to the note in his hand */}
 				<path
-					d="M 1500 520 C 1490 610, 1440 690, 1338 752"
+					d={`M 1500 520 C 1490 ${520 + (end.y - 520) * 0.4}, ${end.x + 100} ${end.y - 60}, ${end.x} ${end.y}`}
 					fill="none"
 					stroke="#FCFAF3"
 					strokeWidth={6}
@@ -162,8 +164,8 @@ export const ArtNote: React.FC<{frame: number}> = ({frame}) => {
 					style={{filter: 'drop-shadow(0 2px 3px rgba(0,0,0,0.55))'}}
 				/>
 				<circle
-					cx={1338}
-					cy={752}
+					cx={end.x}
+					cy={end.y}
 					r={9 * draw}
 					fill="#FCFAF3"
 					style={{filter: 'drop-shadow(0 2px 3px rgba(0,0,0,0.55))'}}

@@ -12,6 +12,8 @@ import {createContext, useContext} from 'react';
 import type React from 'react';
 import type {CalculateMetadataFunction} from 'remotion';
 import {staticFile} from 'remotion';
+import {resolveSilentInBrowser} from './silent';
+import type {SilentSnapshot} from './silent';
 import {FRAME_MS, LINES} from './timeline';
 import type {Line, Shot} from './timeline';
 
@@ -82,6 +84,8 @@ export type LipsyncSnapshot = {
 export type FilmProps = {
 	/** null = not provided: resolve from public/lipsync/manifest.json at start-up. */
 	lipsync: LipsyncSnapshot | null;
+	/** Reaction clips of the silent characters (src/silent.ts); null = resolve from public/silent-cache/manifest.json. */
+	silent: SilentSnapshot | null;
 };
 
 export const EMPTY_SNAPSHOT: LipsyncSnapshot = {source: 'none', clips: {}};
@@ -145,10 +149,14 @@ export const calculateFilmMetadata: CalculateMetadataFunction<FilmProps> = async
 	props,
 	abortSignal,
 }) => {
-	if (props.lipsync) {
+	if (props.lipsync && props.silent) {
 		return {props};
 	}
-	return {props: {...props, lipsync: await resolveInBrowser(abortSignal)}};
+	const [lipsync, silent] = await Promise.all([
+		props.lipsync ?? resolveInBrowser(abortSignal),
+		props.silent ?? resolveSilentInBrowser(abortSignal),
+	]);
+	return {props: {...props, lipsync, silent}};
 };
 
 export const LipsyncContext = createContext<LipsyncSnapshot>(EMPTY_SNAPSHOT);
@@ -177,6 +185,8 @@ export const clipSegments = (
 	shot: Shot,
 	image: string,
 	snapshot: LipsyncSnapshot,
+	/** Frame ranges in which the picture is replaced by a reaction clip: no lip-sync there. */
+	blocked: Array<[number, number]> = [],
 ): ClipSegment[] => {
 	const out: ClipSegment[] = [];
 	for (const l of LINES) {
@@ -191,12 +201,29 @@ export const clipSegments = (
 		const offset = Math.round(-l.inMs / FRAME_MS);
 		const from = Math.max(shot.fromFrame, -offset);
 		const to = Math.min(shot.toFrame, -offset + clip.frames);
-		if (to > from) {
+		// cut the visible range around the blocked ranges; the clip's own clock is not affected
+		let pieces: Array<[number, number]> = to > from ? [[from, to]] : [];
+		for (const [b0, b1] of blocked) {
+			pieces = pieces.flatMap(([a0, a1]): Array<[number, number]> => {
+				if (b1 <= a0 || b0 >= a1) {
+					return [[a0, a1]];
+				}
+				const kept: Array<[number, number]> = [];
+				if (b0 > a0) {
+					kept.push([a0, b0]);
+				}
+				if (b1 < a1) {
+					kept.push([b1, a1]);
+				}
+				return kept;
+			});
+		}
+		for (const [a0, a1] of pieces) {
 			out.push({
 				line: l,
 				src: staticFile(`lipsync/${id}.mp4`),
-				from,
-				to,
+				from: a0,
+				to: a1,
 				offset,
 				frames: clip.frames,
 				region: clip.region,

@@ -34,7 +34,7 @@ import {
 	writeFileAtomic,
 } from './lib/common.mjs';
 import {CHUNKS, DEFAULT_CHUNK_FRAMES, chunkIsUpToDate, pad, renderPlan, sidecarOf} from './lib/chunks.mjs';
-import {describeSnapshot, lipsyncSnapshot} from './lib/lipsync-snapshot.mjs';
+import {filmProps} from './lib/film-props.mjs';
 import {DEFAULT_CONCURRENCY, MAX_SAFE_CONCURRENCY, openProject} from './lib/remotion.mjs';
 import {ensureSrt} from './lib/srt.mjs';
 
@@ -68,12 +68,12 @@ const srt = ensureSrt(timeline);
 console.log(`subtitles: ${rel(srt.file)} (${srt.cues} cues)`);
 
 // ── what the picture depends on ────────────────────────────────────────────────────────────
-const snap = lipsyncSnapshot(timeline);
-console.log(describeSnapshot(snap));
-writeFileAtomic(path.join(OUT, '.cache', 'lipsync-snapshot.json'), JSON.stringify(snap.snapshot, null, 1));
+const film = filmProps(timeline);
+const snap = film.lip;
+writeFileAtomic(path.join(OUT, '.cache', 'film-props.json'), JSON.stringify(film.props, null, 1));
 
 // chunk plan on a fixed grid, so partial and full renders share chunk files
-const plan = renderPlan({timeline, snapshot: snap.snapshot, from, to, chunkSize});
+const plan = renderPlan({timeline, snapshot: snap.snapshot, silent: film.silent.snapshot, from, to, chunkSize});
 const {chunks} = plan;
 const isUpToDate = (c) => !args.force && chunkIsUpToDate(c);
 
@@ -85,7 +85,7 @@ console.log(
 );
 
 if (todo.length > 0) {
-	const project = await openProject({inputProps: {lipsync: snap.snapshot}});
+	const project = await openProject({inputProps: film.props});
 	const started = Date.now();
 	let framesDone = 0;
 	const framesTodo = todo.reduce((n, c) => n + c.to - c.from, 0);
@@ -159,6 +159,7 @@ writeFileAtomic(
 			stamp: fileStamp(output),
 			lipsyncSource: snap.snapshot.source,
 			lipsyncClips: Object.keys(snap.snapshot.clips),
+			silentSegments: film.silent.snapshot.segments.map((x) => x.id),
 		},
 		null,
 		1,

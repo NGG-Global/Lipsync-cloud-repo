@@ -34,6 +34,23 @@ fine texture, and for Bigfoot a chroma lock.
 
 Generation speed in the tests was 0.69–1.05 s per frame on CPU (bf16).
 
+### Close-up images
+
+MuseTalk generates the face at 256 × 256 px. On three images the face is about 1.5–1.6 times larger than that
+(Bigfoot `BIG-02_Closeup`, Krueger `KRU-03_Smirk`, instructor `SCP-04_Deadpan`), and the first production clips
+showed a mouth area visibly softer than the sharp skin, fur or burn texture around it. This was found when the clips
+were reviewed inside the edit at full resolution, not in the Phase 4 tests, which used smaller faces for Krueger and
+the instructor.
+
+| Image | Change (`config/lipsync_faces.json` → `images`) | Result after regeneration |
+|---|---|---|
+| `BIG-02_Closeup` | Narrower mouth mask (`wx` 0.65), texture restoration tolerance 18 / 40 | Beard kept around the lips; the dark patch that appeared on the cheek fur is gone. |
+| `KRU-03_Smirk` | Texture restoration tolerance 22 / 45 | Burn texture kept on the chin and lips. Scar lines of the still remain fixed over the moving lips, which is visible on close inspection. |
+| `SCP-04_Deadpan` | Texture restoration tolerance 18 / 40 | Stubble and skin detail kept around the mouth. |
+
+Four clips already generated for these images (088, 089, 149, 166) were regenerated; no other clip was affected.
+The remaining softness of the lips themselves on these close-ups is a limit of the 256 px generator.
+
 ## 2. Jaw-rig characters
 
 Freddy Fazbear, Squidward and Nessie have no human face for MuseTalk to work on, and Laughing Jack failed the

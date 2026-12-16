@@ -139,7 +139,8 @@ def holds():
             if gen[i]:
                 continue
             crop = fr[max(0, y1):y2, max(0, x1):x2].astype(np.int16)
-            back = fr[20:220, 20:320].astype(np.int16)        # a patch of background, never touched by the model
+            bx1, by1, bx2, by2 = st["bbox"]                    # control: the upper face (eyes, forehead) has the
+            back = fr[max(0, by1 - (by2 - by1) // 4):by1 + (by2 - by1) // 3, bx1:bx2].astype(np.int16)  # same skin texture and is never touched by the model
             if ref is None:
                 ref, ref_bg = crop, back
                 continue
@@ -147,11 +148,11 @@ def holds():
             bg.append(float(np.abs(back - ref_bg).mean()))
         m, b = (max(diffs), max(bg)) if diffs else (0.0, 0.0)
         worst.append((m - b, m, b, reel))
-        print(f"{reel:8s} hold frames {int((~gen).sum()):4d}  largest change, lower face {m:.3f} / background {b:.3f} levels")
+        print(f"{reel:8s} hold frames {int((~gen).sum()):4d}  largest change, lower face {m:.3f} / upper face {b:.3f} levels")
     if worst:
         w = max(worst)
-        print(f"reels checked {len(worst)}; largest excess of the lower face over the background on a hold frame: "
-              f"{w[0]:+.3f} levels ({w[3]}). The background figure is the encoder's own frame-to-frame noise.")
+        print(f"reels checked {len(worst)}; largest excess of the lower face over the upper face on a hold frame: "
+              f"{w[0]:+.3f} levels ({w[3]}). The upper face is never changed, so its figure is the encoder's own noise.")
 
 
 def sync():

@@ -14,8 +14,9 @@ shots=rows('shots'); jobs={j['reel']:j for j in rows('jobs')};seg={j['shot']:j f
 w=args.width;h=w*9//16
 wd=Path('work/test' if args.test_stills else 'work/conform');wd.mkdir(parents=True,exist_ok=True)
 # --local-reels: one colour pipeline. The JPEGs are full-range BT.601, the local reels limited-range BT.709.
-JPG=f'scale={w}:{h}:flags=lanczos:in_color_matrix=bt601:in_range=full:out_color_matrix=bt709:out_range=tv,setsar=1,format=yuv420p'
-REEL=f'scale={w}:{h}:flags=lanczos:in_color_matrix=bt709:in_range=tv:out_color_matrix=bt709:out_range=tv,setsar=1,format=yuv420p'
+# zscale converts exactly; the scale filter's matrix conversion came out about 1.5 levels dark against the reels.
+JPG=f'zscale=w={w}:h={h}:filter=lanczos:matrixin=470bg:rangein=full:matrix=709:range=limited,setsar=1,format=yuv420p'
+REEL=f'zscale=w={w}:h={h}:filter=lanczos:matrixin=709:rangein=limited:matrix=709:range=limited,setsar=1,format=yuv420p'
 TAGS=['-colorspace','bt709','-color_primaries','bt709','-color_trc','bt709','-color_range','tv'] if args.local_reels else []
 def run(*cmd):sp.run(['ffmpeg','-nostdin','-v','error','-y','-filter_threads','1','-filter_complex_threads','1',*map(str,cmd)],check=True)
 def count(p):

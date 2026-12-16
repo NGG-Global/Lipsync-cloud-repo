@@ -169,3 +169,36 @@ def has_audio(path: Path) -> bool:
     r = subprocess.run(["ffprobe", "-v", "error", "-select_streams", "a", "-show_entries",
                         "stream=index", "-of", "csv=p=0", str(path)], capture_output=True, text=True)
     return bool(r.stdout.strip())
+
+
+# ---------- automatic quality gate for MuseTalk clips ----------
+GATE_VERSION = 2
+GATE_NOTES = ("mouth region does not move", "little mouth movement, and it does not follow the voice",
+              "mouth region barely moves", "mouth movement weakly related to speech energy", "low landmark confidence")
+
+
+def musetalk_gate(metrics: dict, frames: int) -> tuple[str, list]:
+    """pass / review / fail from the stored measurements of a clip, so the verdict can be re-derived later.
+
+    motion    mean frame-to-frame change inside the composited mouth region (8-bit levels)
+    syncCorr  correlation between the region's departure from the still and the line's loudness envelope
+    Version 1 failed every clip with motion below 0.12. Short, quiet lines ("כן.") fell just under it although the
+    mouth visibly follows the voice, so low motion now fails only when it is also unrelated to the voice.
+    """
+    motion = float(metrics.get("motion") or 0.0)
+    corr = float(metrics.get("syncCorr") or 0.0)
+    q, notes = "pass", []
+    if motion < 0.05:
+        q = "fail"
+        notes.append(GATE_NOTES[0])
+    elif motion < 0.12 and corr < 0.20:
+        q = "fail"
+        notes.append(GATE_NOTES[1])
+    elif frames > 25 and corr < 0.10:
+        q = "review"
+        notes.append(GATE_NOTES[3])
+    score = metrics.get("landmarkScore")
+    if score is not None and score < 0.45 and metrics.get("bboxSource") == "landmarks":
+        q = "review" if q == "pass" else q
+        notes.append(GATE_NOTES[4])
+    return q, notes

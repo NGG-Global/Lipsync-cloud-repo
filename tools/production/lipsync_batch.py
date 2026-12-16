@@ -28,7 +28,7 @@ warnings.filterwarnings("ignore")
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
 from common import (CHARACTERS, DEFAULT_METHOD, FPS, OUT, ROOT, ClipWriter, char_key, clip_path,  # noqa: E402
-                    has_audio, line_frames, load_timeline, nnn, probe_frames, read_status, wav_path,
+                    has_audio, line_frames, load_timeline, musetalk_gate, nnn, probe_frames, read_status, wav_path,
                     write_status)
 
 MUSETALK = ROOT / "MuseTalk"
@@ -392,15 +392,7 @@ def assess(m: dict, wav: Path) -> tuple[str, list]:
         corr = float(np.corrcoef(dev, sm)[0, 1])
     m["syncCorr"] = round(corr, 3)
     m["deviation"] = round(float(dev.mean()), 3)
-    q = "pass"
-    if m["motion"] < 0.12:
-        q, _ = "fail", notes.append("mouth region barely moves")
-    elif len(dev) > 25 and corr < 0.10:
-        q, _ = "review", notes.append("mouth movement weakly related to speech energy")
-    if m.get("landmarkScore") is not None and m["landmarkScore"] < 0.45 and m["bboxSource"] == "landmarks":
-        q = "review" if q == "pass" else q
-        notes.append("low landmark confidence")
-    return q, notes
+    return musetalk_gate(m, len(dev))
 
 
 def up_to_date(line: dict, c: dict) -> bool:

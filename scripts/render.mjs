@@ -14,6 +14,8 @@
 //   --concurrency N     browser tabs rendering in parallel (default 1; 2 is the most a 4-core /
 //                       15 GB machine should use while lip-sync generation is running)
 //   --chunk N           frames per chunk (default 250 = 10 s)
+//   --height 720        output 1280x720 instead of 1920x1080 (the composition stays 1920x1080 and is
+//                       scaled by the renderer). 720p chunks are cached separately in out/chunks/720p
 //   --force             re-render chunks even if they are up to date
 //   --no-mux            stop after the chunks
 //   --ready-only        render only the chunks whose dialogue lines all have a lip-sync result in the
@@ -37,7 +39,7 @@ import {
 	rel,
 	writeFileAtomic,
 } from './lib/common.mjs';
-import {CHUNKS, DEFAULT_CHUNK_FRAMES, chunkIsUpToDate, pad, renderPlan, sidecarOf} from './lib/chunks.mjs';
+import {DEFAULT_CHUNK_FRAMES, FULL_HEIGHT, HEIGHTS, chunkDir, chunkIsUpToDate, pad, renderPlan, sidecarOf} from './lib/chunks.mjs';
 import {filmProps} from './lib/film-props.mjs';
 import {DEFAULT_CONCURRENCY, MAX_SAFE_CONCURRENCY, openProject} from './lib/remotion.mjs';
 import {ensureSrt} from './lib/srt.mjs';
@@ -49,6 +51,13 @@ const from = intArg(args.from, 0, 'from');
 const to = intArg(args.to, total, 'to');
 const concurrency = intArg(args.concurrency, DEFAULT_CONCURRENCY, 'concurrency');
 const chunkSize = intArg(args.chunk, DEFAULT_CHUNK_FRAMES, 'chunk');
+const height = intArg(args.height, FULL_HEIGHT, 'height');
+if (!HEIGHTS.includes(height)) {
+	console.error(`--height must be one of ${HEIGHTS.join(', ')}`);
+	process.exit(2);
+}
+const scale = height / FULL_HEIGHT;
+const CHUNKS = chunkDir(height);
 if (from < 0 || to > total || from >= to) {
 	console.error(`--from/--to must satisfy 0 <= from < to <= ${total}`);
 	process.exit(2);
@@ -77,7 +86,7 @@ const snap = film.lip;
 writeFileAtomic(path.join(OUT, '.cache', 'film-props.json'), JSON.stringify(film.props, null, 1));
 
 // chunk plan on a fixed grid, so partial and full renders share chunk files
-const plan = renderPlan({timeline, snapshot: snap.snapshot, silent: film.silent.snapshot, from, to, chunkSize});
+const plan = renderPlan({timeline, snapshot: snap.snapshot, silent: film.silent.snapshot, from, to, chunkSize, height});
 const {chunks} = plan;
 const isUpToDate = (c) => !args.force && chunkIsUpToDate(c);
 
@@ -102,7 +111,7 @@ if (readyOnly) {
 	console.log(`--ready-only: ${waiting} chunk${waiting === 1 ? '' : 's'} still wait${waiting === 1 ? 's' : ''} for lip-sync`);
 }
 console.log(
-	`frames ${from}–${to - 1} (${to - from} frames) in ${chunks.length} chunk${chunks.length === 1 ? '' : 's'}: ` +
+	`frames ${from}–${to - 1} (${to - from} frames) at ${Math.round((1920 * height) / FULL_HEIGHT)}x${height} in ${chunks.length} chunk${chunks.length === 1 ? '' : 's'}: ` +
 		`${chunks.length - todo.length} up to date, ${todo.length} to render (concurrency ${concurrency})`,
 );
 
@@ -115,11 +124,11 @@ if (todo.length > 0) {
 		for (const [i, c] of todo.entries()) {
 			const part = c.file.replace(/\.mp4$/, '.part.mp4');
 			const t0 = Date.now();
-			await project.renderRange({from: c.from, to: c.to, output: part, concurrency});
+			await project.renderRange({from: c.from, to: c.to, output: part, concurrency, scale});
 			const probe = probeVideo(part);
-			if (!probe || probe.frames !== c.to - c.from) {
+			if (!probe || probe.frames !== c.to - c.from || probe.height !== height) {
 				throw new Error(
-					`${rel(part)} has ${probe ? probe.frames : 'no'} frames, expected ${c.to - c.from}`,
+					`${rel(part)} has ${probe ? `${probe.frames} frames at ${probe.width}x${probe.height}` : 'no frames'}, expected ${c.to - c.from} at height ${height}`,
 				);
 			}
 			fs.renameSync(part, c.file);
@@ -177,6 +186,7 @@ writeFileAtomic(
 			to,
 			frames: final.frames,
 			chunkFrames: chunkSize,
+			height,
 			planKey: plan.key,
 			stamp: fileStamp(output),
 			lipsyncSource: snap.snapshot.source,

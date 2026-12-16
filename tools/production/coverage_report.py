@@ -17,19 +17,50 @@ from collections import Counter
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from common import (FPS, LIPSYNC, OUT, ROOT, char_key, clip_path, has_audio, line_frames,  # noqa: E402
-                    load_timeline, nnn, probe_frames, read_status)
+from common import (FPS, GATE_NOTES, LIPSYNC, OUT, ROOT, char_key, clip_path, has_audio, line_frames,  # noqa: E402
+                    load_timeline, musetalk_gate, nnn, probe_frames, read_status, write_status)
 
 
 def tc(ms: int) -> str:
     return f"{ms // 60000:02d}:{ms % 60000 / 1000:06.3f}"
 
 
+def image_approved(cfg: dict, image: str) -> bool:
+    """The 'approved' switch of config/lipsync_faces.json (images > characters > defaults; default True)."""
+    v = True
+    for scope in (cfg.get("defaults", {}), cfg.get("characters", {}).get(char_key(image), {}),
+                  cfg.get("images", {}).get(image, {})):
+        v = scope.get("approved", v)
+    return bool(v)
+
+
+def regate(l: dict, st: dict, cfg: dict) -> dict:
+    """Re-derive the automatic verdict of a MuseTalk clip from its stored measurements (no regeneration).
+
+    Keeps status records in step with the current gate definition in common.py. Jaw-rig records are judged by
+    their own generator and are left alone.
+    """
+    if st.get("status") != "ok" or st.get("method") != "musetalk-v1.5" or not st.get("metrics"):
+        return st
+    q, gate_notes = musetalk_gate(st["metrics"], int(st.get("frames") or 0))
+    approved = q != "fail" and image_approved(cfg, l["image"])
+    if q == st.get("quality") and approved == bool(st.get("approved")):
+        return st
+    kept = [n for n in (st.get("notes") or "").split("; ") if n and n not in GATE_NOTES]
+    fields = {k: v for k, v in st.items() if k not in ("id", "speaker", "character", "image", "inMs", "outMs",
+                                                       "expectedFrames")}
+    fields.update(quality=q, approved=approved, notes="; ".join(gate_notes + kept))
+    write_status(l, **fields)
+    return read_status(l["id"]) or st
+
+
 def main(argv=None):
     t = load_timeline()
+    faces_cfg = ROOT / "config" / "lipsync_faces.json"
+    cfg = json.loads(faces_cfg.read_text(encoding="utf-8")) if faces_cfg.is_file() else {}
     records, rows = {}, []
     for l in t["lines"]:
-        st = read_status(l["id"]) or {}
+        st = regate(l, read_status(l["id"]) or {}, cfg)
         clip = clip_path(l["id"])
         rec = {"id": l["id"], "speaker": l["speaker"], "character": char_key(l["image"]), "image": l["image"],
                "inMs": l["inMs"], "outMs": l["outMs"], "expectedFrames": line_frames(l),

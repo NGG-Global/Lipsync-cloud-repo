@@ -95,10 +95,11 @@ export const openProject = async ({inputProps, quiet = false, id = COMPOSITION_I
 		composition,
 		serveUrl,
 		/** Render frames [from, to) to an MP4. `withAudio` uses the composition's own audio track. */
-		renderRange: ({from, to, output, concurrency, withAudio = false, onProgress}) =>
+		renderRange: ({from, to, output, concurrency, withAudio = false, onProgress, scale = 1}) =>
 			renderMedia({
 				...base,
 				...ENCODE,
+				scale, // output size = composition size x scale (2/3 gives 1280x720)
 				composition,
 				outputLocation: output,
 				frameRange: [from, to - 1],

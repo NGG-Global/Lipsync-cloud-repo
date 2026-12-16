@@ -665,7 +665,7 @@ section('8. Rendered video', 'Container, streams, full decode, black frames and 
 			fail('MP4 is readable', `${rel(video)} cannot be opened by ffprobe`);
 		} else {
 			const v = full.streams.find((s) => s.codec_type === 'video');
-			expect(p.codec === 'h264' && p.pixFmt === 'yuv420p' && p.width === 1920 && p.height === 1080, 'Video is H.264, yuv420p, 1920x1080', `${p.codec}, ${p.pixFmt}, ${p.width}x${p.height}, sample aspect ${v.sample_aspect_ratio ?? '1:1'}, colour ${v.color_space ?? 'untagged'}`);
+			expect(p.codec === 'h264' && p.pixFmt === 'yuv420p' && ((p.width === 1920 && p.height === 1080) || (p.width === 1280 && p.height === 720)), 'Video is H.264, yuv420p, 1920x1080 or 1280x720', `${p.codec}, ${p.pixFmt}, ${p.width}x${p.height}, sample aspect ${v.sample_aspect_ratio ?? '1:1'}, colour ${v.color_space ?? 'untagged'}`);
 			expect(Math.abs(p.fps - FPS) < 1e-6 && v.avg_frame_rate === v.r_frame_rate, '25 fps, constant', `r_frame_rate ${v.r_frame_rate}, avg_frame_rate ${v.avg_frame_rate}`);
 			expect(p.frames === wantFrames, 'Frame count', `${p.frames} frames`, `${p.frames} frames, expected ${wantFrames}`);
 			expect(Math.abs(p.duration - wantSeconds) <= 0.04, 'Duration is within one frame', `${p.duration.toFixed(3)} s (expected ${wantSeconds.toFixed(3)} s)`);
@@ -680,7 +680,7 @@ section('8. Rendered video', 'Container, streams, full decode, black frames and 
 			// is the file still what the current edit and lip-sync state would produce?
 			try {
 				const side = JSON.parse(fs.readFileSync(sidecarOf(video), 'utf8'));
-				const plan = renderPlan({timeline, snapshot: snap.snapshot, silent: silent.snapshot, from, to, chunkSize: side.chunkFrames ?? DEFAULT_CHUNK_FRAMES});
+				const plan = renderPlan({timeline, snapshot: snap.snapshot, silent: silent.snapshot, from, to, chunkSize: side.chunkFrames ?? DEFAULT_CHUNK_FRAMES, height: side.height ?? 1080});
 				if (side.planKey === plan.key) {
 					pass('The MP4 matches the current edit, lip-sync clips and reaction clips', `rendered ${side.renderedAt} with ${side.lipsyncClips.length} lip-sync clip(s) and ${(side.silentSegments ?? []).length} reaction segment(s)`);
 				} else {

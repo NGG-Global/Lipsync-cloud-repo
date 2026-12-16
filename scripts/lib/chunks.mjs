@@ -51,19 +51,25 @@ const silentKey = (silent, a, b) =>
 		.map((s) => `${s.id}:${s.fromFrame}-${s.toFrame}:${s.motionFrames}@${s.v}`)
 		.join(',');
 
-export const renderPlan = ({timeline, snapshot, silent = null, from, to, chunkSize = DEFAULT_CHUNK_FRAMES}) => {
+export const FULL_HEIGHT = 1080;
+export const HEIGHTS = [1080, 720];
+/** Chunks of a smaller output size live in their own folder and never mix with the 1080p ones. */
+export const chunkDir = (height = FULL_HEIGHT) => (height === FULL_HEIGHT ? CHUNKS : path.join(CHUNKS, `${height}p`));
+
+export const renderPlan = ({timeline, snapshot, silent = null, from, to, chunkSize = DEFAULT_CHUNK_FRAMES, height = FULL_HEIGHT}) => {
 	const source = sourceHash();
+	const dir = chunkDir(height);
 	const chunks = [];
 	for (let a = Math.floor(from / chunkSize) * chunkSize; a < to; a += chunkSize) {
 		const start = Math.max(a, from);
 		const end = Math.min(a + chunkSize, to);
-		const file = path.join(CHUNKS, `chunk_${pad(start)}-${pad(end)}.mp4`);
+		const file = path.join(dir, `chunk_${pad(start)}-${pad(end)}.mp4`);
 		chunks.push({
 			from: start,
 			to: end,
 			file,
 			meta: file.replace(/\.mp4$/, '.json'),
-			key: sha1([source, start, end, lipsyncKey(timeline, snapshot, start, end), silentKey(silent, start, end)].join('|')),
+			key: sha1([source, start, end, lipsyncKey(timeline, snapshot, start, end), silentKey(silent, start, end), ...(height === FULL_HEIGHT ? [] : [`h${height}`])].join('|')),
 		});
 	}
 	return {chunks, key: sha1(chunks.map((c) => c.key).join(','))};

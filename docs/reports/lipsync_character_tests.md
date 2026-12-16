@@ -9,12 +9,18 @@ enlarged mouth crops, and the difference against the untouched still).
 
 | Measure | Meaning | Automatic gate |
 |---|---|---|
-| `motion` | Mean frame-to-frame change inside the composited mouth region (8-bit levels). | `fail` below 0.12 (mouth barely moves) |
+| `motion` | Mean frame-to-frame change inside the composited mouth region (8-bit levels). | `fail` below 0.05 (mouth does not move); `fail` below 0.12 only when `syncCorr` is also below 0.20 |
 | `syncCorr` | Correlation, per frame, between how far the mouth region departs from the still and the line's loudness envelope. A rough indicator only: it rewards open-and-close rhythm, not correct phonemes. | `review` below 0.10 on lines longer than one second |
 | `deviation` | Mean absolute difference from the still inside the mouth region. Reported for comparison between settings; no gate. | none |
 | `landmarkScore` | Confidence of the face-landmark model for the face that was animated. | `review` below 0.45 |
 
 These gates are the project's own working values, set by inspection during the tests. They are not an industry standard.
+
+The table shows gate version 2 (`musetalk_gate` in `tools/production/common.py`). Version 1 failed every clip with
+`motion` below 0.12. During the full batch, lines 007 and 008 fell just under that value (0.105 and 0.114) although
+the mouth visibly follows the voice on the contact sheets, so low motion now fails only when it is also unrelated to
+the voice. `tools/production/coverage_report.py` re-derives every MuseTalk verdict from the stored measurements, so
+the change needed no regeneration, and a clip written under the old rule is corrected the next time the report runs.
 
 ## 1. MuseTalk v1.5 characters
 

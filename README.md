@@ -36,7 +36,7 @@ npm run validate        # בקרת איכות → out/QA.md
 |---|---|
 | `npm run lipsync` | `-- --lines 6,19` שורות מסוימות, `-- --characters scp,kramer`, `-- --force` יצירה מחדש, `-- --max-minutes 110` עצירה מסודרת אחרי פרק זמן |
 | `npm run preview` | `-- --only 019,166` טווחים מסוימים, `-- --silent` החיתוכים סביב קטעי התגובה השקטים |
-| `npm run render` | `-- --from A --to B` טווח פריימים חלקי (נשמר בקובץ נפרד), `-- --concurrency N`, `-- --force` |
+| `npm run render` | `-- --height 720` פלט ‎1280×720 במקום ‎1920×1080 (הקומפוזיציה נשארת ‎1920×1080 והרנדרר מקטין אותה; המקטעים נשמרים בנפרד ב-`out/chunks/720p`), `-- --from A --to B` טווח פריימים חלקי (נשמר בקובץ נפרד), `-- --concurrency N`, `-- --ready-only` רק מקטעים שכל שורות הדיאלוג שלהם כבר קיבלו תוצאת ליפסינק, ללא חיבור סופי, `-- --force` |
 | `npm run validate` | `-- --strict` כשל גם על קליפ ליפסינק חסר או על היעדר MP4 סופי, `-- --stills` פריימים לבדיקה, `-- --video FILE` בדיקת רנדר חלקי |
 | `npm run srt` | כתוביות בלבד → `out/Laila_Lavan_1000.srt` |
 | `npm run still -- 578 4000` | פריימים בודדים לבדיקה → `out/stills/` |

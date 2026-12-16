@@ -125,6 +125,6 @@ The stills of lines 046 and 119 show an open mouth. `syncCorr` measures departur
 a closing mouth counts as movement away from the still and the figure is biased downwards. The offset check does not
 depend on the pose of the still, which is why it was added for these lines.
 
-Two container restarts interrupted the batch. Generation resumed from the status records each time; no clip was
-generated twice because of them. Four clips (088, 089, 149, 166) were regenerated on purpose after the close-up tuning
-described in section 1.
+Two container restarts interrupted the batch. Generation resumed from the status records each time: completed clips
+were kept, and only the line that was in progress at the moment of each restart was started again. Four clips (088,
+089, 149, 166) were regenerated on purpose after the close-up tuning described in section 1.

@@ -21,3 +21,11 @@ public/lipsync/
 src/generated/
 *.part.mp4
 public/silent-cache/
+
+# SCP-4975 package: media and generated files stay out of git (see SCP4975/docs/PIPELINE.md)
+SCP4975/assets/
+SCP4975/sfx/
+SCP4975/audio/
+SCP4975/drive/
+SCP4975/review/
+SCP4975/docs/contacts.jpg

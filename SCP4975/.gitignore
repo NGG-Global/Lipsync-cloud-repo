@@ -1,0 +1,5 @@
+work/
+renders/
+output/
+__pycache__/
+*.pyc

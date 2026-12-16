@@ -1,0 +1,8 @@
+{
+  "_comment": "Face settings for tools/muse_local.py. 'defaults' apply to every portrait, 'assets' override per portrait code (CR1, GB2, ...). Keys are those of tools/production/lipsync_batch.py.",
+  "defaults": {
+    "detail_lo": 18,
+    "detail_range": 40
+  },
+  "assets": {}
+}

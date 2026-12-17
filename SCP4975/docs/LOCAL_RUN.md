@@ -13,7 +13,7 @@ Run from `SCP4975/`, with the repository's environment (`../.venv`, created by `
 ../.venv/bin/python tools/muse_local.py --survey                   # face boxes and masks -> work/survey/sheet.jpg
 ../.venv/bin/python tools/muse_local.py --pilot                    # CR1_01, CB1_01, CN0_01, GR3_01
 ../.venv/bin/python tools/review.py sheet S001 S004 S008 S226      # review sheets -> work/review/
-../.venv/bin/python tools/muse_local.py --max-minutes 100          # all remaining reels; run again to continue
+GLIBC_TUNABLES=glibc.malloc.hugetlb=1 ../.venv/bin/python tools/muse_local.py --max-minutes 100   # all remaining reels; run again to continue
 ../.venv/bin/python tools/review.py holds                          # listening holds are still the still
 ../.venv/bin/python tools/review.py sync                           # measurements per reel
 ../.venv/bin/python tools/finish.py --width 1280 --workers 2 --local-reels
@@ -23,6 +23,17 @@ ffmpeg -v error -i output/SCP-4975.mp4 -f null -
 ```
 
 For 1080p use `--width 1920` in both commands (the stills are 1344x756, so this enlarges them).
+
+## Speed on a CPU
+
+Start the reel run with `GLIBC_TUNABLES=glibc.malloc.hugetlb=1`. Without it the process spent about 0.87 of the
+four cores in the kernel, serving roughly 600,000 page faults per second for short-lived frame and tensor buffers.
+With the setting glibc asks for 2 MB pages (the kernel's transparent huge pages are in `madvise` mode here) and the
+same measurement shows about 15,000 faults per second and 0.37 core of system time.
+
+Measured on this run (4 cores, no GPU): 0.56–0.58 s per generated frame before, 0.45 s on the first full reel after.
+The setting changes memory handling only; a benchmark of the same operations returned identical values with and
+without it. Two instances cannot run side by side: one instance holds about 7 GB of the 15 GB.
 
 ## What was added or changed
 

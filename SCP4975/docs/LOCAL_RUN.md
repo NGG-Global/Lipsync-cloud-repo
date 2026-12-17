@@ -16,8 +16,9 @@ Run from `SCP4975/`, with the repository's environment (`../.venv`, created by `
 GLIBC_TUNABLES=glibc.malloc.hugetlb=1 ../.venv/bin/python tools/muse_local.py --max-minutes 100   # all remaining reels; run again to continue
 ../.venv/bin/python tools/review.py holds                          # listening holds are still the still
 ../.venv/bin/python tools/review.py sync                           # measurements per reel
-../.venv/bin/python tools/finish.py --width 1280 --workers 2 --local-reels
+../.venv/bin/python tools/finish.py --width 1280 --workers 4 --local-reels   # about 90 s on four cores
 ../.venv/bin/python tools/check.py --final --width 1280
+../.venv/bin/python tools/verify_film.py                           # frame-exact conform, audio position, black ending
 cp subtitles/he.srt output/he.srt
 ffmpeg -v error -i output/SCP-4975.mp4 -f null -
 ```
@@ -41,6 +42,8 @@ without it. Two instances cannot run side by side: one instance holds about 7 GB
 |---|---|---|
 | `tools/muse_local.py` | new | Renders `renders/v15/<reel>.mp4` with the repository engine (`../tools/production/lipsync_batch.py`). Same inputs and outputs as `tools/muse.py`. |
 | `tools/review.py` | new | Review sheets, the listening-hold check and the per-reel measurements. |
+| `tools/verify_film.py` | new | Checks on the finished film: every sync shot against its reel at offsets of -2..+2 frames, the sound track against the driving audio, the black ending and the first creature frame. |
+| `docs/QA_HE.md` | new | Copy of the QA report delivered as `output/QA_HE.md` (the `output` folder is not tracked). |
 | `config/faces.json` | new | Face settings for `muse_local.py`. |
 | `tools/finish.py` | `--width 1280`, `--local-reels` | 720p delivery; one colour pipeline for the local reels (see below). Without `--local-reels` the script behaves as shipped. |
 | `tools/check.py` | `--width N` after `--final` | The shipped check expects 1920. |

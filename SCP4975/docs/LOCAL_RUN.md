@@ -43,7 +43,7 @@ without it. Two instances cannot run side by side: one instance holds about 7 GB
 | `tools/muse_local.py` | new | Renders `renders/v15/<reel>.mp4` with the repository engine (`../tools/production/lipsync_batch.py`). Same inputs and outputs as `tools/muse.py`. |
 | `tools/review.py` | new | Review sheets, the listening-hold check and the per-reel measurements. |
 | `tools/verify_film.py` | new | Checks on the finished film: every sync shot against its reel at offsets of -2..+2 frames, the sound track against the driving audio, the black ending and the first creature frame. |
-| `docs/QA_HE.md` | new | Copy of the QA report delivered as `output/QA_HE.md` (the `output` folder is not tracked). |
+| `docs/QA_RUN_HE.md` | new | Copy of the QA report delivered as `output/QA_HE.md` (the `output` folder is not tracked). `docs/QA_HE.md` is the package's own pre-delivery note and is unchanged. |
 | `config/faces.json` | new | Face settings for `muse_local.py`. |
 | `tools/finish.py` | `--width 1280`, `--local-reels` | 720p delivery; one colour pipeline for the local reels (see below). Without `--local-reels` the script behaves as shipped. |
 | `tools/check.py` | `--width N` after `--final` | The shipped check expects 1920. |

@@ -109,7 +109,7 @@ python3 tools/production/make_kaggle_bundle.py     # → out/kaggle/laila_lipsyn
 ## הפקת SCP-4975
 
 חבילת ההפקה השנייה נמצאת בתיקייה `SCP4975/`. היא משתמשת באותו מנוע MuseTalk דרך המתאם `SCP4975/tools/muse_local.py`.
-הוראות ההרצה והשינויים ביחס לחבילה המקורית מתועדים ב־`SCP4975/docs/LOCAL_RUN.md`, ודו״ח בקרת האיכות ב־`SCP4975/docs/QA_HE.md`.
+הוראות ההרצה והשינויים ביחס לחבילה המקורית מתועדים ב־`SCP4975/docs/LOCAL_RUN.md`, ודו״ח בקרת האיכות ב־`SCP4975/docs/QA_RUN_HE.md`.
 התמונות, קובצי האודיו, הסלילים והסרט הסופי אינם נשמרים ב־Git.
 
 ## כלי הליפסינק הכללי: התקנה
